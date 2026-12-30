@@ -101,18 +101,21 @@ void CGraphics::DrawText ( int iLeft, int iTop, int iRight, int iBottom, unsigne
     // Start drawing
     BeginSingleDrawing ( );
 
+    // A fixed clip rectangle would hide text on high resolutions
+    CEGUI::Rect clipRect ( 0, 0, static_cast < float > ( GetViewportWidth () ), static_cast < float > ( GetViewportHeight () ) );
+
     // Draw it
     if ( ulFormat & DT_CENTER )
     {
-        m_pFont->drawText ( szText, CEGUI::Rect ( iLeft, iTop, iRight, iBottom ), 1.0f, CEGUI::Rect ( 0, 0, 2000, 2000 ), CEGUI::Centred, CEGUI::ColourRect ( CEGUI::colour ( ulColor ) ), fScale / 2, fScale / 2 );
+        m_pFont->drawText ( szText, CEGUI::Rect ( iLeft, iTop, iRight, iBottom ), 1.0f, clipRect, CEGUI::Centred, CEGUI::ColourRect ( CEGUI::colour ( ulColor ) ), fScale / 2, fScale / 2 );
     }
     else if ( ulFormat & DT_RIGHT )
     {
-        m_pFont->drawText ( szText, CEGUI::Rect ( iLeft, iTop, iRight, iBottom ), 1.0f, CEGUI::Rect ( 0, 0, 2000, 2000 ), CEGUI::RightAligned, CEGUI::ColourRect ( CEGUI::colour ( ulColor ) ), fScale / 2, fScale / 2 );
+        m_pFont->drawText ( szText, CEGUI::Rect ( iLeft, iTop, iRight, iBottom ), 1.0f, clipRect, CEGUI::RightAligned, CEGUI::ColourRect ( CEGUI::colour ( ulColor ) ), fScale / 2, fScale / 2 );
     }
     else
     {
-        m_pFont->drawText ( szText, CEGUI::Rect ( iLeft, iTop, iRight, iBottom ), 1.0f, CEGUI::Rect ( 0, 0, 2000, 2000 ), CEGUI::LeftAligned, CEGUI::ColourRect ( CEGUI::colour ( ulColor ) ), fScale / 2, fScale / 2 );
+        m_pFont->drawText ( szText, CEGUI::Rect ( iLeft, iTop, iRight, iBottom ), 1.0f, clipRect, CEGUI::LeftAligned, CEGUI::ColourRect ( CEGUI::colour ( ulColor ) ), fScale / 2, fScale / 2 );
     }
 
     // End drawing
