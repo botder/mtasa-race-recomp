@@ -3,7 +3,7 @@
 State: **all source recreated, every function identical, relocated fields aside.** Built with SP1, like the original. 908 of 924 functions are in the
 same order; the other 16 are small ones that sit at another place.
 
-This directory holds MTA's own three files. RakNet is shared with `server/net.dll`. The define
+This directory holds MTA's own three files. RakNet (`third_party\raknet`) is shared with `server/net.dll`. The define
 `MTA_NET_CLIENT` selects what differs in the client:
 
 | Place | Client | Server |

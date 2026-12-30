@@ -66,7 +66,7 @@ add_library(client_net SHARED
     ${RAKNET_SOURCES})
 mta_compile(client_net)
 target_compile_definitions(client_net PRIVATE NDEBUG _WINDOWS _USRDLL MTA_NET_CLIENT)
-target_include_directories(client_net PRIVATE "${SRC}/Net" "${SRC}/ServerNetwork")
+target_include_directories(client_net PRIVATE "${SRC}/Net" "${TP}")
 target_link_options(client_net PRIVATE /BASE:0x10000000)
 target_link_libraries(client_net PRIVATE ws2_32 ${MTA_SYSTEM_LIBS})
 mta_output(client_net MTA net)
