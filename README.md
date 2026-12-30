@@ -1,4 +1,9 @@
-# Building
+# MTA:SA Race
+
+A reconstruction of the official release of MTA:SA Race 1.1.2, the racing multiplayer modification for Grand Theft
+Auto: San Andreas: client, server and map editor.
+
+## Building
 
 Requirements: Windows, CMake 3.20+, Ninja, and the compilers in `toolchain\vs2003` and `toolchain\vs2003-sp1`.
 
@@ -47,3 +52,7 @@ Pass these to `cmake --preset release`:
 - `-DMTA_DIST_DIR=<dir>`: where the packaged build goes.
 
 A build copies `package\` to the packaged build, but keeps an existing `MTA\blue.conf`.
+
+## License
+
+[GPL-3.0](LICENSE). The code in `third_party\` has its own licenses.
