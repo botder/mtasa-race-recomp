@@ -1,3 +1,5 @@
+#pragma once
+
 #pragma message("Compiling precompiled header.\n")
 
 // Pragmas

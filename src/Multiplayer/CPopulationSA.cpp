@@ -38,7 +38,7 @@ VOID CPopulationSA::AddPed ( CPedSAInterface * ped )
 
     char szDebug[255] = {'\0'};
     DWORD dwPedInterface = (DWORD)pedVC->GetInterface();
-    sprintf ( szDebug, "Civ ped added (%d) (0x%X -> 0x%X)\n", dwPedCount+1, ped, dwPedInterface);
+    sprintf ( szDebug, "Civ ped added (%d) (0x%X -> 0x%X)\n", dwPedCount+1, (unsigned int)ped, dwPedInterface);
 
     if ( m_pCivilianAddHandler )
         m_pCivilianAddHandler ( pedVC );

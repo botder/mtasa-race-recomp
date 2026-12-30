@@ -1,7 +1,0 @@
-base referer
-rect $classCEGUI_1_1ActivationEventArgs.html 446,7 638,34
-rect $classCEGUI_1_1DragDropEventArgs.html 446,58 638,84
-rect $classCEGUI_1_1HeaderSequenceEventArgs.html 423,108 660,135
-rect $classCEGUI_1_1KeyEventArgs.html 463,159 620,186
-rect $classCEGUI_1_1MouseEventArgs.html 455,210 628,236
-rect $classCEGUI_1_1EventArgs.html 8,108 142,135

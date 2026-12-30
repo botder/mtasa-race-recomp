@@ -5,23 +5,19 @@ Auto: San Andreas: client, server and map editor.
 
 ## Building
 
-Requirements: Windows, CMake 3.20+, Ninja, and the compilers in `toolchain\vs2003` and `toolchain\vs2003-sp1`.
+Requirements: Windows, Visual Studio 2026 with the "Desktop development with C++" workload (x86 tools and a
+Windows SDK), CMake 4.2+ and Ninja (CMake and Ninja also come with Visual Studio).
+
+Run these in the "x86 Native Tools Command Prompt for VS" (or "x64_x86 Cross Tools Command Prompt for VS"), which
+puts the 32-bit compiler on the path:
 
 ```
 cmake --preset release
 cmake --build --preset release
 ```
 
-The packaged build (binaries and the files of `package\`) is written to `build\dist`.
-
-| Toolset | Targets |
-|---|---|
-| VS 2003 | `CEGUIBase`, `CEGUIFalagardBase`, `DirectX9GUIRenderer`, `libcurl`, race and editor `Client.dll`, `MTA Server.exe`, server `net.dll`, `race.dll` |
-| VS 2003 SP1 | `Multi Theft Auto.exe`, `core.dll`, `game_sa.dll`, `multiplayer_sa.dll`, client `net.dll` |
-
-CMake allows one compiler per build tree, so the top-level project runs one sub-build per toolset
-(`build\vs2003`, `build\vs2003-sp1`). To work on the targets of one toolset, build its tree directly,
-for example `cmake --build build\vs2003-sp1 --target core`.
+The packaged build (binaries and the files of `package\`) is written to `build\dist`. All targets are 32-bit.
+To build a single target, add for example `--target core`.
 
 ## Running the client
 

@@ -1,9 +1,0 @@
-base referer
-rect $classCEGUI_1_1PushButton.html 325,119 467,146
-rect $classCEGUI_1_1String.html 8,86 115,112
-rect $classCEGUI_1_1ThumbProperties_1_1HorzRange.html 271,170 521,196
-rect $classCEGUI_1_1ThumbProperties_1_1HotTracked.html 271,220 521,247
-rect $classCEGUI_1_1ThumbProperties_1_1VertFree.html 279,271 513,298
-rect $classCEGUI_1_1ThumbProperties_1_1VertRange.html 273,322 519,348
-rect $classCEGUI_1_1ThumbProperties_1_1HorzFree.html 277,372 515,399
-rect $classCEGUI_1_1Vector2.html 337,423 455,450

@@ -1,7 +1,0 @@
-base referer
-rect $classCEGUI_1_1String.html 44,104 151,131
-rect $classCEGUI_1_1ComponentArea.html 225,253 393,280
-rect $classCEGUI_1_1ColourRect.html 417,253 556,280
-rect $classCEGUI_1_1colour.html 432,104 541,131
-rect $classCEGUI_1_1Dimension.html 241,104 377,131
-rect $classCEGUI_1_1BaseDim.html 247,13 372,40

@@ -1,8 +1,0 @@
-base referer
-rect $classCEGUI_1_1Window.html 459,515 579,541
-rect $classCEGUI_1_1String.html 8,449 115,476
-rect $classCEGUI_1_1Rect.html 469,565 568,592
-rect $classCEGUI_1_1colour.html 464,616 573,643
-rect $classCEGUI_1_1TitlebarProperties_1_1CaptionColour.html 384,667 653,693
-rect $classCEGUI_1_1TitlebarProperties_1_1DraggingEnabled.html 375,717 663,744
-rect $classCEGUI_1_1Vector2.html 460,768 577,795

@@ -3,9 +3,18 @@
   "configurePresets": [
     {
       "name": "release",
-      "displayName": "Release (VS 2003 and VS 2003 SP1 from toolchain/)",
+      "displayName": "Release (Ninja, x86)",
       "generator": "Ninja",
-      "binaryDir": "${sourceDir}/build"
+      "architecture": {
+        "value": "x86",
+        "strategy": "external"
+      },
+      "binaryDir": "${sourceDir}/build",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "CMAKE_C_COMPILER": "cl",
+        "CMAKE_CXX_COMPILER": "cl"
+      }
     }
   ],
   "buildPresets": [

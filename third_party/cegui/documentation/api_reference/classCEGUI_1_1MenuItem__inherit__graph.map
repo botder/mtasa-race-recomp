@@ -1,7 +1,0 @@
-base referer
-rect $classCEGUI_1_1TextItem.html 112,305 235,332
-rect $classCEGUI_1_1ItemEntry.html 108,231 239,257
-rect $classCEGUI_1_1Window.html 113,156 233,183
-rect $classCEGUI_1_1PropertySet.html 24,81 165,108
-rect $classCEGUI_1_1PropertyReceiver.html 7,7 183,33
-rect $classCEGUI_1_1EventSet.html 189,81 317,108

@@ -118,7 +118,7 @@ CTask * CTaskManagementSystemSA::GetTask ( CTaskSAInterface * pTaskInterface )
     CTaskComplexWanderStandardSA * pWander = new CTaskComplexWanderStandardSA ( pTaskInterface );
 
     // Add it to our list, this fills every free entry
-    for ( i = 0; i < MAX_TASKS; i++ )
+    for ( int i = 0; i < MAX_TASKS; i++ )
     {
         STaskListItem * pListItem = &TaskList [ i ];
 

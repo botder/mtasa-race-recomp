@@ -349,7 +349,7 @@ void CModManager::DumpCoreLog ( _EXCEPTION_POINTERS* pException, CExceptionInfor
 
         // Write the basic exception information
         fprintf ( pFile, "Code = 0x%08X\n", pExceptionInformation->GetCode () );
-        fprintf ( pFile, "Offset = 0x%08X\n\n", pExceptionInformation->GetOffset () );
+        fprintf ( pFile, "Offset = 0x%08X\n\n", (unsigned int)pExceptionInformation->GetOffset () );
 
         // Write the register info
         fprintf ( pFile, "EAX=%08X  EBX=%08X  ECX=%08X  EDX=%08X  ESI=%08X\n" \
@@ -389,7 +389,7 @@ void CModManager::DumpCoreLog ( _EXCEPTION_POINTERS* pException, CExceptionInfor
 
     // Populate arguments for the error reporter
     char szBuffer [2048];
-    _snprintf ( szBuffer, 2048, "0x%08X", pExceptionInformation->GetOffset () );
+    _snprintf ( szBuffer, 2048, "0x%08X", (unsigned int)pExceptionInformation->GetOffset () );
 
     // Launch the error reporter
     ShellExecute ( 0, "open", GetMtaPath ( "MTA Error Reporter.exe" ).c_str (), szBuffer, GetMtaDirectory ().c_str (), 1 );

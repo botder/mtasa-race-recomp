@@ -30,6 +30,7 @@
 #include "CEGUIXMLHandler.h"
 #include "CEGUIXMLAttributes.h"
 #include "CEGUIPropertyHelper.h"
+#include <xercesc/validators/common/Grammar.hpp>
 
 // Start of CEGUI namespace section
 namespace CEGUI

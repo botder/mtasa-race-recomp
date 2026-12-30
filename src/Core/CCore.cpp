@@ -69,22 +69,9 @@ CCore::CCore ( void )
     // Initialize critical sections
     CCriticalSection::Initialize ();
 
-    // Open the MTA registry key
-    HKEY hkey = NULL;
-    DWORD dwBufferSize = MAX_PATH;
-    DWORD dwType = 0;
-    RegOpenKey ( HKEY_LOCAL_MACHINE, "Software\\Multi Theft Auto: San Andreas", &hkey );
-    if ( hkey )
-    {
-        // Read out the MTA installpath
-        if ( RegQueryValueEx ( hkey, "", NULL, &dwType, (LPBYTE)m_szInstallRoot, &dwBufferSize ) != ERROR_SUCCESS )
-        {
-            MessageBox ( 0, "Multi Theft Auto has not been installed properly, please reinstall.", "Error", MB_OK );
-            RegCloseKey ( hkey );
-            TerminateProcess ( GetCurrentProcess (), 9 );
-        }
-    }
-    RegCloseKey ( hkey );
+    // core.dll is loaded from the MTA directory inside the install root
+    _snprintf ( m_szInstallRoot, MAX_PATH, "%s", GetMtaDirectory ().c_str () );
+    PathRemoveFileSpec ( m_szInstallRoot );
 
     // Create our GUI manager
     m_pLocalGUI = new CLocalGUI ( );

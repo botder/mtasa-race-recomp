@@ -1,6 +1,0 @@
-/Makefile.am////*///
-D/IrrlichtRenderer///////
-D/OgreGUIRenderer///////
-D/OpenGLGUIRenderer///////
-D/directx81GUIRenderer///////
-D/directx9GUIRenderer///////

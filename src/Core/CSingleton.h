@@ -6,11 +6,6 @@
 *
 *****************************************************************************/
 
-// The original has the full path of this file in its assertions. It depends on the way the file is included.
-#ifndef CSINGLETON_PATH
-    #define CSINGLETON_PATH "j:\\mta\\svn race\\mta10\\core\\CSingleton.h"
-#endif
-
 #ifndef __CSINGLETON_H
 #define __CSINGLETON_H
 
@@ -24,7 +19,6 @@ protected:
 public:
     CSingleton( void )
     {
-#line 29 CSINGLETON_PATH
         assert( !m_pSingleton );
         m_pSingleton = static_cast< T* > ( this );
     }

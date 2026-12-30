@@ -124,7 +124,8 @@ static BOOL detour_insert_jump ( PBYTE pbCode, PBYTE pbDest, LONG cbCode )
 static BOOL detour_insert_detour ( PBYTE pbTarget, PBYTE pbTrampoline, PBYTE pbDetour )
 {
     PBYTE pbCont = pbTarget;
-    for ( LONG cbTarget = 0; cbTarget < SIZE_OF_JMP; )
+    LONG cbTarget = 0;
+    for ( ; cbTarget < SIZE_OF_JMP; )
     {
         PBYTE pbOp = pbCont;
         BYTE bOp = *pbOp;
@@ -156,7 +157,8 @@ static BOOL detour_insert_detour ( PBYTE pbTarget, PBYTE pbTrampoline, PBYTE pbD
 
     PBYTE pbSrc = pbTarget;
     PBYTE pbDst = pbTrampoline;
-    for ( LONG cbCopied = 0; cbCopied < cbTarget; )
+    LONG cbCopied = 0;
+    for ( ; cbCopied < cbTarget; )
     {
         pbSrc = DetourCopyInstruction ( pbDst, pbSrc, NULL );
         cbCopied = pbSrc - pbTarget;
@@ -374,7 +376,8 @@ BOOL WINAPI DetourRemove ( PBYTE pbTrampoline, PBYTE pbDetour )
 
     PBYTE pbSrc = pbTrampoline;
     PBYTE pbDst = pbTarget;
-    for ( LONG cbCopied = 0; cbCopied < cbTarget; pbDst = pbTarget + cbCopied )
+    LONG cbCopied = 0;
+    for ( ; cbCopied < cbTarget; pbDst = pbTarget + cbCopied )
     {
         pbSrc = DetourCopyInstruction ( pbDst, pbSrc, NULL );
         cbCopied = pbSrc - pbTrampoline;

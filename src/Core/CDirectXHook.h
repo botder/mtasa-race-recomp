@@ -14,6 +14,7 @@
 #define __CDIRECTXHOOK_H
 
 #include <windows.h>
+#include <unknwn.h>
 
 enum D3DHOOKTYPE
 {

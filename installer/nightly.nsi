@@ -146,16 +146,13 @@ Section "Core components" SEC01
   File "${FILES_ROOT}\MTA\CEGUIBase.dll"
   File "${FILES_ROOT}\MTA\CEGUIFalagardBase.dll"
   File "${FILES_ROOT}\MTA\core.dll"
-  File "${FILES_ROOT}\MTA\d3dx9_28.dll"
   File "${FILES_ROOT}\MTA\d3dx9_33.dll"
   File "${FILES_ROOT}\MTA\dbghelp.dll"
   File "${FILES_ROOT}\MTA\DirectX9GUIRenderer.dll"
   File "${FILES_ROOT}\MTA\game_sa.dll"
-  File "${FILES_ROOT}\MTA\msvcp71.dll"
-  File "${FILES_ROOT}\MTA\msvcr71.dll"
   File "${FILES_ROOT}\MTA\multiplayer_sa.dll"
   File "${FILES_ROOT}\MTA\net.dll"
-  File "${FILES_ROOT}\MTA\xerces-c_2_7.dll"
+  File "${FILES_ROOT}\MTA\xerces-c_2_8.dll"
   File /r "${FILES_ROOT}\MTA\datafiles"
 
   ; Holds the player's settings
@@ -207,12 +204,7 @@ Section "Core Server" SEC04
   SetOutPath "$INSTDIR\server"
   File "${SERVER_FILES_ROOT}\MTA Server.exe"
   File "${SERVER_FILES_ROOT}\net.dll"
-  File "${SERVER_FILES_ROOT}\msvcr71.dll"
-  File "${SERVER_FILES_ROOT}\xerces-c_2_7.dll"
-
-  SetOverwrite off
-  File "${PACKAGE_ROOT}\server\config.xml"
-  SetOverwrite on
+  File "${SERVER_FILES_ROOT}\xerces-c_2_8.dll"
 SectionEnd
 
 Section "Race Mod" SEC05
@@ -369,16 +361,13 @@ Section Uninstall
   Delete "$INSTDIR\MTA\CEGUIBase.dll"
   Delete "$INSTDIR\MTA\CEGUIFalagardBase.dll"
   Delete "$INSTDIR\MTA\core.dll"
-  Delete "$INSTDIR\MTA\d3dx9_28.dll"
   Delete "$INSTDIR\MTA\d3dx9_33.dll"
   Delete "$INSTDIR\MTA\dbghelp.dll"
   Delete "$INSTDIR\MTA\DirectX9GUIRenderer.dll"
   Delete "$INSTDIR\MTA\game_sa.dll"
-  Delete "$INSTDIR\MTA\msvcp71.dll"
-  Delete "$INSTDIR\MTA\msvcr71.dll"
   Delete "$INSTDIR\MTA\multiplayer_sa.dll"
   Delete "$INSTDIR\MTA\net.dll"
-  Delete "$INSTDIR\MTA\xerces-c_2_7.dll"
+  Delete "$INSTDIR\MTA\xerces-c_2_8.dll"
   Delete "$INSTDIR\MTA\*.log"
   RMDir /r "$INSTDIR\MTA\datafiles"
   Delete "$INSTDIR\mods\race\Client.dll"
@@ -399,12 +388,10 @@ Section Uninstall
 !endif
     Delete "$INSTDIR\server\MTA Server.exe"
     Delete "$INSTDIR\server\net.dll"
-    Delete "$INSTDIR\server\msvcr71.dll"
-    Delete "$INSTDIR\server\xerces-c_2_7.dll"
+    Delete "$INSTDIR\server\xerces-c_2_8.dll"
     Delete "$INSTDIR\server\mods\race\race.dll"
     Delete "$INSTDIR\server\mods\race\*.log"
     ${If} $KeepData == "0"
-      Delete "$INSTDIR\server\config.xml"
       RMDir /r "$INSTDIR\server\mods\race"
     ${EndIf}
 !ifdef CLIENT_SETUP

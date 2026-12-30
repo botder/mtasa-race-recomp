@@ -15,9 +15,12 @@
 #define __CTCPSOCKET_H
 
 #include <windows.h>
+#include <winsock.h>
 
 // Custom async-related window message define
-#define WM_ASYNCTRAP	WM_USER
+#ifndef WM_ASYNCTRAP
+    #define WM_ASYNCTRAP        ( WM_USER )
+#endif
 
 typedef void (*PFNEVENT) ( void *, void * );
 

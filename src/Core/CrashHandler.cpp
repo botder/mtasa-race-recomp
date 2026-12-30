@@ -32,6 +32,9 @@ CONDITIONAL COMPILATION :
 #include <tchar.h>
 
 
+// The Windows one is disabled by NOMINMAX; std::min would pull in <new> (see above)
+#define min(a,b) ( ( (a) < (b) ) ? (a) : (b) )
+
 #define ASSERT
 #define TRACE0
 #define TRACE1

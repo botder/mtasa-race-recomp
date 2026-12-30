@@ -10,8 +10,6 @@
 #define __CTCPMANAGER_H
 
 #include "CTCPSocket.h"
-
-#define CSINGLETON_PATH "j:\\mta\\svn race\\mta10\\core\\tracking\\../CSingleton.h"
 #include "../CSingleton.h"
 
 // Only the functions that are in the original. The archive also has functions that create and destroy sockets.

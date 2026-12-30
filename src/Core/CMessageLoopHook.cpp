@@ -11,7 +11,9 @@
 #include "StdInc.h"
 
 // First of the messages that the asynchronous sockets send, see CTCPManager
-#define WM_ASYNCTRAP        ( WM_USER + 5 )
+#ifndef WM_ASYNCTRAP
+    #define WM_ASYNCTRAP        ( WM_USER + 5 )
+#endif
 
 template<> CMessageLoopHook * CSingleton< CMessageLoopHook >::m_pSingleton = NULL;
 

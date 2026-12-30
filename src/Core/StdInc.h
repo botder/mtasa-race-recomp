@@ -8,6 +8,8 @@
 *
 *****************************************************************************/
 
+#pragma once
+
 // Pragmas
 #pragma warning (disable:4995)
 #pragma warning (disable:4244)

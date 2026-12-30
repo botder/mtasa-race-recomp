@@ -73,7 +73,7 @@ CGameSA::CGameSA()
     */
 
     // Set the model ids for all the CModelInfoSA instances
-    for ( i = 0; i < MODELINFO_MAX; i++ )
+    for ( int i = 0; i < MODELINFO_MAX; i++ )
     {
         ModelInfo [i].SetModelID ( i );
     }

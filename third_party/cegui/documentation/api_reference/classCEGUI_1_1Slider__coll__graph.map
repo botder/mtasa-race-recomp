@@ -1,7 +1,0 @@
-base referer
-rect $classCEGUI_1_1Window.html 449,1125 569,1152
-rect $classCEGUI_1_1String.html 8,1125 115,1152
-rect $classCEGUI_1_1Thumb.html 452,1176 567,1203
-rect $classCEGUI_1_1SliderProperties_1_1ClickStepSize.html 380,1227 639,1253
-rect $classCEGUI_1_1SliderProperties_1_1CurrentValue.html 383,1277 636,1304
-rect $classCEGUI_1_1SliderProperties_1_1MaximumValue.html 376,1328 643,1355

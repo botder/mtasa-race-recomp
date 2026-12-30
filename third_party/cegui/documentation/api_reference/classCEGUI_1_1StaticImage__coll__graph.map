@@ -1,9 +1,0 @@
-base referer
-rect $classCEGUI_1_1Static.html 405,118 512,144
-rect $classCEGUI_1_1ColourRect.html 7,68 145,95
-rect $classCEGUI_1_1String.html 23,139 129,166
-rect $classCEGUI_1_1RenderableImage.html 369,232 548,259
-rect $classCEGUI_1_1StaticImageProperties_1_1ImageColours.html 311,283 607,310
-rect $classCEGUI_1_1StaticImageProperties_1_1Image.html 335,334 583,360
-rect $classCEGUI_1_1StaticImageProperties_1_1VertFormatting.html 308,384 609,411
-rect $classCEGUI_1_1StaticImageProperties_1_1HorzFormatting.html 307,435 611,462
