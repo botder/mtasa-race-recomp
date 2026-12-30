@@ -8,10 +8,12 @@ The shipped file is protected with EXECryptor, so everything here is compared wi
 | --- | --- |
 | top level | Module entry, `CClient` and the console commands |
 | `logic/` | Race-only code: game class, race state, sync, pickups, scoreboard, ranking, admin, spectator |
-| `shared_logic/` | Code that `mods/editor/Client.dll` also contains. This is an independent copy for the race module |
+| `../Shared/shared_logic/` | Code shared with `mods/editor/Client.dll` |
 | `../Shared/sdk/` | Interfaces of the other modules. |
 
 ## Compared with the original (2026-12-28, built with `toolchain`, RTM 3077)
+
+These results are from before `shared_logic/` was merged with the editor module's copy.
 
 - 223 of the 229 functions are byte-identical, relocated fields aside. Compiler-generated functions and library
   templates are not in that list.

@@ -17,7 +17,6 @@ enum
 class CClientEntity
 {
 public:
-    CClientEntity ( void ) {};
     virtual ~CClientEntity ( void ) {};
 
     virtual int GetType ( void ) = 0;

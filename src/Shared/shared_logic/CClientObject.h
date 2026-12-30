@@ -30,15 +30,16 @@ public:
 
     void SetVisible ( bool bVisible );
     void SetScale ( float fScale );
-    void ReCreate ( void );
     void SetCollisionEnabled ( bool bCollisionEnabled );
 
     void StreamIn ( void );
     void StreamOut ( void );
 
+    bool Create ( bool bBlocking );
+    void ReCreate ( void );
+
 private:
     void RequestLoad ( void );
-    bool Create ( bool bBlocking );
 
     void Destroy ( void )
     {

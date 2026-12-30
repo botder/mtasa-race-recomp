@@ -38,6 +38,7 @@ public:
     void SetRotationRadians ( const CVector& vecRotation );
 
     unsigned long GetID ( void ) { return m_ulID; }
+    CBoundingBox* GetBoundingBox ( void ) { return m_pBoundingBox; }
     CVehicle* GetGameVehicle ( void ) { return m_pVehicle; }
 
     unsigned short GetModel ( void ) { return m_usModelID; }

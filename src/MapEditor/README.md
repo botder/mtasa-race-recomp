@@ -5,13 +5,15 @@ State: **all source recreated**, all but 4 of MTA's functions identical. Not in 
 | Directory | Contents |
 | --- | --- |
 | `editor/` | Module entry, console commands, menus, map files, editor camera, elements and race tester |
-| `shared_logic/` | Client classes that `mods/race/Client.dll` also contains, in the version of this module |
+| `../Shared/shared_logic/` | Client classes shared with `mods/race/Client.dll`. `MTA_MAP_EDITOR` marks where the editor behaves differently |
 | `../Shared/sdk/mod/` | Interfaces of core, game_sa and multiplayer_sa as far as the mods use them |
 
 Names come from strings, from the archive's later deathmatch client and, where neither helped, from the function's behaviour. `Unknown..` marks
 members and functions whose purpose is not known.
 
 ## Compared with the original (2026-12-28, built with `toolchain`, RTM 3077)
+
+These results, and the notes on order below, are from before `shared_logic/` was merged with the race module's copy.
 
 | Part | Result |
 | --- | --- |
@@ -46,7 +48,7 @@ Four functions still differ:
 The order of the runtime library's objects follows the first reference to them, also from functions that the linker removes. The original has
 library code that nothing uses, so it was linked from more files than its remaining code shows:
 
-- `editor/HeapTrace.cpp`, `shared_logic/CConfig.cpp`, `CClientCRC32Hasher.cpp`, `Utils.cpp` and `CClientCivilian::GetRotation` are not used. The
+- `editor/HeapTrace.cpp`, `../Shared/shared_logic/CConfig.cpp`, `CClientCRC32Hasher.cpp`, `Utils.cpp` and `CClientCivilian::GetRotation` are not used. The
   library functions they need are observed, their names and contents are guesses.
 - 14 more C++ objects are missing. Nothing in the DLL shows what they contained.
 - `CClientCamera::Move` reads the distance through a pointer, and `CRaceEditor::DoPulse` copies `m_pData` to a local before each search.

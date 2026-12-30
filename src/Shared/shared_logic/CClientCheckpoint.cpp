@@ -10,7 +10,7 @@ unsigned long CClientCheckpoint::GetCheckpointType ( void )
         case TYPE_ICON:
             return 0;
 
-        case TYPE_1:
+        case TYPE_CORONA:
             return 99;
 
         case TYPE_3:
@@ -148,7 +148,7 @@ void CClientCheckpoint::SetCheckpointType ( unsigned long ulType )
             break;
 
         case 99:
-            m_ulType = TYPE_1;
+            m_ulType = TYPE_CORONA;
             break;
 
         default:

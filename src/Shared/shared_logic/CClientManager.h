@@ -47,8 +47,8 @@ public:
     void RestoreEntity ( CClientEntity* pEntity );
     void UnreferenceEntity ( CClientEntity* pEntity );
 
-    void SetModelNames ( void* pModelNames ) { m_pModelNames = (CClientModelNames*) pModelNames; }
-    void SetModelObjects ( void* pModelObjects ) { m_pModelObjects = (CClientModelObjects*) pModelObjects; }
+    void SetModelNames ( CClientModelNames* pModelNames ) { m_pModelNames = pModelNames; }
+    void SetModelObjects ( CClientModelObjects* pModelObjects ) { m_pModelObjects = pModelObjects; }
     SClientLists* GetLists ( void ) { return m_pLists; }
     CClientModelNames* GetModelNames ( void ) { return m_pModelNames; }
     CClientModelObjects* GetModelObjects ( void ) { return m_pModelObjects; }

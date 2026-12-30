@@ -26,6 +26,7 @@ extern CGame* g_pGame;
 extern CMultiplayer* g_pMultiplayer;
 extern CKeyBindsInterface* g_pKeyBinds;
 
+#include "shared_logic/CClientCommon.h"
 #include "shared_logic/CClientEntity.h"
 #include "shared_logic/CClientTime.h"
 #include "shared_logic/CSlotArray.h"
@@ -55,7 +56,6 @@ extern CKeyBindsInterface* g_pKeyBinds;
 #include "shared_logic/CClientVehicleManager.h"
 #include "shared_logic/CClientVote.h"
 #include "shared_logic/CClientScreenshot.h"
-#include "shared_logic/CConfig.h"
 #include "shared_logic/CClientModelObjects.h"
 #include "shared_logic/CClientManager.h"
 #include "shared_logic/CPickup.h"

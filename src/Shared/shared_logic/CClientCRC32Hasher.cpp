@@ -1,11 +1,8 @@
 /*****************************************************************************
 *
-*  PROJECT:     MTA:SA Race reconstruction, mods/editor/Client.dll
+*  PROJECT:     MTA:SA Race reconstruction, mods/race and mods/editor Client.dll
 *  FILE:        shared_logic/CClientCRC32Hasher.cpp
 *  PURPOSE:     CRC32 of a file or buffer
-*
-*  Nothing uses this class, so the linker removes it, but the order of the C
-*  library parts shows that the original has a file with fread at this place.
 *
 *****************************************************************************/
 
@@ -23,71 +20,6 @@ CClientCRC32Hasher::CClientCRC32Hasher ( void )
 CClientCRC32Hasher::~CClientCRC32Hasher ( void )
 {
 
-}
-
-
-bool CClientCRC32Hasher::Calculate ( const char* szFilename, CRC32& crcResult )
-{
-    // Initialize the buffer we got
-    unsigned long ulResult = 0xFFFFFFFF;
-
-    // Eventually calculate our CRC32 table
-    CalculateTable ();
-
-    // Open the file
-    FILE* pFile = fopen ( szFilename, "rb" );
-    if ( pFile )
-    {
-        // Read through the file hashing it
-        unsigned char buffer [2048];
-        size_t sizeIndex;
-        size_t sizeBytesRead = fread ( buffer, 1, 2048, pFile );
-        while ( sizeBytesRead > 0 )
-        {
-            for ( sizeIndex = 0; sizeIndex < sizeBytesRead; sizeIndex++ )
-            {
-                ulResult = ( ulResult >> 8 ) ^ m_ulCRC32Table [ ( ulResult & 0xFF ) ^ buffer [sizeIndex] ];
-            }
-
-            sizeBytesRead = fread ( buffer, 1, 2048, pFile );
-        }
-
-
-        // Close the file
-        fclose ( pFile );
-
-        // Put the CRC we got into the passed buffer and return success
-        crcResult = ~ulResult;
-        return true;
-    }
-
-    return false;
-}
-
-
-bool CClientCRC32Hasher::Calculate ( const char* pBuffer, size_t sizeLength, CRC32& crcResult )
-{
-    if ( sizeLength > 0 )
-    {
-        // Eventually calculate our CRC32 table
-        CalculateTable ();
-
-        // Initialize CRC variable
-        unsigned long ulResult = 0xFFFFFFFF;
-
-        // Read through the memory hashing it
-        const unsigned char* pTemp = reinterpret_cast < const unsigned char* > ( pBuffer );
-        do
-        {
-            ulResult = ( ulResult >> 8 ) ^ m_ulCRC32Table [ ( ulResult & 0xFF ) ^ *pTemp++ ];
-        }
-        while ( --sizeLength );
-
-        // Put the CRC we got into the passed buffer and return success
-        crcResult = ~ulResult;
-    }
-
-    return true;
 }
 
 
@@ -156,6 +88,71 @@ void CClientCRC32Hasher::CalculateTable ( void )
             m_ulCRC32Table [i] = ulCRC;
         }
     }
+}
+
+
+bool CClientCRC32Hasher::Calculate ( const char* szFilename, CRC32& crcResult )
+{
+    // Initialize the buffer we got
+    unsigned long ulResult = 0xFFFFFFFF;
+
+    // Eventually calculate our CRC32 table
+    CalculateTable ();
+
+    // Open the file
+    FILE* pFile = fopen ( szFilename, "rb" );
+    if ( pFile )
+    {
+        // Read through the file hashing it
+        unsigned char buffer [2048];
+        size_t sizeIndex;
+        size_t sizeBytesRead = fread ( buffer, 1, 2048, pFile );
+        while ( sizeBytesRead > 0 )
+        {
+            for ( sizeIndex = 0; sizeIndex < sizeBytesRead; sizeIndex++ )
+            {
+                ulResult = ( ulResult >> 8 ) ^ m_ulCRC32Table [ ( ulResult & 0xFF ) ^ buffer [sizeIndex] ];
+            }
+
+            sizeBytesRead = fread ( buffer, 1, 2048, pFile );
+        }
+
+
+        // Close the file
+        fclose ( pFile );
+
+        // Put the CRC we got into the passed buffer and return success
+        crcResult = ~ulResult;
+        return true;
+    }
+
+    return false;
+}
+
+
+bool CClientCRC32Hasher::Calculate ( const char* pBuffer, size_t sizeLength, CRC32& crcResult )
+{
+    if ( sizeLength > 0 )
+    {
+        // Eventually calculate our CRC32 table
+        CalculateTable ();
+
+        // Initialize CRC variable
+        unsigned long ulResult = 0xFFFFFFFF;
+
+        // Read through the memory hashing it
+        const unsigned char* pTemp = reinterpret_cast < const unsigned char* > ( pBuffer );
+        do
+        {
+            ulResult = ( ulResult >> 8 ) ^ m_ulCRC32Table [ ( ulResult & 0xFF ) ^ *pTemp++ ];
+        }
+        while ( --sizeLength );
+
+        // Put the CRC we got into the passed buffer and return success
+        crcResult = ~ulResult;
+    }
+
+    return true;
 }
 
 

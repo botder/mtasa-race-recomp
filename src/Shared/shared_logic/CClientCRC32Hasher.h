@@ -1,6 +1,6 @@
 /*****************************************************************************
 *
-*  PROJECT:     MTA:SA Race reconstruction, mods/editor/Client.dll
+*  PROJECT:     MTA:SA Race reconstruction, mods/race and mods/editor Client.dll
 *  FILE:        shared_logic/CClientCRC32Hasher.h
 *  PURPOSE:     CRC32 of a file or buffer
 *

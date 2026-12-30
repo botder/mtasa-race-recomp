@@ -281,11 +281,13 @@ void CClientCamera::DoPulse ( void )
 {
     if ( !m_bInvalidated )
     {
+#ifndef MTA_MAP_EDITOR
         // The player may have got a model or vehicle by now
         if ( m_pFocusedPlayer && !m_pFocusedEntity )
         {
             SetFocus ( m_pFocusedPlayer, 3, false );
         }
+#endif
 
         if ( m_pFocusedGameEntity )
         {

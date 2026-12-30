@@ -242,7 +242,7 @@ void CRace::Packet_CheckpointAdd ( NetBitStreamInterface& bitStream )
             if ( pPrevious )
             {
                 pPrevious->SetNextPosition ( vecPosition );
-                if ( pCheckpoint->GetCheckpointType () == CClientCheckpoint::TYPE_1 )
+                if ( pCheckpoint->GetCheckpointType () == CClientCheckpoint::TYPE_CORONA )
                 {
                     pPrevious->GetPosition ( vecPosition );
                     pCheckpoint->SetNextPosition ( vecPosition );
@@ -251,7 +251,7 @@ void CRace::Packet_CheckpointAdd ( NetBitStreamInterface& bitStream )
         }
         else
         {
-            if ( pCheckpoint->GetCheckpointType () == CClientCheckpoint::TYPE_1 )
+            if ( pCheckpoint->GetCheckpointType () == CClientCheckpoint::TYPE_CORONA )
             {
                 vecPosition.fX += 10.0f;
                 pCheckpoint->SetNextPosition ( vecPosition );
@@ -1203,7 +1203,7 @@ void CRace::SetCheckpoint ( int iCheckpoint )
                 CVector vecPosition;
                 pNext->GetPosition ( vecPosition );
                 pCheckpoint->SetNextPosition ( vecPosition );
-                if ( pNext->GetCheckpointType () == CClientCheckpoint::TYPE_1 )
+                if ( pNext->GetCheckpointType () == CClientCheckpoint::TYPE_CORONA )
                 {
                     pCheckpoint->GetPosition ( vecPosition );
                     pNext->SetNextPosition ( vecPosition );

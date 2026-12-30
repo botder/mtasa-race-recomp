@@ -10,8 +10,6 @@ inline bool IsPointNearPoint2D ( const CVector& vecPosition1, const CVector& vec
     return ( fDistanceX * fDistanceX + fDistanceY * fDistanceY <= fDistance * fDistance );
 }
 
-bool IsPointNearPoint3D ( const CVector& vecPosition1, const CVector& vecPosition2, float fDistance );
-
 class CClientCheckpoint : public CClientStreamElement
 {
 public:
@@ -31,6 +29,7 @@ public:
     void GetPosition ( CVector& vecPosition ) { vecPosition = m_vecPosition; }
     void SetPosition ( const CVector& vecPosition );
 
+    unsigned long GetID ( void ) { return m_ulID; }
     unsigned long GetCheckpointType ( void );
     void SetCheckpointType ( unsigned long ulType );
     void SetIcon ( bool bIcon );

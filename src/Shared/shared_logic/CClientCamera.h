@@ -11,7 +11,7 @@ public:
     CClientCamera ( CClientManager* pManager );
     ~CClientCamera ( void );
 
-    int GetType ( void ) { return CCLIENTCAMERA; }
+    int GetType ( void );
     void DoPulse ( void );
 
     void SetPosition ( const CVector& vecPosition ) {};
