@@ -1,0 +1,673 @@
+
+<map mod="race" version="1.0">
+
+  <meta>
+    <author>UOcUK-Juggernaut</author>
+    <description>3 laps round a loop of the Los Santos drainage ditches</description>
+    <version>1</version>
+  </meta>
+
+  <options>
+    <time>4:0</time>
+    <respawn>timelimit</respawn>
+  </options>
+
+  <spawnpoint name="spawnpoint">
+    <position>2604.840820 -1473.945923 16.367762</position>
+    <rotation>182</rotation>
+    <vehicle>535</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (1)">
+    <position>2607.870605 -1479.759644 16.466448</position>
+    <rotation>182</rotation>
+    <vehicle>535</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (2)">
+    <position>2610.542969 -1474.014282 16.558199</position>
+    <rotation>182</rotation>
+    <vehicle>535</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (3)">
+    <position>2613.226074 -1479.798706 16.469761</position>
+    <rotation>182</rotation>
+    <vehicle>535</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (4)">
+    <position>2616.079102 -1474.122314 16.560564</position>
+    <rotation>182</rotation>
+    <vehicle>535</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (5)">
+    <position>2619.262695 -1479.696045 16.475790</position>
+    <rotation>182</rotation>
+    <vehicle>535</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (6)">
+    <position>2622.004639 -1473.984131 16.556585</position>
+    <rotation>182</rotation>
+    <vehicle>535</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (7)">
+    <position>2602.002930 -1479.791992 16.456018</position>
+    <rotation>182</rotation>
+    <vehicle>535</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (8)">
+    <position>2599.165771 -1474.046509 16.545813</position>
+    <rotation>182</rotation>
+    <vehicle>535</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (9)">
+    <position>2596.238281 -1479.798340 16.458195</position>
+    <rotation>182</rotation>
+    <vehicle>535</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (10)">
+    <position>2593.094971 -1474.017334 16.549187</position>
+    <rotation>182</rotation>
+    <vehicle>535</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (11)">
+    <position>2590.354736 -1479.859741 16.455780</position>
+    <rotation>182</rotation>
+    <vehicle>535</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (12)">
+    <position>2587.138428 -1473.895386 16.549671</position>
+    <rotation>182</rotation>
+    <vehicle>535</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (13)">
+    <position>2586.956055 -1485.619141 16.363537</position>
+    <rotation>182</rotation>
+    <vehicle>535</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (14)">
+    <position>2589.809082 -1491.047974 16.278059</position>
+    <rotation>182</rotation>
+    <vehicle>535</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (15)">
+    <position>2592.940674 -1485.679077 16.364044</position>
+    <rotation>182</rotation>
+    <vehicle>535</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (16)">
+    <position>2595.849365 -1491.236816 16.276537</position>
+    <rotation>182</rotation>
+    <vehicle>535</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (17)">
+    <position>2598.846680 -1485.632202 16.366228</position>
+    <rotation>182</rotation>
+    <vehicle>535</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (18)">
+    <position>2601.708496 -1491.262573 16.277559</position>
+    <rotation>182</rotation>
+    <vehicle>535</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (19)">
+    <position>2604.817871 -1485.659058 16.364325</position>
+    <rotation>182</rotation>
+    <vehicle>535</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (20)">
+    <position>2607.448486 -1491.151367 16.288101</position>
+    <rotation>182</rotation>
+    <vehicle>535</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (21)">
+    <position>2610.296631 -1485.682251 16.375666</position>
+    <rotation>182</rotation>
+    <vehicle>535</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (22)">
+    <position>2613.119873 -1491.071411 16.293505</position>
+    <rotation>182</rotation>
+    <vehicle>535</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (23)">
+    <position>2616.097412 -1485.670288 16.380102</position>
+    <rotation>182</rotation>
+    <vehicle>535</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (24)">
+    <position>2618.928955 -1491.011719 16.298691</position>
+    <rotation>182</rotation>
+    <vehicle>535</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (25)">
+    <position>2622.019043 -1485.478149 16.379753</position>
+    <rotation>182</rotation>
+    <vehicle>535</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (26)">
+    <position>2586.882080 -1496.407837 16.192268</position>
+    <rotation>182</rotation>
+    <vehicle>535</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (27)">
+    <position>2592.821533 -1496.293701 16.195530</position>
+    <rotation>182</rotation>
+    <vehicle>535</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (28)">
+    <position>2598.784668 -1496.402588 16.195255</position>
+    <rotation>182</rotation>
+    <vehicle>535</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (29)">
+    <position>2604.640137 -1496.437988 16.195862</position>
+    <rotation>182</rotation>
+    <vehicle>535</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (30)">
+    <position>2610.160645 -1496.376221 16.208424</position>
+    <rotation>182</rotation>
+    <vehicle>535</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (31)">
+    <position>2615.928467 -1496.441528 16.211628</position>
+    <rotation>182</rotation>
+    <vehicle>535</vehicle>
+  </spawnpoint>
+
+  <checkpoint name="checkpoint">
+    <position>2584.216064 -1645.891357 1.433365</position>
+    <size>3.950000</size>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (1)">
+    <position>2551.270752 -1849.980713 2.787262</position>
+    <size>3.950000</size>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (2)">
+    <position>2283.946777 -1850.552734 -1.134483</position>
+    <size>3.950000</size>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (3)">
+    <position>2087.131348 -1852.050049 2.991022</position>
+    <size>2.000000</size>
+    <vehicle>522</vehicle>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (4)">
+    <position>1953.329712 -1834.624634 5.774014</position>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (5)">
+    <position>1821.397583 -1806.749023 2.984375</position>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (6)">
+    <position>1623.817627 -1752.132568 2.953125</position>
+    <size>2.000000</size>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (7)">
+    <position>1610.652832 -1592.310303 12.546875</position>
+    <size>2.000000</size>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (8)">
+    <position>1429.937256 -1602.799683 12.382813</position>
+    <size>2.000000</size>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (9)">
+    <position>1419.178833 -1648.542114 12.382813</position>
+    <size>1.500000</size>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (10)">
+    <position>1373.548096 -1663.768921 12.379244</position>
+    <size>1.500000</size>
+    <vehicle>461</vehicle>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (11)">
+    <position>1368.993286 -1710.443604 7.859375</position>
+    <size>1.500000</size>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (12)">
+    <position>1486.773193 -1732.183960 5.699966</position>
+    <size>1.500000</size>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (13)">
+    <position>1671.313599 -1779.452881 2.972269</position>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (14)">
+    <position>1831.798096 -1817.321777 2.984375</position>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (15)">
+    <position>1964.710938 -1851.797119 3.165691</position>
+    <size>2.000000</size>
+    <vehicle>535</vehicle>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (16)">
+    <position>2129.075684 -2018.149658 6.984375</position>
+    <size>2.000000</size>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (17)">
+    <position>2263.688965 -2154.491699 5.062500</position>
+    <size>2.000000</size>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (18)">
+    <position>2356.337402 -2249.766113 5.062500</position>
+    <size>3.950000</size>
+    <vehicle>539</vehicle>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (19)">
+    <position>2449.708740 -2301.836914 -0.076898</position>
+    <size>3.950000</size>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (20)">
+    <position>2552.834473 -2283.139648 -0.051671</position>
+    <size>3.950000</size>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (21)">
+    <position>2582.098145 -2191.533203 -2.047824</position>
+    <size>3.950000</size>
+    <vehicle>535</vehicle>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (22)">
+    <position>2583.623291 -2072.020752 2.837152</position>
+    <size>3.950000</size>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (23)">
+    <position>2584.091797 -1932.468994 2.859375</position>
+    <size>3.950000</size>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (24)">
+    <position>2552.394775 -1850.129272 2.824883</position>
+    <size>3.950000</size>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (25)">
+    <position>2285.388184 -1850.651489 -1.134483</position>
+    <size>3.950000</size>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (26)">
+    <position>2086.848145 -1851.995239 2.991023</position>
+    <size>2.000000</size>
+    <vehicle>521</vehicle>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (27)">
+    <position>1952.723755 -1834.631470 5.871678</position>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (28)">
+    <position>1821.391235 -1807.070313 2.984375</position>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (29)">
+    <position>1623.794800 -1752.245483 2.953125</position>
+    <size>2.000000</size>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (30)">
+    <position>1610.586182 -1592.381226 12.546875</position>
+    <size>2.000000</size>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (31)">
+    <position>1429.640747 -1602.808716 12.382813</position>
+    <size>2.000000</size>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (32)">
+    <position>1419.277832 -1648.357666 12.382813</position>
+    <size>1.500000</size>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (33)">
+    <position>1373.456543 -1663.522583 12.374365</position>
+    <size>1.500000</size>
+    <vehicle>586</vehicle>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (34)">
+    <position>1369.036865 -1710.349365 7.859373</position>
+    <size>1.500000</size>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (35)">
+    <position>1486.699707 -1732.265259 5.700380</position>
+    <size>1.500000</size>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (36)">
+    <position>1671.313110 -1779.534058 2.972268</position>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (37)">
+    <position>1831.520386 -1817.301758 2.984375</position>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (38)">
+    <position>1965.178955 -1852.169434 3.192331</position>
+    <size>2.000000</size>
+    <vehicle>535</vehicle>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (39)">
+    <position>2129.104248 -2018.070435 6.984375</position>
+    <size>2.000000</size>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (40)">
+    <position>2263.484619 -2154.294922 5.062500</position>
+    <size>2.000000</size>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (41)">
+    <position>2356.627197 -2249.965820 5.062500</position>
+    <size>3.950000</size>
+    <vehicle>539</vehicle>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (42)">
+    <position>2448.272461 -2302.574219 -0.050661</position>
+    <size>3.950000</size>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (43)">
+    <position>2562.883545 -2274.759766 0.048233</position>
+    <size>3.950000</size>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (44)">
+    <position>2582.441650 -2191.543945 -2.033751</position>
+    <size>3.950000</size>
+    <vehicle>535</vehicle>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (45)">
+    <position>2584.059814 -2072.421387 2.888876</position>
+    <size>3.950000</size>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (46)">
+    <position>2584.323730 -1932.144165 2.859375</position>
+    <size>3.950000</size>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (47)">
+    <position>2584.031738 -1790.191772 0.640625</position>
+    <size>3.950000</size>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (48)">
+    <position>2605.336670 -1482.887939 15.575700</position>
+    <size>3.950000</size>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <object name="object (3)">
+    <position>1974.885254 -1845.474487 4.180624</position>
+    <rotation>2.325001 0.000000 0.000000</rotation>
+    <model>1365</model>
+  </object>
+
+  <object name="object (4)">
+    <position>1979.133545 -1851.908691 4.198838</position>
+    <rotation>0.016813 0.000000 0.000000</rotation>
+    <model>1365</model>
+  </object>
+
+  <object name="object (6)">
+    <position>1976.385864 -1849.348267 3.078304</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>1438</model>
+  </object>
+
+  <object name="object (7)">
+    <position>1974.738892 -1849.449219 3.141797</position>
+    <rotation>-1.020000 -0.015000 0.000000</rotation>
+    <model>1439</model>
+  </object>
+
+  <object name="object (8)">
+    <position>1977.868408 -1854.681519 3.571487</position>
+    <rotation>-0.495000 0.000000 0.000000</rotation>
+    <model>1440</model>
+  </object>
+
+  <object name="object (9)">
+    <position>1981.971313 -1851.698120 3.506030</position>
+    <rotation>1.560000 0.000000 0.000000</rotation>
+    <model>1449</model>
+  </object>
+
+  <object name="object (10)">
+    <position>1980.388184 -1847.780884 3.577154</position>
+    <rotation>1.185000 0.000000 0.000000</rotation>
+    <model>3594</model>
+  </object>
+
+  <object name="object (11)">
+    <position>1987.253784 -1853.257324 3.419542</position>
+    <rotation>0.585000 0.000000 0.000000</rotation>
+    <model>3593</model>
+  </object>
+
+  <object name="object (12)">
+    <position>1995.623169 -1855.964966 3.321636</position>
+    <rotation>-0.105000 0.000000 0.000000</rotation>
+    <model>13591</model>
+  </object>
+
+  <object name="object (13)">
+    <position>1617.232544 -1759.183960 3.584302</position>
+    <rotation>0.480000 -0.030000 0.000000</rotation>
+    <model>3594</model>
+  </object>
+
+  <object name="object (14)">
+    <position>1610.594482 -1755.802734 3.584302</position>
+    <rotation>1.530000 -0.030000 0.000000</rotation>
+    <model>3594</model>
+  </object>
+
+  <object name="object (15)">
+    <position>1611.979736 -1759.665161 3.438292</position>
+    <rotation>1.154999 0.000000 0.000000</rotation>
+    <model>3593</model>
+  </object>
+
+  <object name="object (16)">
+    <position>1606.574585 -1757.669189 3.472241</position>
+    <rotation>-0.525000 0.000000 0.000000</rotation>
+    <model>1440</model>
+  </object>
+
+  <object name="object (17)">
+    <position>1604.148926 -1754.202393 4.102597</position>
+    <rotation>-0.270000 0.000000 0.000000</rotation>
+    <model>1365</model>
+  </object>
+
+  <object name="object (18)">
+    <position>2606.289307 -1454.153809 23.198231</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>1225</model>
+  </object>
+
+  <object name="object (19)">
+    <position>2607.490967 -1454.172607 23.186262</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>1225</model>
+  </object>
+
+  <object name="object (20)">
+    <position>2608.727539 -1454.189575 23.175501</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>1225</model>
+  </object>
+
+  <object name="object (21)">
+    <position>2609.854736 -1454.182007 23.180302</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>1225</model>
+  </object>
+
+  <object name="object (22)">
+    <position>2605.027344 -1454.178589 23.182497</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>1225</model>
+  </object>
+
+  <object name="object (23)">
+    <position>2603.784668 -1454.183105 23.179638</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>1225</model>
+  </object>
+
+  <object name="object (24)">
+    <position>2602.480225 -1454.150757 23.200136</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>1225</model>
+  </object>
+
+  <pickup name="nitro pickup">
+    <position>2583.812012 -1619.892578 3.741286</position>
+    <type>nitro</type>
+  </pickup>
+
+  <pickup name="repair pickup">
+    <position>2552.060303 -1734.473389 6.742188</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="nitro pickup (1)">
+    <position>2461.151123 -1869.238770 6.364945</position>
+    <type>nitro</type>
+  </pickup>
+
+  <pickup name="nitro pickup (2)">
+    <position>2458.105713 -1832.922607 6.212234</position>
+    <type>nitro</type>
+  </pickup>
+
+  <pickup name="repair pickup (1)">
+    <position>1767.272949 -1797.668579 4.484375</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="nitro pickup (3)">
+    <position>1621.815186 -1638.128784 14.046876</position>
+    <type>nitro</type>
+  </pickup>
+
+  <pickup name="nitro pickup (4)">
+    <position>2017.672363 -1895.837402 9.572569</position>
+    <type>nitro</type>
+  </pickup>
+
+  <pickup name="repair pickup (2)">
+    <position>2272.094482 -2185.392822 7.351282</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repair pickup (3)">
+    <position>2566.420654 -2051.359619 4.359375</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="nitro pickup (5)">
+    <position>2599.007080 -2049.641602 4.359375</position>
+    <type>nitro</type>
+  </pickup>
+
+  <pickup name="vehicle change pickup">
+    <position>1621.522339 -1658.840942 14.046875</position>
+    <type>vehiclechange</type>
+    <vehicle>535</vehicle>
+  </pickup>
+
+  <pickup name="vehicle change pickup (1)">
+    <position>1618.147705 -1658.840942 14.046875</position>
+    <type>vehiclechange</type>
+    <vehicle>535</vehicle>
+  </pickup>
+
+  <pickup name="vehicle change pickup (2)">
+    <position>1614.647217 -1658.840942 14.046875</position>
+    <type>vehiclechange</type>
+    <vehicle>535</vehicle>
+  </pickup>
+
+</map>

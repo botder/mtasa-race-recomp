@@ -1,0 +1,7 @@
+base referer
+rect $classCEGUI_1_1AbsoluteDim.html 7,82 153,108
+rect $classCEGUI_1_1FontDim.html 177,82 300,108
+rect $classCEGUI_1_1ImageDim.html 324,82 457,108
+rect $classCEGUI_1_1PropertyDim.html 481,82 628,108
+rect $classCEGUI_1_1UnifiedDim.html 652,82 791,108
+rect $classCEGUI_1_1WidgetDim.html 815,82 953,108

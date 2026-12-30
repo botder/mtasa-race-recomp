@@ -1,0 +1,6 @@
+base referer
+rect $classCEGUI_1_1GlobalEventSet.html 7,82 172,108
+rect $classCEGUI_1_1MouseCursor.html 196,82 348,108
+rect $classCEGUI_1_1Renderer.html 372,82 500,108
+rect $classCEGUI_1_1System.html 524,82 641,108
+rect $classCEGUI_1_1Window.html 665,82 785,108

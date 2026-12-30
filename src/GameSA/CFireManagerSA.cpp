@@ -1,0 +1,102 @@
+/*****************************************************************************
+*
+*  PROJECT:		Multi Theft Auto v1.0
+*  LICENSE:		See LICENSE in the top level directory
+*  FILE:		game_sa/CFireManagerSA.cpp
+*  PURPOSE:		Fire manager
+*  DEVELOPERS:	Ed Lyons <eai@opencoding.net>
+*               Christian Myhre Lundheim <>
+*               Cecill Etheredge <ijsf@gmx.net>
+*               Alberto Alonso <rydencillo@gmail.com>
+*
+*  Multi Theft Auto is available from http://www.multitheftauto.com/
+*
+*****************************************************************************/
+
+#include "StdInc.h"
+#include "TaskNamesSA.h"
+
+extern CGameSA * pGame;
+
+CFireManagerSA::CFireManagerSA()
+{
+	DEBUG_TRACE("CFireManagerSA::CFireManagerSA()");
+	for(int i = 0; i < MAX_FIRES; i++)
+		this->Fires[i] = new CFireSA((CFireSAInterface *)(CLASS_CFireManager + 4 + 40 * i)); // + 4 because thats the position of CFire array in CFireManager (see source)
+}
+
+CFireManagerSA::~CFireManagerSA ( void )
+{
+    for ( int i = 0; i < MAX_FIRES; i++ )
+    {
+        delete Fires [i];
+    }
+}
+
+
+VOID CFireManagerSA::ExtinguishPoint ( CVector * vecPosition, float fRadius )
+{
+	DEBUG_TRACE("VOID CFireManagerSA::ExtinguishPoint ( CVector * vecPosition, float fRadius )");
+	CVector * vecPos = (CVector *)vecPosition;
+	FLOAT fX = vecPos->fX;
+	FLOAT fY = vecPos->fY;
+	FLOAT fZ = vecPos->fZ;
+	DWORD dwFunction  = FUNC_ExtinguishPoint;
+		
+	_asm
+	{
+		mov		ecx, CLASS_CFireManager
+		push	fRadius
+		push	fZ
+		push	fY
+		push	fX
+		call	dwFunction
+	}
+}
+
+CFire * CFireManagerSA::StartFire ( CVector * vecPosition, float fSize = DEFAULT_FIRE_PARTICLE_SIZE )
+{
+	DEBUG_TRACE("CFire * CFireManagerSA::StartFire ( CVector * vecPosition, float fSize = DEFAULT_FIRE_PARTICLE_SIZE )");
+	CFire * fire = this->FindFreeFire();
+	fire->SetPosition(vecPosition);
+	fire->SetStrength(fSize);
+	fire->SetTimeToBurnOut(pGame->GetSystemTime()+5000);
+	fire->SetSilent(FALSE);
+	fire->Ignite();
+	return fire;
+}
+
+VOID CFireManagerSA::ExtinguishAllFires (  )
+{
+	DEBUG_TRACE("VOID CFireManagerSA::ExtinguishAllFires (  )");
+	CFireSA * fire;
+	for(int i = 0;i < MAX_FIRES;i++)
+	{
+		fire = (CFireSA *)this->GetFire(i);
+		if(fire && fire->IsIgnited())
+			fire->Extinguish();
+	}		
+}
+
+CFire * CFireManagerSA::GetFire ( DWORD ID )
+{
+	DEBUG_TRACE("CFire * CFireManagerSA::GetFire ( DWORD ID )");
+	if(ID < MAX_FIRES)
+		return Fires[ID];
+	else
+		return NULL;
+}
+
+CFire * CFireManagerSA::FindFreeFire (  )
+{
+	DEBUG_TRACE("CFire * CFireManagerSA::FindFreeFire (  )");
+	CFireSA * fire;
+	for(int i = 0;i < MAX_FIRES;i++)
+	{
+		fire = (CFireSA *)this->GetFire(i);
+		if(fire && !fire->IsIgnited())
+			return fire;
+	}
+	return NULL;
+}
+

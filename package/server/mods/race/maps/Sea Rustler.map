@@ -1,0 +1,213 @@
+
+<map mod="race" version="1.0">
+
+  <meta>
+    <author>Ransom</author>
+    <description>Hunter battle at sea</description>
+    <version>0</version>
+  </meta>
+
+  <options>
+    <respawn>none</respawn>
+    <duration>780</duration>
+  </options>
+
+  <spawnpoint name="Centerpoint Spawn">
+    <position>2429.433350 -4184.613770 386.726166</position>
+    <rotation>99</rotation>
+    <vehicle>476</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="1 Middle Front">
+    <position>2129.433350 -4184.613770 326.726166</position>
+    <rotation>270</rotation>
+    <vehicle>476</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="2 Middle Back">
+    <position>2729.433350 -4184.613770 266.726166</position>
+    <rotation>90</rotation>
+    <vehicle>476</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="3 Left Middle">
+    <position>2429.433350 -4484.613770 266.726166</position>
+    <rotation>360</rotation>
+    <vehicle>476</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="4 Right Middle">
+    <position>2429.433350 -3884.613770 326.726166</position>
+    <rotation>179</rotation>
+    <vehicle>476</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="5 Right Front">
+    <position>2129.433350 -3884.613770 266.726166</position>
+    <rotation>225</rotation>
+    <vehicle>476</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="6 Left Front">
+    <position>2129.433350 -4484.613770 386.726166</position>
+    <rotation>315</rotation>
+    <vehicle>476</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="7 Left Back">
+    <position>2729.433350 -4484.613770 326.726166</position>
+    <rotation>45</rotation>
+    <vehicle>476</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="8 Right Back">
+    <position>2729.433350 -3884.613770 386.726166</position>
+    <rotation>135</rotation>
+    <vehicle>476</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="Left Front Expand 1">
+    <position>2429.433350 -4784.613770 326.726166</position>
+    <rotation>360</rotation>
+    <vehicle>476</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="Left Front Expand 2">
+    <position>2129.433350 -4784.613770 266.726166</position>
+    <rotation>315</rotation>
+    <vehicle>476</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="Left Front Expand 3">
+    <position>1829.433350 -4784.613770 386.726166</position>
+    <rotation>315</rotation>
+    <vehicle>476</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="Left Front Expand 4">
+    <position>1829.433350 -4484.613770 326.726166</position>
+    <rotation>315</rotation>
+    <vehicle>476</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="Left Front Expand 5">
+    <position>1829.433350 -4184.613770 266.726166</position>
+    <rotation>270</rotation>
+    <vehicle>476</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="Right Front Expand 1">
+    <position>1829.433350 -3884.613770 386.726166</position>
+    <rotation>225</rotation>
+    <vehicle>476</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="Right Front Expand 2">
+    <position>1829.433350 -3584.613770 326.726166</position>
+    <rotation>225</rotation>
+    <vehicle>476</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="Right Front Expand 3">
+    <position>2129.433350 -3584.613770 386.726166</position>
+    <rotation>225</rotation>
+    <vehicle>476</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="Right Front Expand 4">
+    <position>2429.433350 -3584.613770 266.726166</position>
+    <rotation>179</rotation>
+    <vehicle>476</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="Right Back Expand 1">
+    <position>2729.433350 -3584.613770 326.726166</position>
+    <rotation>135</rotation>
+    <vehicle>476</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="Right Back Expand 2">
+    <position>3029.433350 -3584.613770 386.726166</position>
+    <rotation>135</rotation>
+    <vehicle>476</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="Right Back Expand 3">
+    <position>3029.433350 -3884.613770 266.726166</position>
+    <rotation>135</rotation>
+    <vehicle>476</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="Right Back Expand 4">
+    <position>3029.433350 -4184.613770 326.726166</position>
+    <rotation>90</rotation>
+    <vehicle>476</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="Left Back Expand 1">
+    <position>3029.433350 -4484.613770 386.726166</position>
+    <rotation>45</rotation>
+    <vehicle>476</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="Left Back Expand 2">
+    <position>3029.433350 -4784.613770 266.726166</position>
+    <rotation>45</rotation>
+    <vehicle>476</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="Left Back Expand 3">
+    <position>2729.433350 -4784.613770 386.726166</position>
+    <rotation>45</rotation>
+    <vehicle>476</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="Outer Ring Left Middle">
+    <position>2429.433350 -5084.613770 326.726166</position>
+    <rotation>360</rotation>
+    <vehicle>476</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="Outer Ring Left Front">
+    <position>1529.433350 -5084.613770 266.726166</position>
+    <rotation>315</rotation>
+    <vehicle>476</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="Outer Ring Middle Front">
+    <position>1529.433350 -4184.613770 326.726166</position>
+    <rotation>270</rotation>
+    <vehicle>476</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="Outer Ring Right Middle">
+    <position>2429.433350 -3284.613770 386.726166</position>
+    <rotation>179</rotation>
+    <vehicle>476</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="Outer Ring Right Back">
+    <position>3329.433350 -3284.613770 326.726166</position>
+    <rotation>135</rotation>
+    <vehicle>476</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="Outer Ring Middle Back">
+    <position>3329.433350 -4184.613770 266.726166</position>
+    <rotation>90</rotation>
+    <vehicle>476</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="Outer Ring Left Back">
+    <position>3329.433350 -5084.613770 386.726166</position>
+    <rotation>45</rotation>
+    <vehicle>476</vehicle>
+  </spawnpoint>
+
+  <pickup name="repair pickup">
+    <position>2429.433350 -4184.613770 326.726166</position>
+    <respawn>10000</respawn>
+    <type>repair</type>
+  </pickup>
+
+</map>

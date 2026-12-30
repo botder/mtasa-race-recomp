@@ -1,0 +1,5 @@
+base referer
+rect $classCEGUI_1_1ButtonBase.html 7,7 148,34
+rect $classCEGUI_1_1String.html 172,7 279,34
+rect $classCEGUI_1_1RadioButtonProperties_1_1GroupID.html 303,7 567,34
+rect $classCEGUI_1_1RadioButtonProperties_1_1Selected.html 591,7 857,34

@@ -1,0 +1,10 @@
+base referer
+rect $classCEGUI_1_1Checkbox.html 7,305 138,332
+rect $classCEGUI_1_1PushButton.html 162,305 303,332
+rect $classCEGUI_1_1RadioButton.html 327,305 474,332
+rect $classCEGUI_1_1TabButton.html 498,305 628,332
+rect $classCEGUI_1_1Window.html 256,156 376,183
+rect $classCEGUI_1_1PropertySet.html 167,81 308,108
+rect $classCEGUI_1_1PropertyReceiver.html 150,7 326,33
+rect $classCEGUI_1_1EventSet.html 332,81 460,108
+rect $classCEGUI_1_1Thumb.html 175,380 290,407

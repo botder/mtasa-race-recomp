@@ -1,0 +1,6 @@
+base referer
+rect $classCEGUI_1_1Listbox.html 116,231 231,258
+rect $classCEGUI_1_1Window.html 113,156 233,183
+rect $classCEGUI_1_1PropertySet.html 24,82 165,108
+rect $classCEGUI_1_1PropertyReceiver.html 7,7 183,34
+rect $classCEGUI_1_1EventSet.html 189,82 317,108

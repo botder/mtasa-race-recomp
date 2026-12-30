@@ -1,0 +1,1267 @@
+
+<map mod="race" version="1.0">
+
+  <meta>
+    <author>BLASTAxerox</author>
+    <description>Marathon around the entire state.  Watch the damage meters.  Respect to the BLASTA crew.</description>
+    <version>0</version>
+  </meta>
+
+  <options>
+    <respawn>timelimit</respawn>
+    <duration>780</duration>
+  </options>
+
+  <spawnpoint name="spawnpoint 17">
+    <position>2297.946045 -2204.122314 5.762500</position>
+    <rotation>46</rotation>
+    <vehicle>541</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (24)">
+    <position>2301.946045 -2204.122314 5.762500</position>
+    <rotation>46</rotation>
+    <vehicle>541</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (25)">
+    <position>2305.696045 -2204.122314 5.762500</position>
+    <rotation>46</rotation>
+    <vehicle>541</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (27)">
+    <position>2309.446045 -2204.122314 5.762500</position>
+    <rotation>46</rotation>
+    <vehicle>541</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (28)">
+    <position>2313.196045 -2204.122314 5.762500</position>
+    <rotation>46</rotation>
+    <vehicle>541</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (29)">
+    <position>2316.946045 -2204.122314 5.762500</position>
+    <rotation>46</rotation>
+    <vehicle>541</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (30)">
+    <position>2320.696045 -2204.122314 5.762500</position>
+    <rotation>46</rotation>
+    <vehicle>541</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (31)">
+    <position>2324.696045 -2204.122314 5.762500</position>
+    <rotation>46</rotation>
+    <vehicle>541</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (32)">
+    <position>2320.021729 -2225.397949 5.762500</position>
+    <rotation>46</rotation>
+    <vehicle>541</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (33)">
+    <position>2323.521729 -2225.397949 5.762500</position>
+    <rotation>46</rotation>
+    <vehicle>541</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (34)">
+    <position>2327.021729 -2225.397949 5.762500</position>
+    <rotation>46</rotation>
+    <vehicle>541</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (35)">
+    <position>2330.771729 -2225.397949 5.762500</position>
+    <rotation>46</rotation>
+    <vehicle>541</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (37)">
+    <position>2334.521729 -2225.397949 5.762500</position>
+    <rotation>46</rotation>
+    <vehicle>541</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (38)">
+    <position>2338.271729 -2225.397949 5.762500</position>
+    <rotation>46</rotation>
+    <vehicle>541</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (39)">
+    <position>2342.021729 -2225.397949 5.762500</position>
+    <rotation>46</rotation>
+    <vehicle>541</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (40)">
+    <position>2345.771729 -2225.397949 5.762500</position>
+    <rotation>46</rotation>
+    <vehicle>541</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (41)">
+    <position>2341.745605 -2247.004883 5.762500</position>
+    <rotation>46</rotation>
+    <vehicle>541</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (43)">
+    <position>2345.495605 -2247.004883 5.762500</position>
+    <rotation>46</rotation>
+    <vehicle>541</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (44)">
+    <position>2349.245605 -2247.004883 5.762500</position>
+    <rotation>46</rotation>
+    <vehicle>541</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (45)">
+    <position>2353.245605 -2247.004883 5.762500</position>
+    <rotation>46</rotation>
+    <vehicle>541</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (46)">
+    <position>2357.245605 -2247.004883 5.762500</position>
+    <rotation>46</rotation>
+    <vehicle>541</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (47)">
+    <position>2361.495605 -2247.004883 5.762500</position>
+    <rotation>46</rotation>
+    <vehicle>541</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (49)">
+    <position>2365.745605 -2247.004883 5.762500</position>
+    <rotation>46</rotation>
+    <vehicle>541</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (50)">
+    <position>2355.908691 -2260.962158 5.762500</position>
+    <rotation>46</rotation>
+    <vehicle>541</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (52)">
+    <position>2359.658691 -2260.962158 5.762500</position>
+    <rotation>46</rotation>
+    <vehicle>541</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (53)">
+    <position>2363.658691 -2260.962158 5.762500</position>
+    <rotation>46</rotation>
+    <vehicle>541</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (54)">
+    <position>2367.658691 -2260.962158 5.762500</position>
+    <rotation>46</rotation>
+    <vehicle>541</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (55)">
+    <position>2371.908691 -2260.962158 5.762500</position>
+    <rotation>46</rotation>
+    <vehicle>541</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (56)">
+    <position>2375.908691 -2260.962158 5.762500</position>
+    <rotation>46</rotation>
+    <vehicle>541</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (57)">
+    <position>2379.908691 -2260.962158 5.762500</position>
+    <rotation>46</rotation>
+    <vehicle>541</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (30)">
+    <position>2256.738037 -2141.707764 6.137319</position>
+    <rotation>226</rotation>
+    <vehicle>541</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (31)">
+    <position>2252.400635 -2145.658691 6.137319</position>
+    <rotation>226</rotation>
+    <vehicle>541</vehicle>
+  </spawnpoint>
+
+  <checkpoint name="checkpoint 1">
+    <position>2291.158203 -2182.595215 5.062500</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 2">
+    <position>2255.332764 -2202.625488 11.647839</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 3">
+    <position>2280.952148 -2247.621094 12.551125</position>
+    <size>3.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 4">
+    <position>2248.738525 -2315.433105 12.546875</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 5">
+    <position>2166.909180 -2550.326904 12.546875</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 6">
+    <position>2059.569824 -2677.609863 13.296162</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 8">
+    <position>1443.996338 -2677.751465 12.546875</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 9">
+    <position>1317.475586 -2518.891846 12.375000</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 10">
+    <position>1165.597656 -2416.957764 9.630905</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 11">
+    <position>1028.737305 -2229.466309 12.157652</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 12">
+    <position>1041.410034 -2074.535645 12.148438</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 13">
+    <position>1046.822998 -1871.879395 12.249804</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 14">
+    <position>919.392517 -1780.758545 12.546875</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 15">
+    <position>715.771667 -1762.383667 13.615899</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 16">
+    <position>422.905365 -1710.329834 8.621863</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 17">
+    <position>178.051971 -1599.502563 13.118237</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 18">
+    <position>-18.411652 -1517.923096 0.827274</position>
+    <size>3.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 19">
+    <position>-146.614624 -1422.636475 1.695313</position>
+    <size>3.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 20">
+    <position>-126.543556 -1303.414429 1.981517</position>
+    <size>2.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 21">
+    <position>-55.622211 -1353.580566 10.267225</position>
+    <size>2.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 22">
+    <position>-157.923706 -1481.254272 11.804688</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 23">
+    <position>-299.709106 -1732.906860 14.205875</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 24">
+    <position>-360.965118 -2007.997681 27.196903</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 25">
+    <position>-313.248230 -2218.353760 27.747509</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 26">
+    <position>-244.708344 -2341.584717 30.293955</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 27">
+    <position>-113.144638 -2438.997803 37.406136</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 28">
+    <position>9.479591 -2671.712891 39.329773</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 29">
+    <position>-132.927811 -2881.101807 38.179688</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 30">
+    <position>-447.321472 -2814.705078 50.103939</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 31">
+    <position>-708.886963 -2788.818115 52.496284</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 32">
+    <position>-938.396606 -2872.202393 69.222099</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 33">
+    <position>-1047.639404 -2857.329346 66.718750</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 34">
+    <position>-1266.667480 -2866.432129 61.851902</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 35">
+    <position>-1456.141724 -2851.506104 46.834293</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 36">
+    <position>-1681.852417 -2691.180176 47.295723</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 37">
+    <position>-1900.533325 -2614.770020 56.825584</position>
+    <size>2.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 38">
+    <position>-2025.259644 -2648.864502 55.738701</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 39">
+    <position>-2247.360840 -2625.200439 47.030651</position>
+    <size>2.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 40">
+    <position>-2457.328125 -2416.413330 31.263847</position>
+    <size>3.950000</size>
+    <color>250 250 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 41">
+    <position>-2558.417236 -2168.774658 28.974155</position>
+    <size>2.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 42">
+    <position>-2676.211182 -2065.402588 33.689285</position>
+    <size>2.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 43">
+    <position>-2785.792236 -2011.570068 37.036888</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 44">
+    <position>-2910.423828 -1871.976563 31.910292</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 45">
+    <position>-2928.311523 -1571.189087 10.204504</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 46">
+    <position>-2908.387695 -1162.452881 8.492188</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 47">
+    <position>-2865.638428 -827.903381 6.160194</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 48">
+    <position>-2808.617188 -508.401794 6.039063</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 49">
+    <position>-2819.365479 -450.577271 6.039062</position>
+    <size>3.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 50">
+    <position>-2809.276367 -201.688248 6.031250</position>
+    <size>3.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 51">
+    <position>-2809.165527 250.629761 6.031250</position>
+    <size>3.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 52">
+    <position>-2854.056641 391.000763 3.351563</position>
+    <size>3.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 53">
+    <position>-2824.330566 565.572510 4.399193</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 54">
+    <position>-2850.912354 718.203369 27.041256</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 55">
+    <position>-2848.674072 815.380371 38.907745</position>
+    <size>3.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 56">
+    <position>-2797.795654 827.217285 45.707191</position>
+    <size>3.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 57">
+    <position>-2762.918945 808.299927 51.768005</position>
+    <size>3.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 58">
+    <position>-2751.274658 863.194702 63.063362</position>
+    <size>3.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 59">
+    <position>-2751.023438 974.306213 53.304688</position>
+    <size>3.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 60">
+    <position>-2729.812256 1080.744141 45.427868</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 61">
+    <position>-2692.200195 1219.546265 54.407654</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 62">
+    <position>-2681.575684 1349.079956 54.812500</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 63">
+    <position>-2681.533447 1683.331909 66.564423</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 64">
+    <position>-2673.542480 2185.192383 54.421875</position>
+    <size>3.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 65">
+    <position>-2718.512695 2296.163574 60.203903</position>
+    <size>3.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 66">
+    <position>-2773.281250 2370.963867 76.756203</position>
+    <size>3.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 67">
+    <position>-2767.705566 2507.955078 94.988297</position>
+    <size>3.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 68">
+    <position>-2558.616699 2671.046387 69.386459</position>
+    <size>3.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 69">
+    <position>-2271.201416 2676.966309 54.429688</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 70">
+    <position>-1989.145996 2618.673340 49.363205</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 71">
+    <position>-1886.806396 2632.470703 49.785339</position>
+    <size>3.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 72">
+    <position>-1770.844849 2714.173584 58.020103</position>
+    <size>3.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 73">
+    <position>-1643.088867 2723.472168 57.496277</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 74">
+    <position>-1462.308716 2731.418213 64.791664</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 75">
+    <position>-1250.716309 2676.147461 46.594547</position>
+    <size>3.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 76">
+    <position>-958.904480 2718.262939 44.867188</position>
+    <size>3.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 77">
+    <position>-744.989136 2731.855469 45.352978</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 78">
+    <position>-585.345886 2748.756836 59.918793</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 79">
+    <position>-408.654999 2717.490479 61.214233</position>
+    <size>3.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 80">
+    <position>-360.140564 2663.752197 63.714981</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 81">
+    <position>-230.703461 2634.952148 61.750511</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 82">
+    <position>-45.107487 2639.244141 62.504425</position>
+    <size>3.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 83">
+    <position>123.025604 2721.593750 51.947701</position>
+    <size>3.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 84">
+    <position>227.614075 2749.722168 58.843750</position>
+    <size>2.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 85">
+    <position>415.403900 2691.183594 59.372467</position>
+    <size>3.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 86">
+    <position>589.373718 2657.412354 38.553780</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 87">
+    <position>805.005859 2644.925537 13.025440</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 88">
+    <position>987.228394 2574.984131 9.674969</position>
+    <size>3.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 89">
+    <position>1144.063110 2488.662598 9.566889</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 90">
+    <position>1449.788208 2476.460693 5.742079</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 91">
+    <position>1611.892090 2453.699219 5.842878</position>
+    <size>3.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 92">
+    <position>1790.476807 2480.536621 5.820313</position>
+    <size>3.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 93">
+    <position>1986.342896 2533.949463 5.793201</position>
+    <size>3.250000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 94">
+    <position>2361.506348 2613.210938 5.742455</position>
+    <size>3.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 95">
+    <position>2534.591309 2598.402344 3.859375</position>
+    <size>3.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 96">
+    <position>2717.913086 2368.404785 5.742079</position>
+    <size>3.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 97">
+    <position>2728.098145 2236.046143 5.744665</position>
+    <size>3.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 98">
+    <position>2706.329346 2051.249512 5.741999</position>
+    <size>3.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 99">
+    <position>2706.307129 1834.508911 5.734375</position>
+    <size>3.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 100">
+    <position>2707.458740 1570.685547 5.734375</position>
+    <size>3.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 101">
+    <position>2707.286621 1247.785156 5.734375</position>
+    <size>3.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 102">
+    <position>2643.024414 913.374329 5.734375</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 103">
+    <position>2505.240723 839.559326 5.734375</position>
+    <size>3.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 104">
+    <position>2320.911621 832.038086 5.734375</position>
+    <size>3.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 105">
+    <position>2119.781494 832.187805 5.734375</position>
+    <size>3.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 106">
+    <position>2035.920898 853.527710 5.734375</position>
+    <size>3.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 107">
+    <position>1820.161743 853.170593 9.583978</position>
+    <size>3.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 108">
+    <position>1787.192261 816.341064 9.815653</position>
+    <size>3.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 109">
+    <position>1772.295166 672.407166 16.267727</position>
+    <size>3.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 110">
+    <position>1740.889160 499.227142 28.089651</position>
+    <size>3.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 111">
+    <position>1699.680176 346.211548 28.611513</position>
+    <size>2.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 112">
+    <position>1847.567017 274.000702 23.349161</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 113">
+    <position>2120.930908 316.744202 32.956276</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 114">
+    <position>2337.223145 320.153259 31.664063</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 115">
+    <position>2551.721680 288.764893 28.478411</position>
+    <size>2.500000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 116">
+    <position>2656.142334 303.805603 38.457611</position>
+    <size>2.800000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 117">
+    <position>2747.208740 212.439941 25.411884</position>
+    <size>2.800000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 118">
+    <position>2766.717773 115.511688 23.276041</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 119">
+    <position>2748.312256 -154.521835 31.641743</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 120">
+    <position>2797.438721 -432.721344 20.656015</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 121">
+    <position>2886.092285 -634.659424 9.835938</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 122">
+    <position>2870.607910 -964.850708 9.875000</position>
+    <size>3.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 123">
+    <position>2868.566650 -1067.720215 9.875000</position>
+    <size>3.000000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 124">
+    <position>2905.595215 -1240.896118 10.061683</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 125">
+    <position>2917.177002 -1551.147583 10.046875</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 126">
+    <position>2847.508789 -1813.135254 9.882706</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 127">
+    <position>2835.488037 -2062.303467 9.929688</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 128">
+    <position>2760.572266 -2156.664307 10.101563</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 129">
+    <position>2566.738525 -2162.884766 12.151752</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 130">
+    <position>2373.265137 -2193.624023 12.546875</position>
+    <size>3.950000</size>
+    <color>255 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint 131">
+    <position>2293.308838 -2270.947754 12.375000</position>
+    <size>3.950000</size>
+    <color>255 255 255</color>
+  </checkpoint>
+
+  <pickup name="nitropickup 1">
+    <position>21.656303 -2647.366455 40.717674</position>
+    <type>nitro</type>
+  </pickup>
+
+  <pickup name="nitropickup 2">
+    <position>-1610.647217 -2717.554199 49.039063</position>
+    <type>nitro</type>
+  </pickup>
+
+  <pickup name="nitropickup 3">
+    <position>-1606.328125 -2714.232178 48.789063</position>
+    <type>nitro</type>
+  </pickup>
+
+  <pickup name="nitropickup 4">
+    <position>-1604.872437 -2707.842041 49.033474</position>
+    <type>nitro</type>
+  </pickup>
+
+  <pickup name="nitropickup 5">
+    <position>-2870.183594 330.187195 12.397606</position>
+    <type>nitro</type>
+  </pickup>
+
+  <pickup name="nitropickup 6">
+    <position>-2877.091553 481.737000 5.664063</position>
+    <type>nitro</type>
+  </pickup>
+
+  <pickup name="nitropickup 7">
+    <position>-1329.058350 2672.041748 50.062500</position>
+    <type>nitro</type>
+  </pickup>
+
+  <pickup name="nitropickup 8">
+    <position>-273.895203 2612.205566 63.108154</position>
+    <type>nitro</type>
+  </pickup>
+
+  <pickup name="nitropickup 9">
+    <position>1784.718750 2481.264648 7.079647</position>
+    <type>nitro</type>
+  </pickup>
+
+  <pickup name="nitropickup 10">
+    <position>2784.995605 132.692307 21.800108</position>
+    <type>nitro</type>
+  </pickup>
+
+  <pickup name="nitropickup 11">
+    <position>2857.731445 -2000.554443 11.186659</position>
+    <type>nitro</type>
+  </pickup>
+
+  <pickup name="repairpickup 1">
+    <position>1437.886475 -2676.295166 13.296875</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repairpickup 2">
+    <position>1278.390625 -2505.641357 12.544678</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repairpickup 3">
+    <position>1062.817017 -2287.587402 13.171875</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repairpickup 4">
+    <position>999.205688 -1818.756714 14.194443</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repairpickup 5">
+    <position>260.857422 -1708.961792 8.459833</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repairpickup 6">
+    <position>-17.960659 -1518.401489 1.827275</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repairpickup 7">
+    <position>-319.876099 -2246.566895 30.936333</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repairpickup 8">
+    <position>17.576225 -2647.662598 40.470741</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repairpickup 9">
+    <position>-301.225891 -2836.771484 42.124531</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repairpickup 10">
+    <position>-864.772522 -2843.303955 63.535717</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repairpickup 11">
+    <position>-1538.208374 -2775.128418 48.980324</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repairpickup 12">
+    <position>-1530.918335 -2766.528564 48.783478</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repairpickup 13">
+    <position>-1525.676758 -2758.172852 48.789063</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repairpickup 14">
+    <position>-1534.158081 -2771.528076 49.283474</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repairpickup 16">
+    <position>-2415.076660 -2532.666504 43.354126</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repairpickup 17">
+    <position>-2758.261475 -2049.560303 38.931351</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repairpickup 18">
+    <position>-2910.178955 -1413.680176 11.904446</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repairpickup 19">
+    <position>-2859.656982 -809.112732 7.296837</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repairpickup 20">
+    <position>-2822.651367 -133.213043 8.272231</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repairpickup 21">
+    <position>-2821.590820 70.316536 8.085950</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repairpickup 22">
+    <position>-2874.901855 462.956543 5.107872</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repairpickup 23">
+    <position>-2741.518066 809.467529 53.320000</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repairpickup 24">
+    <position>-2730.226074 1037.994873 52.998466</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repairpickup 25">
+    <position>-2660.981934 1226.532471 55.828125</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repairpickup 26">
+    <position>-2676.076904 2187.436768 55.921875</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repairpickup 27">
+    <position>-1768.892578 2697.247070 60.073772</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repairpickup 28">
+    <position>-1507.739502 2743.696289 65.633987</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repairpickup 29">
+    <position>-1328.340942 2677.236572 50.312500</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repairpickup 30">
+    <position>-1327.569580 2683.054688 50.312500</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repairpickup 33">
+    <position>-311.441620 2621.520996 64.189003</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repairpickup 34">
+    <position>480.184570 2646.945068 54.521492</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repairpickup 35">
+    <position>839.185669 2613.021973 12.195797</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repairpickup 36">
+    <position>1138.339844 2491.308594 11.044739</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repairpickup 37">
+    <position>2406.510254 2641.059326 11.601742</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repairpickup 38">
+    <position>2741.988281 2296.389404 8.454338</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repairpickup 40">
+    <position>2293.088867 817.708862 8.938257</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repairpickup 41">
+    <position>1701.939331 327.599731 26.710657</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repairpickup 42">
+    <position>2707.320313 -205.267609 31.111633</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repairpickup 43">
+    <position>2907.688965 -663.118469 11.330599</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repairpickup 44">
+    <position>2865.395508 -649.993591 11.262730</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repairpickup 45">
+    <position>2881.503906 -1698.963013 11.296875</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repairpickup 46">
+    <position>2857.283447 -1916.056885 11.180592</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="nitro pickup">
+    <position>-2366.606201 -2535.060303 42.157223</position>
+    <type>nitro</type>
+  </pickup>
+
+  <pickup name="repair pickup">
+    <position>-2872.024170 -809.566345 7.546837</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="nitro pickup">
+    <position>2690.151611 1474.911621 9.439501</position>
+    <type>nitro</type>
+  </pickup>
+
+</map>

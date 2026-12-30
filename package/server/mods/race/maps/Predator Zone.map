@@ -1,0 +1,317 @@
+
+<map mod="race" version="1.0">
+
+  <meta>
+    <author>erorr404 + Ransom</author>
+    <description>A police boat deathmatch enclosed by rock barriers (barriers made by Ransom).</description>
+    <version>0</version>
+  </meta>
+
+  <options>
+    <time>9:0</time>
+    <weather>3</weather>
+    <respawn>timelimit</respawn>
+    <respawntime>10</respawntime>
+    <duration>300</duration>
+  </options>
+
+  <spawnpoint name="spawnpoint">
+    <position>3413.541016 463.980804 0.562383</position>
+    <rotation>90</rotation>
+    <vehicle>430</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (1)">
+    <position>2941.802734 465.534851 0.562383</position>
+    <rotation>270</rotation>
+    <vehicle>430</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (2)">
+    <position>3193.115967 689.606689 0.562383</position>
+    <rotation>181</rotation>
+    <vehicle>430</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (3)">
+    <position>3193.087158 240.306427 0.562383</position>
+    <vehicle>430</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (4)">
+    <position>3341.675293 325.782684 1.184064</position>
+    <rotation>49</rotation>
+    <vehicle>430</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (5)">
+    <position>3030.117676 317.595978 0.742252</position>
+    <rotation>319</rotation>
+    <vehicle>430</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (6)">
+    <position>3039.524414 624.461304 0.353409</position>
+    <rotation>220</rotation>
+    <vehicle>430</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (7)">
+    <position>3338.216797 609.435486 0.391707</position>
+    <rotation>133</rotation>
+    <vehicle>430</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (8)">
+    <position>3101.343506 261.737244 0.775520</position>
+    <rotation>334</rotation>
+    <vehicle>430</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (9)">
+    <position>3276.709229 269.092651 0.389836</position>
+    <rotation>36</rotation>
+    <vehicle>430</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (10)">
+    <position>3386.371826 386.078918 0.564665</position>
+    <rotation>61</rotation>
+    <vehicle>430</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (11)">
+    <position>3385.748291 545.424438 0.430832</position>
+    <rotation>123</rotation>
+    <vehicle>430</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (12)">
+    <position>3269.982178 658.904541 1.221663</position>
+    <rotation>147</rotation>
+    <vehicle>430</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (13)">
+    <position>3112.071533 672.573242 0.562383</position>
+    <rotation>204</rotation>
+    <vehicle>430</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (14)">
+    <position>2968.731201 555.380920 0.562383</position>
+    <rotation>239</rotation>
+    <vehicle>430</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (15)">
+    <position>2974.847168 384.651642 0.562383</position>
+    <rotation>305</rotation>
+    <vehicle>430</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (16)">
+    <position>3404.185059 507.668762 1.031651</position>
+    <rotation>113</rotation>
+    <vehicle>430</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (17)">
+    <position>3365.227051 581.021851 0.617698</position>
+    <rotation>125</rotation>
+    <vehicle>430</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (18)">
+    <position>3305.557129 638.437378 0.852694</position>
+    <rotation>145</rotation>
+    <vehicle>430</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (19)">
+    <position>3234.528809 678.229065 0.852694</position>
+    <rotation>157</rotation>
+    <vehicle>430</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (20)">
+    <position>3150.187988 686.437927 1.258558</position>
+    <rotation>191</rotation>
+    <vehicle>430</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (21)">
+    <position>3072.492676 650.633057 0.367497</position>
+    <rotation>214</rotation>
+    <vehicle>430</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (22)">
+    <position>3000.283203 593.098755 1.160181</position>
+    <rotation>221</rotation>
+    <vehicle>430</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (23)">
+    <position>2949.774414 509.365784 0.672842</position>
+    <rotation>251</rotation>
+    <vehicle>430</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (24)">
+    <position>2953.843262 421.866028 1.091926</position>
+    <rotation>294</rotation>
+    <vehicle>430</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (25)">
+    <position>2999.832520 348.142181 0.898289</position>
+    <rotation>310</rotation>
+    <vehicle>430</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (26)">
+    <position>3062.689453 285.448853 1.050205</position>
+    <rotation>324</rotation>
+    <vehicle>430</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (27)">
+    <position>3146.229248 245.884155 0.413763</position>
+    <rotation>349</rotation>
+    <vehicle>430</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (28)">
+    <position>3235.750732 249.756088 0.790210</position>
+    <rotation>20</rotation>
+    <vehicle>430</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (29)">
+    <position>3313.407715 293.616089 0.899087</position>
+    <rotation>45</rotation>
+    <vehicle>430</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (30)">
+    <position>3367.530273 354.899506 0.410401</position>
+    <rotation>55</rotation>
+    <vehicle>430</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (31)">
+    <position>3403.416748 423.571472 0.578136</position>
+    <rotation>74</rotation>
+    <vehicle>430</vehicle>
+  </spawnpoint>
+
+  <object name="object">
+    <position>3194.975098 465.786926 -2.950260</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>1243</model>
+  </object>
+
+  <object name="object (1)">
+    <position>3533.932373 439.554260 1.751801</position>
+    <rotation>1.050000 0.000000 0.000000</rotation>
+    <model>9289</model>
+  </object>
+
+  <object name="object (2)">
+    <position>3438.254150 294.438751 21.572479</position>
+    <rotation>0.735000 0.000000 0.000000</rotation>
+    <model>9289</model>
+  </object>
+
+  <object name="object (3)">
+    <position>3304.520508 172.286819 15.786537</position>
+    <rotation>0.675000 0.000000 0.000000</rotation>
+    <model>9289</model>
+  </object>
+
+  <object name="object (5)">
+    <position>2832.680908 473.499878 5.256668</position>
+    <rotation>-1.650000 0.000000 0.000000</rotation>
+    <model>9289</model>
+  </object>
+
+  <object name="object (7)">
+    <position>3154.968506 43.398209 207.032867</position>
+    <rotation>0.045001 0.000000 0.000000</rotation>
+    <model>9289</model>
+  </object>
+
+  <object name="object (8)">
+    <position>2868.422607 298.009369 18.893366</position>
+    <rotation>-1.125000 0.000000 0.000000</rotation>
+    <model>9289</model>
+  </object>
+
+  <object name="object (10)">
+    <position>2987.920654 161.751175 3.638100</position>
+    <rotation>-0.720001 0.000000 0.000000</rotation>
+    <model>9289</model>
+  </object>
+
+  <object name="object (14)">
+    <position>3576.295410 608.066162 13.986490</position>
+    <rotation>1.575000 0.000000 0.000000</rotation>
+    <model>9289</model>
+  </object>
+
+  <object name="object (15)">
+    <position>3512.578613 755.244568 5.819134</position>
+    <rotation>2.325001 0.000000 0.000000</rotation>
+    <model>9289</model>
+  </object>
+
+  <object name="object (16)">
+    <position>3191.028076 811.075439 0.431671</position>
+    <rotation>3.285002 0.000000 0.000000</rotation>
+    <model>9289</model>
+  </object>
+
+  <object name="object (17)">
+    <position>3368.731689 831.384766 25.011639</position>
+    <rotation>2.970000 0.000000 0.000000</rotation>
+    <model>9289</model>
+  </object>
+
+  <object name="object (18)">
+    <position>3033.254395 744.581604 3.384232</position>
+    <rotation>3.735000 0.015000 0.000000</rotation>
+    <model>9289</model>
+  </object>
+
+  <object name="object (19)">
+    <position>2895.186035 627.883484 11.574158</position>
+    <rotation>3.915001 0.015000 0.000000</rotation>
+    <model>9289</model>
+  </object>
+
+  <pickup name="repair pickup (3)">
+    <position>2844.971680 464.675293 1.471368</position>
+    <respawn>300000</respawn>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repair pickup">
+    <position>3512.476807 460.095703 1.133722</position>
+    <respawn>300000</respawn>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repair pickup (1)">
+    <position>3192.720947 141.001434 1.862933</position>
+    <respawn>300000</respawn>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repair pickup (2)">
+    <position>3193.142334 786.230408 1.200621</position>
+    <respawn>300000</respawn>
+    <type>repair</type>
+  </pickup>
+
+</map>

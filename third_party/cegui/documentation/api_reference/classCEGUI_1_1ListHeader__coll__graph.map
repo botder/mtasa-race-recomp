@@ -1,0 +1,9 @@
+base referer
+rect $classCEGUI_1_1Window.html 425,1053 545,1080
+rect $classCEGUI_1_1ListHeaderSegment.html 935,1083 1124,1109
+rect $classCEGUI_1_1String.html 8,1223 115,1249
+rect $classCEGUI_1_1ListHeaderProperties_1_1ColumnsMovable.html 875,1133 1184,1160
+rect $classCEGUI_1_1ListHeaderProperties_1_1SortColumnID.html 885,1184 1173,1211
+rect $classCEGUI_1_1ListHeaderProperties_1_1SortDirection.html 888,1235 1171,1261
+rect $classCEGUI_1_1ListHeaderProperties_1_1SortSettingEnabled.html 869,1285 1189,1312
+rect $classCEGUI_1_1ListHeaderProperties_1_1ColumnsSizable.html 879,1336 1180,1363

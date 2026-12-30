@@ -1,0 +1,387 @@
+
+<map mod="race" version="1.0">
+
+  <meta>
+    <author>DominionSpy</author>
+    <version>1</version>
+  </meta>
+
+  <options>
+    <respawn>timelimit</respawn>
+  </options>
+
+  <spawnpoint name="spawnpoint">
+    <position>-2389.578125 -2214.670410 32.949440</position>
+    <rotation>339</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (1)">
+    <position>-2392.252930 -2214.180420 32.949440</position>
+    <rotation>330</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (2)">
+    <position>-2394.579834 -2212.746582 32.949440</position>
+    <rotation>320</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (3)">
+    <position>-2396.306396 -2210.714844 32.949440</position>
+    <rotation>306</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (4)">
+    <position>-2397.809570 -2208.184326 32.949440</position>
+    <rotation>299</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (5)">
+    <position>-2399.312988 -2205.918945 32.949440</position>
+    <rotation>294</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (6)">
+    <position>-2399.995117 -2203.309814 32.949440</position>
+    <rotation>289</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (7)">
+    <position>-2400.803223 -2200.634766 32.949440</position>
+    <rotation>283</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (8)">
+    <position>-2399.014648 -2198.862793 33.049061</position>
+    <rotation>283</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (9)">
+    <position>-2397.885010 -2201.359863 33.049061</position>
+    <rotation>283</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (10)">
+    <position>-2396.909424 -2203.780029 33.049061</position>
+    <rotation>283</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (11)">
+    <position>-2395.947266 -2205.830811 33.049061</position>
+    <rotation>294</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (12)">
+    <position>-2394.802246 -2208.066406 33.049061</position>
+    <rotation>299</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (13)">
+    <position>-2393.323975 -2210.062988 33.049061</position>
+    <rotation>311</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (14)">
+    <position>-2391.734131 -2211.275879 33.049061</position>
+    <rotation>318</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (15)">
+    <position>-2389.888916 -2212.269531 33.049061</position>
+    <rotation>327</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <checkpoint name="Red CP means DANGER">
+    <position>-2375.774414 -2196.347656 32.376450</position>
+    <color>0 127 255</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (1)">
+    <position>-2264.348389 -2142.104492 55.736046</position>
+    <color>0 127 255</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (2)">
+    <position>-2159.435059 -2035.847534 91.579437</position>
+    <color>0 127 255</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (3)">
+    <position>-2100.626465 -1895.320435 108.437828</position>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (4)">
+    <position>-2224.203369 -2053.038818 118.907944</position>
+    <color>0 127 255</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (8)">
+    <position>-2447.318848 -2078.869141 125.247055</position>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (9)">
+    <position>-2650.554932 -1738.042603 255.883133</position>
+    <size>2.000000</size>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (10)">
+    <position>-2527.512695 -1888.938721 292.397339</position>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (11)">
+    <position>-2595.420410 -1629.863037 342.773773</position>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (12)">
+    <position>-2535.420166 -1803.148682 374.660706</position>
+    <color>0 127 255</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (13)">
+    <position>-2552.514404 -1665.189087 398.664398</position>
+    <color>0 127 255</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (14)">
+    <position>-2453.464355 -1811.288330 408.091034</position>
+    <color>0 127 255</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (15)">
+    <position>-2452.603516 -1719.869507 430.104004</position>
+    <color>0 127 255</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (16)">
+    <position>-2345.384766 -1818.355103 432.681335</position>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (17)">
+    <position>-2284.734375 -1707.906860 475.619873</position>
+    <color>0 127 255</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (20)">
+    <position>-2344.427002 -1653.260254 482.703125</position>
+    <color>0 127 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (21)">
+    <position>-2325.919922 -1591.638306 482.742554</position>
+    <color>0 127 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (22)">
+    <position>-2285.092041 -1636.743042 482.674896</position>
+    <color>0 127 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (24)">
+    <position>-2285.071777 -1708.294067 475.549225</position>
+    <color>0 127 255</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (25)">
+    <position>-2334.770996 -1816.972534 433.799133</position>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (26)">
+    <position>-2437.827148 -1722.263794 432.142700</position>
+    <color>0 127 255</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (27)">
+    <position>-2433.929199 -1803.542603 409.970245</position>
+    <color>0 127 255</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (28)">
+    <position>-2521.479492 -1701.640015 401.313538</position>
+    <color>0 127 255</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (29)">
+    <position>-2480.704590 -1485.082275 390.169312</position>
+    <color>0 127 255</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (30)">
+    <position>-2346.176514 -1446.847534 382.072876</position>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (31)">
+    <position>-2261.302246 -1481.224365 377.811676</position>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (32)">
+    <position>-2202.606934 -1721.875366 375.677185</position>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (33)">
+    <position>-2196.756348 -1554.116577 360.668304</position>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (34)">
+    <position>-2264.491943 -1436.594482 354.593018</position>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (35)">
+    <position>-2415.792969 -1391.655151 358.163055</position>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (36)">
+    <position>-2548.904053 -1499.605591 358.023438</position>
+    <color>0 127 255</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (37)">
+    <position>-2473.847900 -1391.157349 341.243469</position>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (38)">
+    <position>-2335.296387 -1309.939819 308.650269</position>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (39)">
+    <position>-2496.405762 -1270.575806 274.637756</position>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (41)">
+    <position>-2657.933594 -1391.255737 254.761871</position>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (42)">
+    <position>-2612.766602 -1286.865479 220.295731</position>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (43)">
+    <position>-2615.207031 -1196.706299 198.739807</position>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (44)">
+    <position>-2510.909424 -1125.051880 176.351563</position>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (45)">
+    <position>-2612.652344 -1155.372070 169.794922</position>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (46)">
+    <position>-2721.923584 -1281.483887 152.496368</position>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (47)">
+    <position>-2753.902588 -1416.975098 139.978943</position>
+    <color>0 127 255</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (48)">
+    <position>-2767.783447 -1640.868774 140.411774</position>
+    <color>0 127 255</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (49)">
+    <position>-2819.552246 -1804.219482 138.033844</position>
+    <color>0 127 255</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (50)">
+    <position>-2774.612305 -1904.828857 116.966248</position>
+    <size>0.700000</size>
+    <color>0 127 255</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (52)">
+    <position>-2655.751953 -2115.400879 71.627220</position>
+    <color>0 127 255</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (53)">
+    <position>-2489.480225 -2133.208252 53.185547</position>
+    <color>0 127 255</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (54)">
+    <position>-2335.838867 -2161.555908 41.500835</position>
+    <color>255 0 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (55)">
+    <position>-2375.783936 -2196.322510 32.338516</position>
+    <color>255 239 0</color>
+  </checkpoint>
+
+  <object name="object">
+    <position>-2367.477783 -2187.626709 32.561180</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>2780</model>
+  </object>
+
+  <object name="object (1)">
+    <position>-2362.699219 -2194.435791 32.645840</position>
+    <rotation>2.775001 0.000000 0.000000</rotation>
+    <model>2780</model>
+  </object>
+
+  <object name="object (2)">
+    <position>-2525.923584 -1696.326660 401.407379</position>
+    <rotation>0.060000 0.000000 0.000000</rotation>
+    <model>3264</model>
+  </object>
+
+  <object name="object (3)">
+    <position>-2319.156982 -1632.014771 500.054626</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3873</model>
+  </object>
+
+  <object name="object (4)">
+    <position>-2523.306396 -1431.055298 359.093353</position>
+    <rotation>2.115001 -0.015000 0.150000</rotation>
+    <model>8397</model>
+  </object>
+
+  <object name="object (5)">
+    <position>-2407.856689 -1349.253052 339.384369</position>
+    <rotation>4.965000 0.000000 0.000000</rotation>
+    <model>7916</model>
+  </object>
+
+</map>

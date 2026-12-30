@@ -1,0 +1,547 @@
+
+<map mod="race" version="1.0">
+
+  <meta>
+    <author>Digger</author>
+    <version>1</version>
+  </meta>
+
+  <options>
+    <respawn>timelimit</respawn>
+    <respawntime>45</respawntime>
+    <duration>420</duration>
+  </options>
+
+  <spawnpoint name="spawnpoint (1)">
+    <position>2734.461914 -1825.386108 59.160572</position>
+    <rotation>360</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (2)">
+    <position>2721.086182 -1822.257324 59.954887</position>
+    <rotation>350</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (3)">
+    <position>2710.126465 -1818.600098 60.518333</position>
+    <rotation>339</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (4)">
+    <position>2701.300049 -1813.314819 60.768333</position>
+    <rotation>339</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (5)">
+    <position>2689.696045 -1803.221558 61.518333</position>
+    <rotation>317</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (6)">
+    <position>2682.109863 -1791.320068 61.941105</position>
+    <rotation>317</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (7)">
+    <position>2676.802979 -1778.943970 62.309193</position>
+    <rotation>294</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (8)">
+    <position>2674.632324 -1767.926392 62.228424</position>
+    <rotation>282</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (9)">
+    <position>2674.149658 -1752.379761 62.780960</position>
+    <rotation>282</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (10)">
+    <position>2677.802246 -1735.563477 61.555798</position>
+    <rotation>249</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (11)">
+    <position>2689.612793 -1720.523926 73.053307</position>
+    <rotation>238</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (12)">
+    <position>2699.190186 -1706.606323 66.789742</position>
+    <rotation>227</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (13)">
+    <position>2712.477295 -1699.355591 67.319656</position>
+    <rotation>215</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (14)">
+    <position>2729.375000 -1694.280396 63.768955</position>
+    <rotation>194</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (15)">
+    <position>2744.006348 -1693.902344 59.768955</position>
+    <rotation>179</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (16)">
+    <position>2756.128662 -1698.065308 61.113876</position>
+    <rotation>156</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (17)">
+    <position>2766.505859 -1701.793579 61.513802</position>
+    <rotation>144</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (18)">
+    <position>2780.136719 -1710.463379 61.978218</position>
+    <rotation>144</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (19)">
+    <position>2789.454346 -1720.334595 62.603634</position>
+    <rotation>135</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (20)">
+    <position>2788.996826 -1734.798950 37.018955</position>
+    <rotation>282</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (21)">
+    <position>2796.595215 -1729.255615 62.830250</position>
+    <rotation>112</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (22)">
+    <position>2800.925049 -1739.706787 62.739155</position>
+    <rotation>100</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (24)">
+    <position>2803.528076 -1750.761597 63.453514</position>
+    <rotation>90</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (25)">
+    <position>2802.692871 -1762.832520 62.770287</position>
+    <rotation>90</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (26)">
+    <position>2801.304443 -1775.527344 62.181847</position>
+    <rotation>65</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (27)">
+    <position>2796.488770 -1788.184204 62.006271</position>
+    <rotation>65</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (28)">
+    <position>2787.313477 -1800.309204 60.837757</position>
+    <rotation>55</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (29)">
+    <position>2778.655273 -1808.407227 60.202026</position>
+    <rotation>45</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (30)">
+    <position>2768.287598 -1818.560913 59.839222</position>
+    <rotation>32</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (31)">
+    <position>2757.178955 -1823.253296 59.601227</position>
+    <rotation>21</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (30)">
+    <position>2733.941162 -1756.488525 76.634789</position>
+    <rotation>360</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (31)">
+    <position>2734.546631 -1766.622803 76.786659</position>
+    <rotation>179</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <object name="object (288)">
+    <position>2798.075439 -1794.866943 29.170101</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>1225</model>
+  </object>
+
+  <object name="object (289)">
+    <position>2721.277344 -1826.791504 63.160454</position>
+    <rotation>-1.950001 -1.500000 0.000000</rotation>
+    <model>17639</model>
+  </object>
+
+  <object name="object (290)">
+    <position>2704.483398 -1819.596191 62.811012</position>
+    <rotation>-2.010000 -1.500000 0.000000</rotation>
+    <model>17639</model>
+  </object>
+
+  <object name="object (291)">
+    <position>2689.995117 -1809.866333 62.585968</position>
+    <rotation>-2.295002 -1.500000 0.000000</rotation>
+    <model>17639</model>
+  </object>
+
+  <object name="object (292)">
+    <position>2679.665283 -1796.260010 62.215462</position>
+    <rotation>-2.580004 -1.500000 0.000000</rotation>
+    <model>17639</model>
+  </object>
+
+  <object name="object (293)">
+    <position>2672.608398 -1781.162231 62.237556</position>
+    <rotation>-2.865006 -1.500000 0.000000</rotation>
+    <model>17639</model>
+  </object>
+
+  <object name="object (294)">
+    <position>2669.707031 -1762.689209 65.108253</position>
+    <rotation>-3.105008 -1.500000 0.000000</rotation>
+    <model>17639</model>
+  </object>
+
+  <object name="object (295)">
+    <position>2669.923340 -1743.244019 66.351669</position>
+    <rotation>-3.195009 -1.500000 0.000000</rotation>
+    <model>17639</model>
+  </object>
+
+  <object name="object (296)">
+    <position>2677.223877 -1727.462769 35.676682</position>
+    <rotation>-3.675012 -1.500000 0.000000</rotation>
+    <model>17639</model>
+  </object>
+
+  <object name="object (297)">
+    <position>2688.553955 -1712.732788 35.713432</position>
+    <rotation>-3.915014 -1.500000 0.000000</rotation>
+    <model>17639</model>
+  </object>
+
+  <object name="object (298)">
+    <position>2702.844971 -1701.311035 35.710976</position>
+    <rotation>-4.170013 -1.500000 0.000000</rotation>
+    <model>17639</model>
+  </object>
+
+  <object name="object (299)">
+    <position>2734.134277 -1690.091431 67.103943</position>
+    <rotation>-4.650008 -1.500000 0.000000</rotation>
+    <model>17639</model>
+  </object>
+
+  <object name="object (300)">
+    <position>2717.641602 -1692.945679 67.196045</position>
+    <rotation>-4.395011 -1.500000 0.000000</rotation>
+    <model>17639</model>
+  </object>
+
+  <object name="object (301)">
+    <position>2748.755615 -1691.535400 67.006561</position>
+    <rotation>-4.920006 -1.500000 0.000000</rotation>
+    <model>17639</model>
+  </object>
+
+  <object name="object (302)">
+    <position>2765.082520 -1696.617920 67.247017</position>
+    <rotation>-5.070005 -1.500000 0.015000</rotation>
+    <model>17639</model>
+  </object>
+
+  <object name="object (303)">
+    <position>2778.987793 -1704.229370 66.909882</position>
+    <rotation>-5.265003 -1.500000 0.000000</rotation>
+    <model>17639</model>
+  </object>
+
+  <object name="object (304)">
+    <position>2791.247803 -1715.014771 66.826836</position>
+    <rotation>-5.490001 -1.500000 0.000000</rotation>
+    <model>17639</model>
+  </object>
+
+  <object name="object (305)">
+    <position>2802.165039 -1729.722046 66.257614</position>
+    <rotation>-5.774999 -1.500000 0.000000</rotation>
+    <model>17639</model>
+  </object>
+
+  <object name="object (306)">
+    <position>2807.205811 -1746.266846 66.052620</position>
+    <rotation>-6.134995 -1.500000 0.000000</rotation>
+    <model>17639</model>
+  </object>
+
+  <object name="object (307)">
+    <position>2807.625244 -1765.294189 64.941925</position>
+    <rotation>-6.374993 -1.500000 0.000000</rotation>
+    <model>17639</model>
+  </object>
+
+  <object name="object (308)">
+    <position>2803.816162 -1783.469482 63.987007</position>
+    <rotation>-6.659991 -1.515000 0.000000</rotation>
+    <model>17639</model>
+  </object>
+
+  <object name="object (309)">
+    <position>2795.854004 -1798.984009 63.508919</position>
+    <rotation>-6.884989 -1.515000 0.000000</rotation>
+    <model>17639</model>
+  </object>
+
+  <object name="object (310)">
+    <position>2784.995605 -1811.113403 73.500130</position>
+    <rotation>-7.199986 -1.500000 0.000000</rotation>
+    <model>17639</model>
+  </object>
+
+  <object name="object (311)">
+    <position>2767.229492 -1823.146118 64.519058</position>
+    <rotation>-7.289985 -1.500000 0.000000</rotation>
+    <model>17639</model>
+  </object>
+
+  <object name="object (312)">
+    <position>2749.603516 -1829.498169 63.973114</position>
+    <rotation>-7.664982 -1.530000 0.000000</rotation>
+    <model>17639</model>
+  </object>
+
+  <object name="object (313)">
+    <position>2733.587891 -1829.810669 63.385284</position>
+    <rotation>-7.904980 -1.515000 0.000000</rotation>
+    <model>17639</model>
+  </object>
+
+  <object name="object (314)">
+    <position>2675.287842 -1726.670654 66.849091</position>
+    <rotation>-3.675012 -1.500000 0.000000</rotation>
+    <model>17639</model>
+  </object>
+
+  <object name="object (315)">
+    <position>2686.766357 -1711.453125 67.220123</position>
+    <rotation>-3.915014 -1.500000 0.000000</rotation>
+    <model>17639</model>
+  </object>
+
+  <object name="object (316)">
+    <position>2701.354248 -1700.009399 66.990913</position>
+    <rotation>-4.170013 -1.500000 0.000000</rotation>
+    <model>17639</model>
+  </object>
+
+  <object name="object (47)">
+    <position>2735.031250 -1760.074951 58.927826</position>
+    <rotation>-0.015000 0.000000 -0.015000</rotation>
+    <model>3873</model>
+  </object>
+
+  <object name="object (49)">
+    <position>2775.847412 -1818.721436 82.947258</position>
+    <rotation>-7.244985 -1.500000 0.000000</rotation>
+    <model>17639</model>
+  </object>
+
+  <object name="object (50)">
+    <position>2744.484863 -1822.848755 110.686943</position>
+    <rotation>0.000000 0.000000 3.150002</rotation>
+    <model>18370</model>
+  </object>
+
+  <object name="object (51)">
+    <position>2715.502441 -1812.607422 110.861717</position>
+    <rotation>0.000000 0.000000 -3.150001</rotation>
+    <model>18370</model>
+  </object>
+
+  <object name="object (52)">
+    <position>2718.004639 -1802.763062 111.305656</position>
+    <rotation>0.000000 0.000000 -3.150001</rotation>
+    <model>18370</model>
+  </object>
+
+  <object name="object (53)">
+    <position>2723.141113 -1791.177490 111.352104</position>
+    <rotation>0.000000 0.000000 -3.120002</rotation>
+    <model>18370</model>
+  </object>
+
+  <object name="object (55)">
+    <position>2761.316650 -1779.700806 112.436020</position>
+    <rotation>0.000000 0.000000 -3.120002</rotation>
+    <model>18370</model>
+  </object>
+
+  <object name="object (56)">
+    <position>2762.312500 -1768.915161 112.905495</position>
+    <rotation>0.000000 0.000000 -3.120002</rotation>
+    <model>18370</model>
+  </object>
+
+  <object name="object (57)">
+    <position>2758.308350 -1757.168335 113.601929</position>
+    <rotation>0.000000 0.000000 -3.120002</rotation>
+    <model>18370</model>
+  </object>
+
+  <object name="object (58)">
+    <position>2763.612061 -1826.159912 84.268204</position>
+    <rotation>-7.409984 -1.500000 0.000000</rotation>
+    <model>17639</model>
+  </object>
+
+  <object name="object (59)">
+    <position>2757.462402 -1745.528076 114.085533</position>
+    <rotation>0.000000 0.000000 -3.120002</rotation>
+    <model>18370</model>
+  </object>
+
+  <object name="object (60)">
+    <position>2749.156738 -1734.984985 114.549767</position>
+    <rotation>0.000000 0.000000 -3.120002</rotation>
+    <model>18370</model>
+  </object>
+
+  <object name="object (61)">
+    <position>2746.253418 -1724.332275 115.016365</position>
+    <rotation>0.000000 0.000000 -3.120002</rotation>
+    <model>18370</model>
+  </object>
+
+  <object name="object (62)">
+    <position>2765.700195 -1713.609497 115.484482</position>
+    <rotation>0.000000 0.000000 -3.120002</rotation>
+    <model>18370</model>
+  </object>
+
+  <object name="object (63)">
+    <position>2745.707275 -1702.936646 115.951515</position>
+    <rotation>0.000000 0.000000 -3.120002</rotation>
+    <model>18370</model>
+  </object>
+
+  <object name="object (64)">
+    <position>2741.863281 -1691.259277 116.440247</position>
+    <rotation>0.000000 0.000000 -3.120002</rotation>
+    <model>18370</model>
+  </object>
+
+  <object name="object (65)">
+    <position>2734.817871 -1759.515747 97.647865</position>
+    <rotation>0.015000 0.000000 -3.150000</rotation>
+    <model>3873</model>
+  </object>
+
+  <object name="object (66)">
+    <position>2744.710938 -1743.260620 75.065369</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>1225</model>
+  </object>
+
+  <object name="object (67)">
+    <position>2752.592773 -1751.462891 75.186630</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>1225</model>
+  </object>
+
+  <object name="object (68)">
+    <position>2751.727051 -1767.804321 75.431938</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>1225</model>
+  </object>
+
+  <object name="object (69)">
+    <position>2743.546387 -1776.712769 75.563484</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>1225</model>
+  </object>
+
+  <object name="object (70)">
+    <position>2729.178223 -1777.235229 75.328285</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>1225</model>
+  </object>
+
+  <object name="object (71)">
+    <position>2718.544922 -1768.860352 75.455238</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>1225</model>
+  </object>
+
+  <object name="object (72)">
+    <position>2716.325684 -1758.661255 75.325256</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>1225</model>
+  </object>
+
+  <object name="object (73)">
+    <position>2722.667725 -1745.594360 75.127831</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>1225</model>
+  </object>
+
+  <object name="object (74)">
+    <position>2734.584961 -1741.120239 75.035545</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>1225</model>
+  </object>
+
+  <pickup name="nitro pickup">
+    <position>2737.536377 -1760.144409 78.145508</position>
+    <type>nitro</type>
+  </pickup>
+
+  <pickup name="repair pickup">
+    <position>2737.365234 -1760.017334 78.140068</position>
+    <type>repair</type>
+  </pickup>
+
+</map>

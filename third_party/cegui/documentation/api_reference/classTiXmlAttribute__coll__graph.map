@@ -1,0 +1,4 @@
+base referer
+rect $classTiXmlBase.html 25,7 111,34
+rect $classTiXmlNode.html 80,111 168,138
+rect $classTiXmlDocument.html 76,215 193,242

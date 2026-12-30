@@ -1,0 +1,265 @@
+
+<map mod="race" version="1.0">
+
+  <meta/>
+
+  <options>
+    <respawn>timelimit</respawn>
+  </options>
+
+  <spawnpoint name="spawnpoint">
+    <position>-2298.232910 -1674.361328 483.273163</position>
+    <rotation>204</rotation>
+    <vehicle>522</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (1)">
+    <position>-2300.340820 -1677.081665 483.284821</position>
+    <rotation>215</rotation>
+    <vehicle>522</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (2)">
+    <position>-2304.009277 -1678.777344 483.284821</position>
+    <rotation>215</rotation>
+    <vehicle>522</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (3)">
+    <position>-2302.222168 -1680.393677 483.284821</position>
+    <rotation>215</rotation>
+    <vehicle>522</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (4)">
+    <position>-2302.561279 -1683.937012 483.284821</position>
+    <rotation>215</rotation>
+    <vehicle>522</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (5)">
+    <position>-2299.643555 -1680.381470 483.284821</position>
+    <rotation>215</rotation>
+    <vehicle>522</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (7)">
+    <position>-2306.025879 -1680.510376 483.284821</position>
+    <rotation>215</rotation>
+    <vehicle>522</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (8)">
+    <position>-2306.608398 -1681.503540 483.284821</position>
+    <rotation>215</rotation>
+    <vehicle>522</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (9)">
+    <position>-2307.769043 -1682.251221 483.284821</position>
+    <rotation>215</rotation>
+    <vehicle>522</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (10)">
+    <position>-2309.411621 -1682.808838 483.284821</position>
+    <rotation>215</rotation>
+    <vehicle>522</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (11)">
+    <position>-2311.067871 -1684.855591 483.284821</position>
+    <rotation>215</rotation>
+    <vehicle>522</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (12)">
+    <position>-2311.605957 -1685.769043 483.284821</position>
+    <rotation>215</rotation>
+    <vehicle>522</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (13)">
+    <position>-2312.349365 -1686.037842 483.284821</position>
+    <rotation>215</rotation>
+    <vehicle>522</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (14)">
+    <position>-2296.960693 -1674.450928 483.284821</position>
+    <rotation>215</rotation>
+    <vehicle>522</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (15)">
+    <position>-2295.485107 -1675.187134 483.284821</position>
+    <rotation>215</rotation>
+    <vehicle>522</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (16)">
+    <position>-2294.527832 -1675.617554 483.284821</position>
+    <rotation>215</rotation>
+    <vehicle>522</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (17)">
+    <position>-2292.515869 -1676.181885 483.284821</position>
+    <rotation>215</rotation>
+    <vehicle>522</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (18)">
+    <position>-2290.669189 -1676.121216 483.284821</position>
+    <rotation>215</rotation>
+    <vehicle>522</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (19)">
+    <position>-2289.299316 -1680.289795 483.284821</position>
+    <rotation>167</rotation>
+    <vehicle>522</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (20)">
+    <position>-2287.543213 -1682.149414 483.284821</position>
+    <rotation>167</rotation>
+    <vehicle>522</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (21)">
+    <position>-2285.346191 -1682.735474 483.284821</position>
+    <rotation>167</rotation>
+    <vehicle>522</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (22)">
+    <position>-2282.954834 -1683.681763 483.284821</position>
+    <rotation>167</rotation>
+    <vehicle>522</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (23)">
+    <position>-2281.537109 -1686.315186 483.284821</position>
+    <rotation>167</rotation>
+    <vehicle>522</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (24)">
+    <position>-2295.577881 -1679.678711 483.163788</position>
+    <rotation>192</rotation>
+    <vehicle>522</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (25)">
+    <position>-2293.018066 -1678.728760 483.163788</position>
+    <rotation>192</rotation>
+    <vehicle>522</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (26)">
+    <position>-2291.760742 -1679.615723 483.163788</position>
+    <rotation>192</rotation>
+    <vehicle>522</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (27)">
+    <position>-2294.971680 -1680.490234 483.163788</position>
+    <rotation>192</rotation>
+    <vehicle>522</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (28)">
+    <position>-2297.390381 -1683.032715 483.163788</position>
+    <rotation>192</rotation>
+    <vehicle>522</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (29)">
+    <position>-2301.548096 -1684.447510 483.163788</position>
+    <rotation>192</rotation>
+    <vehicle>522</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (30)">
+    <position>-2304.439209 -1685.008911 483.163788</position>
+    <rotation>192</rotation>
+    <vehicle>522</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (31)">
+    <position>-2307.397217 -1686.132202 483.163788</position>
+    <rotation>192</rotation>
+    <vehicle>522</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (32)">
+    <position>-2308.019043 -1686.613159 483.163788</position>
+    <rotation>192</rotation>
+    <vehicle>522</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (33)">
+    <position>-2300.267334 -1685.285889 483.163788</position>
+    <rotation>192</rotation>
+    <vehicle>522</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (34)">
+    <position>-2295.644531 -1684.522583 483.163788</position>
+    <rotation>192</rotation>
+    <vehicle>522</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (35)">
+    <position>-2294.180420 -1684.620850 483.163788</position>
+    <rotation>192</rotation>
+    <vehicle>522</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (36)">
+    <position>-2291.000244 -1684.595947 483.163788</position>
+    <rotation>192</rotation>
+    <vehicle>522</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (37)">
+    <position>-2287.197754 -1685.958984 483.163788</position>
+    <rotation>192</rotation>
+    <vehicle>522</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (38)">
+    <position>-2284.472900 -1687.369629 483.163788</position>
+    <rotation>192</rotation>
+    <vehicle>522</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (39)">
+    <position>-2289.581299 -1686.208130 483.163788</position>
+    <rotation>192</rotation>
+    <vehicle>522</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (40)">
+    <position>-2293.264648 -1686.345825 483.163788</position>
+    <rotation>192</rotation>
+    <vehicle>522</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (41)">
+    <position>-2300.905273 -1687.721680 483.163788</position>
+    <rotation>192</rotation>
+    <vehicle>522</vehicle>
+  </spawnpoint>
+
+  <checkpoint name="checkpoint">
+    <position>-2344.879883 -1828.679688 430.822174</position>
+    <vehicle>473</vehicle>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (2)">
+    <position>-2893.583984 -2271.975830 -0.079817</position>
+  </checkpoint>
+
+</map>

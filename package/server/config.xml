@@ -1,0 +1,50 @@
+<!--
+This is the configuration file for the MTA RSS Map Downloader. If you wish
+to configure your server, please edit mods/race/mtaserver.conf instead.
+
+You can use this tool to easily download maps from our community site, 
+http://center.mtasa.com that contains thousands of user created maps.
+
+How to edit this file:
+- The <url> tag should contain a link to an RSS feed that contains a list of maps. 
+  The format for this RSS feed can be found on our wiki: http://www.mtavc.com/docu
+- The <frequency> tag should contain how often the feed should be downloaded and
+  read. This value is in seconds. The minimum value for this is 60 seconds.
+- The <savepath> should contain a relative path to download maps to. If run from
+  the MTA Server install directory, this should probably be mods/race/maps.
+- The <fullcheckfrequency> tag defines how often there should be a complete update.
+  Non-complete updates save bandwidth both for your and for the webserver, it is
+  highly recommended that you leave this value as a high value (> 50), and if you 
+  have problems with maps not downloading, decrease this to around 10. This is
+  only applicable to RSS feeds that can take a time parameter. This parameter
+  is in number of updates, not seconds. So, if you have frequency set to 120
+  seconds (2 minutes) and fullcheckfrequency set to 45, it will do a full update
+  every 90 minutes (1.5 hours).
+- The <downloadsperupdatemax> tag controls how many maps will be downloaded in
+  each update. This prevents your connection being used for long periods to 
+  download a large quantity of maps, and hence damaging your server's performance.
+  If you set this to 0, all the maps will be downloaded as soon as they can be.
+- The <ignore> tag can contain <map> tags with map names in. For example:
+  <ignore>
+    <map>de_dust</map>
+  </ignore>
+  This will prevent the map called "de_dust" from downloading.
+
+If you have any issues with using this tool, please check our wiki at 
+
+http://www.mtavc.com/docu
+
+and, if you are still having problems, visit our forums at 
+
+http://forum.mtavc.com
+
+-->
+<config>
+	<url></url>
+	<frequency>120</frequency>
+	<savepath>mods/race/maps</savepath>
+	<fullcheckfrequency>50</fullcheckfrequency>
+	<downloadsperupdatemax>5</downloadsperupdatemax>
+	<ignore>
+	</ignore>
+</config>

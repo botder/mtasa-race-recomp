@@ -1,0 +1,5 @@
+base referer
+rect $classCEGUI_1_1Texture.html 8,57 123,84
+rect $classCEGUI_1_1DirectX81Texture.html 174,7 347,33
+rect $classCEGUI_1_1DirectX9Texture.html 176,57 344,84
+rect $classCEGUI_1_1OpenGLTexture.html 178,108 343,135

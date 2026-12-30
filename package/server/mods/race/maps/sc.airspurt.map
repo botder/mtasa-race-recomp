@@ -1,0 +1,399 @@
+
+<map mod="race" version="1.0">
+
+  <meta>
+    <author>SolideCom</author>
+    <description>Fly away.</description>
+    <version>1</version>
+  </meta>
+
+  <options>
+    <respawn>timelimit</respawn>
+  </options>
+
+  <spawnpoint name="spawnpoint">
+    <position>-1629.715454 -680.010254 13.848437</position>
+    <rotation>349</rotation>
+    <vehicle>485</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (1)">
+    <position>-1631.626221 -677.105835 13.848437</position>
+    <rotation>338</rotation>
+    <vehicle>485</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (2)">
+    <position>-1635.222412 -672.762329 13.848437</position>
+    <rotation>338</rotation>
+    <vehicle>485</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (3)">
+    <position>-1638.541016 -669.439392 13.848437</position>
+    <rotation>338</rotation>
+    <vehicle>485</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (4)">
+    <position>-1644.817261 -662.100708 13.808815</position>
+    <rotation>360</rotation>
+    <vehicle>485</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (5)">
+    <position>-1642.583984 -665.587463 13.848438</position>
+    <rotation>338</rotation>
+    <vehicle>485</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (7)">
+    <position>-1627.006104 -682.978455 13.848436</position>
+    <rotation>360</rotation>
+    <vehicle>485</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (8)">
+    <position>-1624.034912 -682.922791 13.808815</position>
+    <rotation>360</rotation>
+    <vehicle>485</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (9)">
+    <position>-1621.412964 -682.697021 13.808815</position>
+    <rotation>360</rotation>
+    <vehicle>485</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (11)">
+    <position>-1615.835938 -681.484375 13.808815</position>
+    <rotation>360</rotation>
+    <vehicle>485</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (12)">
+    <position>-1609.473633 -681.092712 13.808815</position>
+    <rotation>360</rotation>
+    <vehicle>485</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (14)">
+    <position>-1603.505005 -679.966003 13.808815</position>
+    <rotation>360</rotation>
+    <vehicle>485</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (15)">
+    <position>-1596.639893 -679.822815 13.808815</position>
+    <rotation>360</rotation>
+    <vehicle>485</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (16)">
+    <position>-1587.186768 -678.559509 13.808815</position>
+    <rotation>360</rotation>
+    <vehicle>485</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (17)">
+    <position>-1648.538330 -652.241333 13.808815</position>
+    <rotation>360</rotation>
+    <vehicle>485</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (18)">
+    <position>-1652.861206 -647.384338 13.808815</position>
+    <rotation>360</rotation>
+    <vehicle>485</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (19)">
+    <position>-1658.264771 -639.740967 13.808815</position>
+    <rotation>360</rotation>
+    <vehicle>485</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (20)">
+    <position>-1666.398438 -626.888428 13.808815</position>
+    <rotation>360</rotation>
+    <vehicle>485</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (18)">
+    <position>-1633.113892 -674.711304 13.848437</position>
+    <rotation>338</rotation>
+    <vehicle>485</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (19)">
+    <position>-1635.340698 -668.479370 13.848437</position>
+    <rotation>338</rotation>
+    <vehicle>485</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (20)">
+    <position>-1639.032349 -664.576660 13.848437</position>
+    <rotation>327</rotation>
+    <vehicle>485</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (21)">
+    <position>-1645.878540 -657.326721 13.848437</position>
+    <rotation>360</rotation>
+    <vehicle>485</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (22)">
+    <position>-1613.294434 -681.666809 13.848437</position>
+    <rotation>360</rotation>
+    <vehicle>485</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (24)">
+    <position>-1599.890503 -680.202759 13.808815</position>
+    <rotation>360</rotation>
+    <vehicle>485</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (25)">
+    <position>-1583.362915 -678.422852 13.808815</position>
+    <rotation>360</rotation>
+    <vehicle>485</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (26)">
+    <position>-1578.790283 -677.022888 13.808815</position>
+    <rotation>360</rotation>
+    <vehicle>485</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (27)">
+    <position>-1573.207520 -675.674011 13.808815</position>
+    <rotation>360</rotation>
+    <vehicle>485</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (28)">
+    <position>-1576.409058 -676.154175 13.808815</position>
+    <rotation>360</rotation>
+    <vehicle>485</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (29)">
+    <position>-1581.572998 -677.680420 13.808815</position>
+    <rotation>360</rotation>
+    <vehicle>485</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (30)">
+    <position>-1594.231323 -679.568298 13.843957</position>
+    <rotation>360</rotation>
+    <vehicle>485</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (31)">
+    <position>-1589.433350 -679.122498 13.848437</position>
+    <rotation>360</rotation>
+    <vehicle>485</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (32)">
+    <position>-1606.496338 -680.962463 13.843957</position>
+    <rotation>360</rotation>
+    <vehicle>485</vehicle>
+  </spawnpoint>
+
+  <pickup name="vehicle change pickup">
+    <position>-1285.522461 -437.308716 14.648434</position>
+    <type>vehiclechange</type>
+    <vehicle>553</vehicle>
+  </pickup>
+
+  <pickup name="vehicle change pickup (1)">
+    <position>-1319.844116 -225.547287 14.648438</position>
+    <type>vehiclechange</type>
+    <vehicle>511</vehicle>
+  </pickup>
+
+  <pickup name="vehicle change pickup (2)">
+    <position>-1354.356079 -197.771072 14.648438</position>
+    <type>vehiclechange</type>
+    <vehicle>519</vehicle>
+  </pickup>
+
+  <pickup name="vehicle change pickup (3)">
+    <position>-1401.120117 -18.225311 14.648438</position>
+    <type>vehiclechange</type>
+    <vehicle>592</vehicle>
+  </pickup>
+
+  <pickup name="vehicle change pickup (4)">
+    <position>-1315.236938 -71.939751 14.648438</position>
+    <type>vehiclechange</type>
+    <vehicle>577</vehicle>
+  </pickup>
+
+  <pickup name="vehicle change pickup (6)">
+    <position>-1491.243042 -562.977600 14.648438</position>
+    <type>vehiclechange</type>
+    <vehicle>593</vehicle>
+  </pickup>
+
+  <pickup name="vehicle change pickup (7)">
+    <position>-1436.994751 -533.511108 14.671875</position>
+    <type>vehiclechange</type>
+    <vehicle>512</vehicle>
+  </pickup>
+
+  <pickup name="vehicle change pickup (8)">
+    <position>-1361.618530 -500.388397 14.671875</position>
+    <type>vehiclechange</type>
+    <vehicle>513</vehicle>
+  </pickup>
+
+  <pickup name="vehicle change pickup (9)">
+    <position>-1489.458374 -373.224457 15.947765</position>
+    <type>vehiclechange</type>
+    <vehicle>520</vehicle>
+  </pickup>
+
+  <pickup name="vehicle change pickup (10)">
+    <position>-1620.179565 -259.463562 14.643967</position>
+    <type>vehiclechange</type>
+    <vehicle>548</vehicle>
+  </pickup>
+
+  <pickup name="vehicle change pickup (11)">
+    <position>-1643.704102 -284.923859 14.648438</position>
+    <type>vehiclechange</type>
+    <vehicle>488</vehicle>
+  </pickup>
+
+  <pickup name="vehicle change pickup (12)">
+    <position>-1638.996460 -239.179535 14.648438</position>
+    <type>vehiclechange</type>
+    <vehicle>497</vehicle>
+  </pickup>
+
+  <pickup name="vehicle change pickup (13)">
+    <position>-1664.114014 -264.683716 14.648438</position>
+    <type>vehiclechange</type>
+    <vehicle>563</vehicle>
+  </pickup>
+
+  <pickup name="vehicle change pickup (14)">
+    <position>-1653.057251 -224.800583 14.643966</position>
+    <type>vehiclechange</type>
+    <vehicle>417</vehicle>
+  </pickup>
+
+  <pickup name="vehicle change pickup (15)">
+    <position>-1678.371948 -250.089813 14.648438</position>
+    <type>vehiclechange</type>
+    <vehicle>487</vehicle>
+  </pickup>
+
+  <pickup name="vehicle change pickup (16)">
+    <position>-1692.755493 -235.594162 14.648438</position>
+    <type>vehiclechange</type>
+    <vehicle>469</vehicle>
+  </pickup>
+
+  <pickup name="vehicle change pickup (17)">
+    <position>-1456.393066 -938.198608 203.138641</position>
+    <type>vehiclechange</type>
+    <vehicle>425</vehicle>
+  </pickup>
+
+  <pickup name="vehicle change pickup (18)">
+    <position>-1424.132568 -950.422852 201.593750</position>
+    <type>vehiclechange</type>
+    <vehicle>447</vehicle>
+  </pickup>
+
+  <pickup name="vehicle change pickup (19)">
+    <position>-1597.324097 -506.926971 22.593750</position>
+    <type>vehiclechange</type>
+    <vehicle>535</vehicle>
+  </pickup>
+
+  <pickup name="vehicle change pickup (20)">
+    <position>-1565.131226 -652.878052 14.648438</position>
+    <type>vehiclechange</type>
+    <vehicle>485</vehicle>
+  </pickup>
+
+  <pickup name="repair pickup">
+    <position>-1291.440674 -132.479462 14.648438</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repair pickup (1)">
+    <position>-1284.403198 -136.575882 14.148438</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repair pickup (2)">
+    <position>-1276.974487 -142.260223 14.598415</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repair pickup (3)">
+    <position>-1300.534790 -124.331329 14.398438</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repair pickup (4)">
+    <position>-1305.041138 -118.181976 14.398438</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="vehicle change pickup (1)">
+    <position>290.279419 2538.396240 17.320324</position>
+    <type>vehiclechange</type>
+    <vehicle>476</vehicle>
+  </pickup>
+
+  <pickup name="vehicle change pickup (2)">
+    <position>-1185.214600 26.801376 14.648438</position>
+    <type>vehiclechange</type>
+    <vehicle>460</vehicle>
+  </pickup>
+
+  <pickup name="vehicle change pickup (3)">
+    <position>-1196.413086 43.527000 14.648438</position>
+    <type>vehiclechange</type>
+    <vehicle>431</vehicle>
+  </pickup>
+
+  <pickup name="vehicle change pickup">
+    <position>-1557.309082 -662.244263 14.648438</position>
+    <type>vehiclechange</type>
+    <vehicle>481</vehicle>
+  </pickup>
+
+  <pickup name="vehicle change pickup (1)">
+    <position>-1634.165039 -599.896423 14.648438</position>
+    <type>vehiclechange</type>
+    <vehicle>443</vehicle>
+  </pickup>
+
+  <pickup name="vehicle change pickup (2)">
+    <position>-1613.148071 -587.708740 14.648438</position>
+    <type>vehiclechange</type>
+    <vehicle>468</vehicle>
+  </pickup>
+
+  <pickup name="vehicle change pickup (3)">
+    <position>-1647.249146 -609.776672 14.648438</position>
+    <type>vehiclechange</type>
+    <vehicle>471</vehicle>
+  </pickup>
+
+  <pickup name="vehicle change pickup (4)">
+    <position>-1584.090698 -573.399658 14.648438</position>
+    <type>vehiclechange</type>
+    <vehicle>534</vehicle>
+  </pickup>
+
+</map>

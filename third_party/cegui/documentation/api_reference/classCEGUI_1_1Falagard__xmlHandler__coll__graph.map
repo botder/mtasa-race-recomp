@@ -1,0 +1,15 @@
+base referer
+rect $classCEGUI_1_1NamedArea.html 789,364 933,391
+rect $classCEGUI_1_1String.html 21,650 128,676
+rect $classCEGUI_1_1ComponentArea.html 344,376 512,403
+rect $classCEGUI_1_1ImageryComponent.html 553,1638 743,1664
+rect $classCEGUI_1_1WidgetComponent.html 769,415 953,442
+rect $classCEGUI_1_1StateImagery.html 572,1695 724,1722
+rect $classCEGUI_1_1TextComponent.html 565,1763 731,1790
+rect $classCEGUI_1_1SectionSpecification.html 551,255 745,282
+rect $classCEGUI_1_1WidgetLookManager.html 331,587 525,614
+rect $classCEGUI_1_1ImagerySection.html 345,643 511,670
+rect $classCEGUI_1_1WidgetLookFeel.html 343,1583 513,1610
+rect $classCEGUI_1_1Dimension.html 7,206 143,232
+rect $classCEGUI_1_1LayerSpecification.html 771,466 952,492
+rect $classCEGUI_1_1FrameComponent.html 772,580 951,607

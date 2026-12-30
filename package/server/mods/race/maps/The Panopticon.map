@@ -1,0 +1,309 @@
+
+<map mod="race" version="1.0">
+
+  <meta>
+    <author>Blue Zircon</author>
+    <description>Ranchers on dangerous roads during a nasty storm</description>
+    <version>0</version>
+    <duration>210</duration>
+  </meta>
+
+  <options>
+    <time>1:0</time>
+    <weather>8</weather>
+    <respawn>timelimit</respawn>
+  </options>
+
+  <spawnpoint name="spawnpoint (1)">
+    <position>-540.145874 -192.636398 78.677254</position>
+    <rotation>89</rotation>
+    <vehicle>489</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (2)">
+    <position>-540.044678 -189.661148 78.702255</position>
+    <rotation>89</rotation>
+    <vehicle>489</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (3)">
+    <position>-539.944824 -186.411209 78.727257</position>
+    <rotation>89</rotation>
+    <vehicle>489</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (16)">
+    <position>-530.694824 -186.411209 78.727257</position>
+    <rotation>89</rotation>
+    <vehicle>489</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (17)">
+    <position>-521.444824 -186.411209 78.727257</position>
+    <rotation>89</rotation>
+    <vehicle>489</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (18)">
+    <position>-512.194824 -187.661209 78.727257</position>
+    <rotation>89</rotation>
+    <vehicle>489</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (19)">
+    <position>-530.694824 -189.661209 78.727257</position>
+    <rotation>89</rotation>
+    <vehicle>489</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (20)">
+    <position>-530.694824 -192.661209 78.727257</position>
+    <rotation>89</rotation>
+    <vehicle>489</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (21)">
+    <position>-521.444824 -189.661209 78.727257</position>
+    <rotation>89</rotation>
+    <vehicle>489</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (22)">
+    <position>-521.444824 -192.661209 78.727257</position>
+    <rotation>89</rotation>
+    <vehicle>489</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (23)">
+    <position>-512.194824 -191.161209 78.727257</position>
+    <rotation>89</rotation>
+    <vehicle>489</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (25)">
+    <position>-502.944824 -191.161209 78.727257</position>
+    <rotation>89</rotation>
+    <vehicle>489</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (26)">
+    <position>-502.944824 -187.661209 78.727257</position>
+    <rotation>89</rotation>
+    <vehicle>489</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (13)">
+    <position>-512.437134 -184.313705 78.025177</position>
+    <rotation>89</rotation>
+    <vehicle>489</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (14)">
+    <position>-503.264435 -183.831512 77.817978</position>
+    <rotation>89</rotation>
+    <vehicle>489</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (15)">
+    <position>-553.216675 -205.769012 78.764786</position>
+    <rotation>78</rotation>
+    <vehicle>489</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (16)">
+    <position>-549.093323 -212.148636 78.766373</position>
+    <rotation>67</rotation>
+    <vehicle>489</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (17)">
+    <position>-543.794128 -208.474091 78.766373</position>
+    <rotation>78</rotation>
+    <vehicle>489</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (18)">
+    <position>-562.879822 -159.539322 78.432205</position>
+    <rotation>123</rotation>
+    <vehicle>489</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (19)">
+    <position>-566.418640 -153.926849 77.954987</position>
+    <rotation>146</rotation>
+    <vehicle>489</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (20)">
+    <position>-570.705811 -149.677628 77.593689</position>
+    <rotation>157</rotation>
+    <vehicle>489</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (21)">
+    <position>-554.325867 -158.212418 78.201218</position>
+    <rotation>112</rotation>
+    <vehicle>489</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (22)">
+    <position>-558.209290 -152.604385 77.586792</position>
+    <rotation>123</rotation>
+    <vehicle>489</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (23)">
+    <position>-562.156372 -145.861053 76.986221</position>
+    <rotation>134</rotation>
+    <vehicle>489</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (24)">
+    <position>-551.320740 -152.108292 77.530991</position>
+    <rotation>123</rotation>
+    <vehicle>489</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (25)">
+    <position>-555.094482 -145.798218 76.838135</position>
+    <rotation>123</rotation>
+    <vehicle>489</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (26)">
+    <position>-546.809326 -161.848175 78.600433</position>
+    <rotation>89</rotation>
+    <vehicle>489</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (27)">
+    <position>-592.735107 -152.547241 78.246231</position>
+    <rotation>179</rotation>
+    <vehicle>489</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (28)">
+    <position>-567.684631 -206.089828 78.704391</position>
+    <rotation>56</rotation>
+    <vehicle>489</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (29)">
+    <position>-568.198853 -209.883057 78.217102</position>
+    <rotation>44</rotation>
+    <vehicle>489</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (30)">
+    <position>-571.503174 -212.803543 77.476120</position>
+    <rotation>33</rotation>
+    <vehicle>489</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (31)">
+    <position>-576.900024 -214.126419 77.076538</position>
+    <rotation>22</rotation>
+    <vehicle>489</vehicle>
+  </spawnpoint>
+
+  <checkpoint name="spawnpoint (1)">
+    <position>-595.087097 -189.105682 77.800613</position>
+    <color>50 50 50</color>
+  </checkpoint>
+
+  <checkpoint name="spawnpoint (2)">
+    <position>-707.716064 -164.500702 62.285793</position>
+    <color>50 50 50</color>
+  </checkpoint>
+
+  <checkpoint name="spawnpoint (3)">
+    <position>-842.678223 -123.560081 60.649738</position>
+    <color>50 50 50</color>
+  </checkpoint>
+
+  <checkpoint name="spawnpoint (4)">
+    <position>-696.812500 -54.228859 68.972534</position>
+    <color>50 50 50</color>
+  </checkpoint>
+
+  <checkpoint name="spawnpoint (5)">
+    <position>-724.752869 2.291578 57.496651</position>
+    <color>50 50 50</color>
+  </checkpoint>
+
+  <checkpoint name="spawnpoint (6)">
+    <position>-885.734619 -46.024643 34.659676</position>
+    <color>50 50 50</color>
+  </checkpoint>
+
+  <checkpoint name="spawnpoint (7)">
+    <position>-738.185791 24.763338 32.838577</position>
+    <color>50 50 50</color>
+  </checkpoint>
+
+  <checkpoint name="spawnpoint (8)">
+    <position>-738.313782 112.807510 13.882086</position>
+    <color>50 50 50</color>
+  </checkpoint>
+
+  <checkpoint name="spawnpoint (9)">
+    <position>-713.462891 229.543076 1.228956</position>
+    <color>50 50 50</color>
+  </checkpoint>
+
+  <checkpoint name="spawnpoint (10)">
+    <position>-636.458679 202.344208 10.098663</position>
+    <color>50 50 50</color>
+  </checkpoint>
+
+  <checkpoint name="spawnpoint (11)">
+    <position>-524.322693 79.628136 31.167946</position>
+    <color>50 50 50</color>
+  </checkpoint>
+
+  <checkpoint name="spawnpoint (12)">
+    <position>-511.360840 -83.117828 61.178921</position>
+    <color>50 50 50</color>
+  </checkpoint>
+
+  <checkpoint name="spawnpoint (13)">
+    <position>-605.590454 35.949314 52.227287</position>
+    <color>50 50 50</color>
+  </checkpoint>
+
+  <checkpoint name="spawnpoint (14)">
+    <position>-671.368103 215.682281 18.610554</position>
+    <color>50 50 50</color>
+  </checkpoint>
+
+  <checkpoint name="spawnpoint (15)">
+    <position>-502.760620 222.040100 8.283558</position>
+    <color>50 50 50</color>
+  </checkpoint>
+
+  <checkpoint name="spawnpoint (16)">
+    <position>-337.884766 167.201660 6.346165</position>
+    <color>50 50 50</color>
+  </checkpoint>
+
+  <checkpoint name="spawnpoint (17)">
+    <position>-356.242889 56.786423 26.938271</position>
+    <color>50 50 50</color>
+  </checkpoint>
+
+  <checkpoint name="spawnpoint (18)">
+    <position>-351.103546 -108.171921 47.829750</position>
+    <color>50 50 50</color>
+  </checkpoint>
+
+  <checkpoint name="spawnpoint (19)">
+    <position>-406.188782 -180.513199 65.265251</position>
+    <color>50 50 50</color>
+  </checkpoint>
+
+  <checkpoint name="spawnpoint (20)">
+    <position>-548.170288 -189.592834 77.406250</position>
+    <color>50 50 50</color>
+  </checkpoint>
+
+</map>

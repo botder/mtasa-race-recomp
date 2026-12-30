@@ -1,0 +1,6 @@
+/AbstractDOMParser.hpp////
+/DOMBuilderImpl.hpp////
+/SAX2XMLFilterImpl.hpp////
+/SAX2XMLReaderImpl.hpp////
+/SAXParser.hpp////
+/XercesDOMParser.hpp////

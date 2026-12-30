@@ -1,0 +1,17 @@
+base referer
+rect $classCEGUI_1_1Window.html 479,677 599,704
+rect $classCEGUI_1_1String.html 8,612 115,639
+rect $classCEGUI_1_1EditboxProperties_1_1MaskText.html 418,728 660,755
+rect $classCEGUI_1_1EditboxProperties_1_1InactiveSelectionColour.html 375,779 703,805
+rect $classCEGUI_1_1EditboxProperties_1_1MaxTextLength.html 400,829 678,856
+rect $classCEGUI_1_1EditboxProperties_1_1CaratIndex.html 414,880 664,907
+rect $classCEGUI_1_1EditboxProperties_1_1SelectionStart.html 404,931 674,957
+rect $classCEGUI_1_1EditboxProperties_1_1NormalTextColour.html 392,981 686,1008
+rect $structCEGUI_1_1RegexValidator.html 458,1032 620,1059
+rect $classCEGUI_1_1EditboxProperties_1_1MaskCodepoint.html 400,1083 678,1109
+rect $classCEGUI_1_1colour.html 484,1159 594,1185
+rect $classCEGUI_1_1EditboxProperties_1_1SelectedTextColour.html 388,1209 690,1236
+rect $classCEGUI_1_1EditboxProperties_1_1SelectionLength.html 398,1260 680,1287
+rect $classCEGUI_1_1EditboxProperties_1_1ActiveSelectionColour.html 380,1311 698,1337
+rect $classCEGUI_1_1EditboxProperties_1_1ValidationString.html 399,1361 679,1388
+rect $classCEGUI_1_1EditboxProperties_1_1ReadOnly.html 416,1412 662,1439

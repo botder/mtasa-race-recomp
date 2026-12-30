@@ -1,0 +1,382 @@
+
+<map mod="race" version="1.0">
+
+  <meta>
+    <author>Ward Heller</author>
+    <description>Truck race through the Bone County Desert</description>
+    <version>1</version>
+  </meta>
+
+  <options>
+    <respawn>timelimit</respawn>
+  </options>
+
+  <spawnpoint name="spawnpoint (1)">
+    <position>435.996429 599.034668 19.832335</position>
+    <rotation>34</rotation>
+    <vehicle>573</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (1)">
+    <position>433.774231 591.058167 19.832335</position>
+    <rotation>34</rotation>
+    <vehicle>573</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (2)">
+    <position>442.494232 589.395325 19.832335</position>
+    <rotation>34</rotation>
+    <vehicle>573</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (4)">
+    <position>440.140839 581.428833 19.832335</position>
+    <rotation>34</rotation>
+    <vehicle>573</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (5)">
+    <position>449.275482 579.338379 19.332335</position>
+    <rotation>34</rotation>
+    <vehicle>573</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (6)">
+    <position>455.525055 570.068237 19.832335</position>
+    <rotation>34</rotation>
+    <vehicle>573</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (7)">
+    <position>469.597351 549.673401 19.732317</position>
+    <rotation>34</rotation>
+    <vehicle>573</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (8)">
+    <position>446.600555 571.273376 19.782331</position>
+    <rotation>34</rotation>
+    <vehicle>573</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (9)">
+    <position>466.277222 542.406311 19.732317</position>
+    <rotation>34</rotation>
+    <vehicle>573</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (10)">
+    <position>453.044708 562.558716 19.982332</position>
+    <rotation>34</rotation>
+    <vehicle>573</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (11)">
+    <position>459.642944 552.521912 19.807316</position>
+    <rotation>34</rotation>
+    <vehicle>573</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (12)">
+    <position>462.074249 560.667603 19.807316</position>
+    <rotation>34</rotation>
+    <vehicle>573</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (12)">
+    <position>475.670288 541.121643 19.795126</position>
+    <rotation>34</rotation>
+    <vehicle>573</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (13)">
+    <position>473.731140 532.654175 19.362404</position>
+    <rotation>34</rotation>
+    <vehicle>573</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (14)">
+    <position>481.952850 533.076660 19.137407</position>
+    <rotation>34</rotation>
+    <vehicle>573</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (15)">
+    <position>479.510132 524.767273 19.712397</position>
+    <rotation>34</rotation>
+    <vehicle>573</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (16)">
+    <position>487.752197 524.709595 19.662399</position>
+    <rotation>34</rotation>
+    <vehicle>573</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (17)">
+    <position>484.196075 517.904663 19.662397</position>
+    <rotation>34</rotation>
+    <vehicle>573</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (18)">
+    <position>492.273041 517.896179 19.612398</position>
+    <rotation>34</rotation>
+    <vehicle>573</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (19)">
+    <position>489.567841 511.305542 19.612398</position>
+    <rotation>34</rotation>
+    <vehicle>573</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (20)">
+    <position>497.616333 511.478729 19.612398</position>
+    <rotation>34</rotation>
+    <vehicle>573</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (21)">
+    <position>495.040924 503.987274 19.612398</position>
+    <rotation>34</rotation>
+    <vehicle>573</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (22)">
+    <position>503.192444 504.255554 19.612398</position>
+    <rotation>34</rotation>
+    <vehicle>573</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (23)">
+    <position>501.930420 493.700775 19.612398</position>
+    <rotation>34</rotation>
+    <vehicle>573</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (24)">
+    <position>511.338989 492.222748 19.612398</position>
+    <rotation>34</rotation>
+    <vehicle>573</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (25)">
+    <position>507.493378 485.829529 19.395132</position>
+    <rotation>34</rotation>
+    <vehicle>573</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (26)">
+    <position>516.187805 484.736237 19.670128</position>
+    <rotation>34</rotation>
+    <vehicle>573</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (27)">
+    <position>513.923401 477.183563 19.145136</position>
+    <rotation>34</rotation>
+    <vehicle>573</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (28)">
+    <position>521.228882 477.752869 19.620129</position>
+    <rotation>34</rotation>
+    <vehicle>573</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (29)">
+    <position>519.287720 469.736755 19.720127</position>
+    <rotation>34</rotation>
+    <vehicle>573</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (30)">
+    <position>526.864624 469.234802 19.770126</position>
+    <rotation>34</rotation>
+    <vehicle>573</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (31)">
+    <position>524.811646 461.426422 19.745127</position>
+    <rotation>34</rotation>
+    <vehicle>573</vehicle>
+  </spawnpoint>
+
+  <checkpoint name="checkpoint">
+    <position>326.190613 747.985657 9.815240</position>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (1)">
+    <position>203.523407 1029.947266 23.094549</position>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (2)">
+    <position>281.970978 1241.508789 14.342980</position>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (3)">
+    <position>361.749023 1455.108154 6.229179</position>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (4)">
+    <position>384.574402 1576.640869 17.155315</position>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (5)">
+    <position>233.840149 1646.884155 16.226563</position>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (6)">
+    <position>-34.843864 1774.082397 16.474182</position>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (7)">
+    <position>-91.505371 1778.104858 19.820555</position>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (8)">
+    <position>-110.873871 1706.130005 18.790346</position>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (9)">
+    <position>-193.593384 1655.864258 24.984015</position>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (10)">
+    <position>-278.939270 1687.312744 33.043484</position>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (11)">
+    <position>-409.118713 1705.338013 39.316048</position>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (12)">
+    <position>-377.806000 1791.231567 46.711330</position>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (13)">
+    <position>-434.011139 1881.970581 60.124088</position>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (14)">
+    <position>-452.023560 1758.533691 71.051537</position>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (15)">
+    <position>-478.146362 1913.696167 84.517891</position>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (16)">
+    <position>-405.174622 2029.804688 65.509125</position>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (17)">
+    <position>-347.790436 2112.360107 50.148956</position>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (18)">
+    <position>-292.030273 2226.133301 55.624683</position>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (19)">
+    <position>-322.993683 2308.113037 64.671150</position>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (20)">
+    <position>-346.331879 2399.964844 69.446114</position>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (21)">
+    <position>-313.024475 2436.933105 62.911869</position>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (22)">
+    <position>-241.953918 2443.648193 54.039963</position>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (23)">
+    <position>-177.093735 2379.596191 54.109138</position>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (24)">
+    <position>-167.989609 2320.422363 47.186249</position>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (25)">
+    <position>-167.551437 2239.113770 28.939262</position>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (27)">
+    <position>-127.469704 2103.239502 14.218750</position>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (28)">
+    <position>-88.939117 2063.262451 16.445313</position>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (29)">
+    <position>-12.741880 2038.948730 16.295288</position>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (30)">
+    <position>-65.945290 1718.054565 16.231943</position>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (31)">
+    <position>-103.429947 1518.626953 14.075647</position>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (32)">
+    <position>-69.452309 1293.221924 10.614752</position>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (33)">
+    <position>-245.131714 1239.157471 22.680019</position>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (34)">
+    <position>-388.329071 1310.831299 24.468479</position>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (35)">
+    <position>-419.482574 1448.784912 33.849579</position>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (36)">
+    <position>-331.226135 1315.974121 51.239048</position>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (37)">
+    <position>-374.460419 1463.299316 61.275513</position>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (38)">
+    <position>-306.259949 1395.274780 71.306396</position>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (39)">
+    <position>-302.140747 1505.298950 74.437943</position>
+  </checkpoint>
+
+  <pickup name="repair pickup">
+    <position>-400.155334 1749.085571 43.010925</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repair pickup (1)">
+    <position>-317.624847 2183.939941 55.450531</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repair pickup (2)">
+    <position>-150.310944 2189.295166 26.715168</position>
+    <type>repair</type>
+  </pickup>
+
+  <pickup name="repair pickup (3)">
+    <position>-424.026306 1386.035156 31.343830</position>
+    <type>repair</type>
+  </pickup>
+
+</map>

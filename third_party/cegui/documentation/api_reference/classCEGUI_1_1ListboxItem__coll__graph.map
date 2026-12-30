@@ -1,0 +1,6 @@
+base referer
+rect $classCEGUI_1_1ColourRect.html 290,1020 428,1047
+rect $classCEGUI_1_1colour.html 180,484 290,511
+rect $classCEGUI_1_1String.html 531,7 638,34
+rect $classCEGUI_1_1Image.html 530,484 639,511
+rect $classCEGUI_1_1Window.html 671,1020 791,1047

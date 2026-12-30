@@ -1,0 +1,4 @@
+base referer
+rect $classCEGUI_1_1FrameComponent.html 7,82 186,108
+rect $classCEGUI_1_1ImageryComponent.html 210,82 399,108
+rect $classCEGUI_1_1TextComponent.html 423,82 588,108

@@ -1,0 +1,10 @@
+base referer
+rect $classCEGUI_1_1Window.html 492,515 612,541
+rect $classCEGUI_1_1String.html 8,449 115,476
+rect $classCEGUI_1_1TabControlProperties_1_1TabTextPadding.html 401,565 703,592
+rect $classCEGUI_1_1TabControlProperties_1_1AbsoluteTabTextPadding.html 376,616 728,643
+rect $classCEGUI_1_1TabControlProperties_1_1AbsoluteTabHeight.html 393,667 711,693
+rect $classCEGUI_1_1TabControlProperties_1_1RelativeTabTextPadding.html 377,717 727,744
+rect $classCEGUI_1_1TabPane.html 489,768 615,795
+rect $classCEGUI_1_1TabControlProperties_1_1RelativeTabHeight.html 395,819 709,845
+rect $classCEGUI_1_1TabControlProperties_1_1TabHeight.html 420,869 684,896

@@ -1,0 +1,12 @@
+base referer
+rect $classCEGUI_1_1EventSet.html 355,356 483,383
+rect $classCEGUI_1_1Renderer.html 777,296 905,323
+rect $classCEGUI_1_1Window.html 781,729 901,756
+rect $classCEGUI_1_1String.html 8,475 115,501
+rect $classCEGUI_1_1ResourceProvider.html 329,209 508,236
+rect $classCEGUI_1_1Tooltip.html 1153,708 1265,735
+rect $classCEGUI_1_1Font.html 369,457 468,484
+rect $classCEGUI_1_1Image.html 364,1356 473,1383
+rect $classCEGUI_1_1ScriptModule.html 555,1457 704,1484
+rect $classCEGUI_1_1XMLParser.html 981,1511 1120,1537
+rect $classCEGUI_1_1Size.html 369,1407 468,1433

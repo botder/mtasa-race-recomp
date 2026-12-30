@@ -1,0 +1,307 @@
+
+<map mod="race" version="1.0">
+
+  <meta>
+    <author>Aeron for interior models.  BLASTAxerox for checkpoints and spawns.</author>
+    <description>3 lap race on a Sanchez.  Thanks to Aeron for the interior models.  Respect to the BLASTA crew.</description>
+    <version>0</version>
+  </meta>
+
+  <options>
+    <respawn>timelimit</respawn>
+    <duration>270</duration>
+  </options>
+
+  <spawnpoint name="spawnpoint">
+    <position>-1404.566650 -593.657715 1059.458008</position>
+    <rotation>85</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (2)">
+    <position>-1408.259155 -588.916565 1058.217407</position>
+    <rotation>85</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (3)">
+    <position>-1410.240112 -585.756958 1057.612427</position>
+    <rotation>85</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (4)">
+    <position>-1409.233765 -587.429077 1057.923218</position>
+    <rotation>85</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (5)">
+    <position>-1405.781372 -592.176758 1058.992432</position>
+    <rotation>85</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (6)">
+    <position>-1407.149658 -590.658081 1058.576294</position>
+    <rotation>85</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (7)">
+    <position>-1411.379395 -584.253479 1057.271362</position>
+    <rotation>85</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (8)">
+    <position>-1412.437378 -582.690796 1056.891968</position>
+    <rotation>85</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (9)">
+    <position>-1402.227539 -592.866272 1059.459229</position>
+    <rotation>85</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (10)">
+    <position>-1403.259399 -591.406677 1059.283691</position>
+    <rotation>85</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (11)">
+    <position>-1404.140259 -589.695923 1059.166748</position>
+    <rotation>85</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (12)">
+    <position>-1405.173584 -588.201782 1058.888550</position>
+    <rotation>85</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (13)">
+    <position>-1406.300659 -586.565613 1058.531738</position>
+    <rotation>85</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (14)">
+    <position>-1407.526245 -584.994995 1058.177368</position>
+    <rotation>85</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (16)">
+    <position>-1409.622314 -581.953125 1057.480835</position>
+    <rotation>85</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (18)">
+    <position>-1408.754272 -583.431824 1057.788940</position>
+    <rotation>85</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (19)">
+    <position>-1400.496582 -592.019592 1059.415649</position>
+    <rotation>85</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (20)">
+    <position>-1401.526733 -590.393616 1059.257080</position>
+    <rotation>85</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (21)">
+    <position>-1402.285522 -588.841248 1059.135864</position>
+    <rotation>85</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (22)">
+    <position>-1403.052490 -587.446228 1059.046387</position>
+    <rotation>85</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (23)">
+    <position>-1403.868652 -585.974243 1058.951904</position>
+    <rotation>85</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (24)">
+    <position>-1404.737427 -584.573547 1058.758057</position>
+    <rotation>85</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (25)">
+    <position>-1405.823853 -582.977600 1058.387817</position>
+    <rotation>85</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (26)">
+    <position>-1399.593994 -593.726868 1059.645508</position>
+    <rotation>85</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (24)">
+    <position>-1402.854492 -583.290894 1058.748047</position>
+    <rotation>85</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (25)">
+    <position>-1402.106445 -584.667297 1058.868774</position>
+    <rotation>85</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (26)">
+    <position>-1401.226929 -586.065735 1058.984497</position>
+    <rotation>85</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (27)">
+    <position>-1400.448364 -587.385559 1059.070435</position>
+    <rotation>85</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (28)">
+    <position>-1399.466553 -588.723694 1059.192139</position>
+    <rotation>85</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (29)">
+    <position>-1398.766235 -590.245117 1059.219116</position>
+    <rotation>85</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (30)">
+    <position>-1397.420654 -593.316223 1059.170044</position>
+    <rotation>85</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (31)">
+    <position>-1398.091553 -591.934570 1059.186035</position>
+    <rotation>85</rotation>
+    <vehicle>468</vehicle>
+  </spawnpoint>
+
+  <checkpoint name="checkpoint">
+    <position>-1432.451660 -587.545593 1054.405884</position>
+    <size>3.100000</size>
+    <color>0 255 0</color>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (1)">
+    <position>-1459.082764 -613.808167 1052.369385</position>
+    <size>3.100000</size>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (11)">
+    <position>-1384.397339 -684.029907 1052.600220</position>
+    <size>2.500000</size>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (2)">
+    <position>-1432.390625 -587.601196 1054.409546</position>
+    <size>3.100000</size>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (3)">
+    <position>-1459.077515 -613.647278 1052.211182</position>
+    <size>3.100000</size>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (12)">
+    <position>-1384.431519 -684.020447 1052.597900</position>
+    <size>2.500000</size>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (4)">
+    <position>-1432.506104 -587.467590 1054.398560</position>
+    <size>3.100000</size>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (5)">
+    <position>-1459.067627 -613.498657 1052.612549</position>
+    <size>3.100000</size>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (13)">
+    <position>-1384.188477 -684.023865 1052.606201</position>
+    <size>2.500000</size>
+  </checkpoint>
+
+  <checkpoint name="checkpoint (6)">
+    <position>-1432.411377 -587.536804 1054.406006</position>
+    <size>3.100000</size>
+    <color>255 255 255</color>
+  </checkpoint>
+
+  <object name="object 42">
+    <position>-1401.851563 -666.179688 1071.234375</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>13631</model>
+  </object>
+
+  <object name="object 43">
+    <position>-1405.546875 -779.054688 1054.804688</position>
+    <rotation>-1.570796 0.000000 0.000000</rotation>
+    <model>13632</model>
+  </object>
+
+  <object name="object 44">
+    <position>-1404.984375 -664.843750 1057.796875</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>13633</model>
+  </object>
+
+  <object name="object 73">
+    <position>-1435.750000 -652.664063 1054.937500</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>13662</model>
+  </object>
+
+  <object name="object 74">
+    <position>-1435.750000 -652.664063 1054.937500</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>13663</model>
+  </object>
+
+  <object name="object 75">
+    <position>-1435.750000 -652.664063 1054.937500</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>13664</model>
+  </object>
+
+  <object name="object 76">
+    <position>-1435.750000 -652.664063 1054.937500</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>13665</model>
+  </object>
+
+  <object name="object 78">
+    <position>-1455.046875 -634.015625 1066.054688</position>
+    <rotation>0.000000 0.000000 -0.130526</rotation>
+    <model>13667</model>
+  </object>
+
+</map>

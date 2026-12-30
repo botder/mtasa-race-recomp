@@ -1,0 +1,7 @@
+base referer
+rect $classCEGUI_1_1Window.html 109,79 229,105
+rect $classCEGUI_1_1ButtonBaseProperties_1_1DisabledTextColour.html 7,129 332,156
+rect $classCEGUI_1_1ButtonBaseProperties_1_1PushedTextColour.html 11,180 328,207
+rect $classCEGUI_1_1ButtonBaseProperties_1_1HoverTextColour.html 15,231 324,257
+rect $classCEGUI_1_1colour.html 115,385 224,412
+rect $classCEGUI_1_1ButtonBaseProperties_1_1NormalTextColour.html 11,436 328,463

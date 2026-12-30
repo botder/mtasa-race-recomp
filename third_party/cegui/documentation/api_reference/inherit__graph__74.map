@@ -1,0 +1,10 @@
+base referer
+rect $classTiXmlBase.html 8,108 93,135
+rect $classTiXmlAttribute.html 143,83 249,109
+rect $classTiXmlNode.html 152,133 240,160
+rect $classTiXmlComment.html 303,7 417,33
+rect $classTiXmlDeclaration.html 299,57 421,84
+rect $classTiXmlDocument.html 301,108 419,135
+rect $classTiXmlElement.html 307,159 413,185
+rect $classTiXmlText.html 320,209 400,236
+rect $classTiXmlUnknown.html 304,260 416,287

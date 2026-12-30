@@ -1,0 +1,12 @@
+base referer
+rect $classCEGUI_1_1ItemListBase.html 419,195 568,221
+rect $classCEGUI_1_1String.html 8,93 115,120
+rect $classCEGUI_1_1MenuItem.html 428,337 559,364
+rect $classCEGUI_1_1colour.html 7,391 116,417
+rect $classCEGUI_1_1ColourRect.html 424,452 563,479
+rect $classCEGUI_1_1MenuBaseProperties_1_1VertPadding.html 355,503 632,529
+rect $classCEGUI_1_1MenuBaseProperties_1_1BorderWidth.html 353,553 633,580
+rect $classCEGUI_1_1MenuBaseProperties_1_1AllowMultiplePopups.html 329,604 657,631
+rect $classCEGUI_1_1MenuBaseProperties_1_1BackgroundColours.html 333,655 653,681
+rect $classCEGUI_1_1MenuBaseProperties_1_1HorzPadding.html 353,705 633,732
+rect $classCEGUI_1_1MenuBaseProperties_1_1ItemSpacing.html 355,756 632,783

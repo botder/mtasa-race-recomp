@@ -1,0 +1,8 @@
+base referer
+rect $classCEGUI_1_1Menubar.html 32,380 157,407
+rect $classCEGUI_1_1PopupMenu.html 181,380 325,407
+rect $classCEGUI_1_1ItemListBase.html 99,231 248,257
+rect $classCEGUI_1_1Window.html 113,156 233,183
+rect $classCEGUI_1_1PropertySet.html 24,81 165,108
+rect $classCEGUI_1_1PropertyReceiver.html 7,7 183,33
+rect $classCEGUI_1_1EventSet.html 189,81 317,108

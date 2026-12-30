@@ -1,0 +1,10 @@
+base referer
+rect $classCEGUI_1_1TextItem.html 371,215 493,242
+rect $classCEGUI_1_1colour.html 7,183 116,210
+rect $classCEGUI_1_1MenuItemProperties_1_1OpenedColour.html 288,266 576,292
+rect $classCEGUI_1_1MenuItemProperties_1_1DisabledTextColour.html 273,316 591,343
+rect $classCEGUI_1_1PopupMenu.html 360,447 504,474
+rect $classCEGUI_1_1String.html 8,410 115,436
+rect $classCEGUI_1_1MenuItemProperties_1_1HoverColour.html 295,498 569,524
+rect $classCEGUI_1_1MenuItemProperties_1_1NormalTextColour.html 279,548 585,575
+rect $classCEGUI_1_1MenuItemProperties_1_1PushedColour.html 289,599 575,626

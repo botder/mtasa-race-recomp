@@ -1,0 +1,207 @@
+
+<map mod="race" version="1.0">
+
+  <meta>
+    <author>ChrML and spawns changed for release by Ransom</author>
+    <description>Desert airport hydra battle</description>
+    <version>0</version>
+  </meta>
+
+  <options>
+    <respawn>none</respawn>
+    <duration>360</duration>
+  </options>
+
+  <spawnpoint name="spawnpoint (17)">
+    <position>36.842506 2266.003906 124.454262</position>
+    <rotation>352</rotation>
+    <vehicle>520</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (18)">
+    <position>97.457504 2239.397705 125.632393</position>
+    <rotation>276</rotation>
+    <vehicle>520</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (19)">
+    <position>33.762665 2225.252197 126.073143</position>
+    <rotation>178</rotation>
+    <vehicle>520</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (20)">
+    <position>-63.248581 2272.799072 121.724983</position>
+    <rotation>320</rotation>
+    <vehicle>520</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (21)">
+    <position>-95.089211 2284.754150 122.926292</position>
+    <rotation>360</rotation>
+    <vehicle>520</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (22)">
+    <position>-94.306053 2246.864014 122.231026</position>
+    <rotation>161</rotation>
+    <vehicle>520</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (23)">
+    <position>-257.599365 2295.533936 111.322655</position>
+    <rotation>132</rotation>
+    <vehicle>520</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (24)">
+    <position>-306.565674 2350.030762 113.261192</position>
+    <rotation>122</rotation>
+    <vehicle>520</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (25)">
+    <position>-426.762817 2505.210938 125.224266</position>
+    <rotation>339</rotation>
+    <vehicle>520</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (26)">
+    <position>-668.524841 2621.383789 147.160965</position>
+    <rotation>360</rotation>
+    <vehicle>520</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (27)">
+    <position>-833.747681 2642.070313 133.934799</position>
+    <rotation>360</rotation>
+    <vehicle>520</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (28)">
+    <position>-827.645996 2590.580566 136.003540</position>
+    <rotation>139</rotation>
+    <vehicle>520</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (29)">
+    <position>-662.231506 2573.685791 153.122009</position>
+    <rotation>127</rotation>
+    <vehicle>520</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (31)">
+    <position>-679.266724 2368.441162 161.387955</position>
+    <rotation>119</rotation>
+    <vehicle>520</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (32)">
+    <position>-474.318115 2348.525391 122.267143</position>
+    <rotation>127</rotation>
+    <vehicle>520</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (33)">
+    <position>-643.737122 2350.734863 158.963882</position>
+    <rotation>152</rotation>
+    <vehicle>520</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (34)">
+    <position>-485.937897 2115.558105 134.758179</position>
+    <rotation>94</rotation>
+    <vehicle>520</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (35)">
+    <position>-373.690857 2125.685791 133.705811</position>
+    <rotation>242</rotation>
+    <vehicle>520</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (36)">
+    <position>-297.849609 2170.478027 113.427376</position>
+    <rotation>71</rotation>
+    <vehicle>520</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (37)">
+    <position>-266.252563 2169.473877 113.345940</position>
+    <rotation>223</rotation>
+    <vehicle>520</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (38)">
+    <position>-311.445801 2006.157715 131.384201</position>
+    <rotation>314</rotation>
+    <vehicle>520</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (39)">
+    <position>-364.044952 1985.572388 132.359329</position>
+    <rotation>75</rotation>
+    <vehicle>520</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (40)">
+    <position>-189.156311 1887.851318 116.429787</position>
+    <rotation>237</rotation>
+    <vehicle>520</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (41)">
+    <position>-180.640808 1781.200439 99.624535</position>
+    <rotation>270</rotation>
+    <vehicle>520</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (42)">
+    <position>-194.419861 1748.143188 99.828941</position>
+    <rotation>228</rotation>
+    <vehicle>520</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (43)">
+    <position>-224.610779 1776.590820 103.390236</position>
+    <rotation>132</rotation>
+    <vehicle>520</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (44)">
+    <position>-321.403351 1945.828979 133.333633</position>
+    <rotation>109</rotation>
+    <vehicle>520</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (45)">
+    <position>-180.795349 1489.822998 74.610909</position>
+    <rotation>270</rotation>
+    <vehicle>520</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (46)">
+    <position>-201.665512 1385.040527 68.516022</position>
+    <rotation>233</rotation>
+    <vehicle>520</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (47)">
+    <position>-379.758423 1570.245728 76.804161</position>
+    <rotation>105</rotation>
+    <vehicle>520</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (48)">
+    <position>-556.266174 1786.716431 138.311691</position>
+    <rotation>100</rotation>
+    <vehicle>520</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (49)">
+    <position>-496.187134 1807.316528 133.541977</position>
+    <rotation>288</rotation>
+    <vehicle>520</vehicle>
+  </spawnpoint>
+
+</map>

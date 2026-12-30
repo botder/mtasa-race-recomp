@@ -1,0 +1,10 @@
+base referer
+rect $classCEGUI_1_1AlreadyExistsException.html 195,7 408,33
+rect $classCEGUI_1_1FileIOException.html 217,57 385,84
+rect $classCEGUI_1_1GenericException.html 212,108 391,135
+rect $classCEGUI_1_1InvalidRequestException.html 192,159 411,185
+rect $classCEGUI_1_1MemoryException.html 212,209 391,236
+rect $classCEGUI_1_1NullObjectException.html 204,260 399,287
+rect $classCEGUI_1_1ObjectInUseException.html 199,311 404,337
+rect $classCEGUI_1_1RendererException.html 208,361 395,388
+rect $classCEGUI_1_1UnknownObjectException.html 189,412 413,439

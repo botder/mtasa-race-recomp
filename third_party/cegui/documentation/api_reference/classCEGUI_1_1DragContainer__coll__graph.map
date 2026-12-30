@@ -1,0 +1,9 @@
+base referer
+rect $classCEGUI_1_1Window.html 825,1005 945,1032
+rect $classCEGUI_1_1String.html 12,991 119,1017
+rect $classCEGUI_1_1Image.html 313,1063 423,1089
+rect $classCEGUI_1_1Vector2.html 7,1111 124,1137
+rect $classCEGUI_1_1DragContainerProperties_1_1DragCursorImage.html 719,1184 1052,1211
+rect $classCEGUI_1_1DragContainerProperties_1_1DragThreshold.html 728,1235 1043,1261
+rect $classCEGUI_1_1DragContainerProperties_1_1DraggingEnabled.html 720,1285 1051,1312
+rect $classCEGUI_1_1DragContainerProperties_1_1DragAlpha.html 740,1336 1031,1363

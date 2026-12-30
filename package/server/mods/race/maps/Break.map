@@ -1,0 +1,1706 @@
+
+<map mod="race" version="1.0">
+
+  <meta>
+    <author>Aeron</author>
+    <description>Deathmatch</description>
+    <version>4.0 (32)</version>
+  </meta>
+
+  <options>
+    <respawn>none</respawn>
+    <duration>300</duration>
+  </options>
+
+  <spawnpoint name="spawnpoint (1)">
+    <position>2392.000000 -4072.000000 3.353250</position>
+    <rotation>360</rotation>
+    <vehicle>424</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (2)">
+    <position>2388.000000 -4028.000000 3.353250</position>
+    <rotation>179</rotation>
+    <vehicle>424</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (3)">
+    <position>2368.000000 -4052.000000 3.353250</position>
+    <rotation>270</rotation>
+    <vehicle>424</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (4)">
+    <position>2412.000000 -4048.000000 3.353250</position>
+    <rotation>90</rotation>
+    <vehicle>424</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (5)">
+    <position>2388.000000 -4072.000000 3.353250</position>
+    <rotation>360</rotation>
+    <vehicle>424</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (6)">
+    <position>2392.000000 -4028.000000 3.353250</position>
+    <rotation>179</rotation>
+    <vehicle>424</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (7)">
+    <position>2368.000000 -4048.000000 3.353250</position>
+    <rotation>270</rotation>
+    <vehicle>424</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (8)">
+    <position>2412.000000 -4052.000000 3.353250</position>
+    <rotation>90</rotation>
+    <vehicle>424</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (9)">
+    <position>2396.000000 -4072.000000 3.353250</position>
+    <rotation>360</rotation>
+    <vehicle>424</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (10)">
+    <position>2384.000000 -4028.000000 3.353250</position>
+    <rotation>179</rotation>
+    <vehicle>424</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (11)">
+    <position>2368.000000 -4056.000000 3.353250</position>
+    <rotation>270</rotation>
+    <vehicle>424</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (12)">
+    <position>2412.000000 -4044.000000 3.353250</position>
+    <rotation>90</rotation>
+    <vehicle>424</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (13)">
+    <position>2384.000000 -4072.000000 3.353250</position>
+    <rotation>360</rotation>
+    <vehicle>424</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (14)">
+    <position>2396.000000 -4028.000000 3.353250</position>
+    <rotation>179</rotation>
+    <vehicle>424</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (15)">
+    <position>2368.000000 -4044.000000 3.353250</position>
+    <rotation>270</rotation>
+    <vehicle>424</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (16)">
+    <position>2412.000000 -4056.000000 3.353250</position>
+    <rotation>90</rotation>
+    <vehicle>424</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (17)">
+    <position>2400.000000 -4072.000000 3.353250</position>
+    <rotation>360</rotation>
+    <vehicle>424</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (18)">
+    <position>2380.000000 -4028.000000 3.353250</position>
+    <rotation>179</rotation>
+    <vehicle>424</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (19)">
+    <position>2368.000000 -4060.000000 3.353250</position>
+    <rotation>270</rotation>
+    <vehicle>424</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (20)">
+    <position>2412.000000 -4040.000000 3.353250</position>
+    <rotation>90</rotation>
+    <vehicle>424</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (21)">
+    <position>2380.000000 -4072.000000 3.353250</position>
+    <rotation>360</rotation>
+    <vehicle>424</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (22)">
+    <position>2400.000000 -4028.000000 3.353250</position>
+    <rotation>179</rotation>
+    <vehicle>424</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (23)">
+    <position>2368.000000 -4040.000000 3.353250</position>
+    <rotation>270</rotation>
+    <vehicle>424</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (24)">
+    <position>2412.000000 -4060.000000 3.353250</position>
+    <rotation>90</rotation>
+    <vehicle>424</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (25)">
+    <position>2404.000000 -4072.000000 3.353250</position>
+    <rotation>360</rotation>
+    <vehicle>424</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (26)">
+    <position>2376.000000 -4028.000000 3.353250</position>
+    <rotation>179</rotation>
+    <vehicle>424</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (27)">
+    <position>2368.000000 -4064.000000 3.353250</position>
+    <rotation>270</rotation>
+    <vehicle>424</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (28)">
+    <position>2412.000000 -4036.000000 3.353250</position>
+    <rotation>90</rotation>
+    <vehicle>424</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (29)">
+    <position>2376.000000 -4072.000000 3.353250</position>
+    <rotation>360</rotation>
+    <vehicle>424</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (30)">
+    <position>2404.000000 -4028.000000 3.353250</position>
+    <rotation>179</rotation>
+    <vehicle>424</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (31)">
+    <position>2368.000000 -4036.000000 3.353250</position>
+    <rotation>270</rotation>
+    <vehicle>424</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (32)">
+    <position>2412.000000 -4064.000000 3.353250</position>
+    <rotation>90</rotation>
+    <vehicle>424</vehicle>
+  </spawnpoint>
+
+  <object name="object 1.3.2">
+    <position>2360.500000 -4072.500000 2.500000</position>
+    <rotation>0.261799 0.785398 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 1.4.2">
+    <position>2360.000000 -4068.000000 2.500000</position>
+    <rotation>0.000000 0.785398 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 1.5.2">
+    <position>2360.000000 -4064.000000 2.500000</position>
+    <rotation>0.000000 0.785398 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 1.6.2">
+    <position>2360.000000 -4060.000000 2.500000</position>
+    <rotation>0.000000 0.785398 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 1.7.2">
+    <position>2360.000000 -4056.000000 2.500000</position>
+    <rotation>0.000000 0.785398 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 1.8.2">
+    <position>2360.000000 -4052.000000 2.500000</position>
+    <rotation>0.000000 0.785398 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 1.9.2">
+    <position>2360.000000 -4048.000000 2.500000</position>
+    <rotation>0.000000 0.785398 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 1.10.2">
+    <position>2360.000000 -4044.000000 2.500000</position>
+    <rotation>0.000000 0.785398 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 1.11.2">
+    <position>2360.000000 -4040.000000 2.500000</position>
+    <rotation>0.000000 0.785398 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 1.12.2">
+    <position>2360.000000 -4036.000000 2.500000</position>
+    <rotation>0.000000 0.785398 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 1.13.2">
+    <position>2360.000000 -4032.000000 2.500000</position>
+    <rotation>0.000000 0.785398 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 1.14.2">
+    <position>2360.500000 -4027.500000 2.500000</position>
+    <rotation>-0.261799 0.785398 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 2.2.2">
+    <position>2363.000000 -4077.000000 2.500000</position>
+    <rotation>-0.785398 0.000000 -0.785398</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 2.3.1">
+    <position>2364.000000 -4072.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 2.4.1">
+    <position>2364.000000 -4068.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 2.5.1">
+    <position>2364.000000 -4064.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 2.6.1">
+    <position>2364.000000 -4060.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 2.7.1">
+    <position>2364.000000 -4056.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 2.8.1">
+    <position>2364.000000 -4052.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 2.9.1">
+    <position>2364.000000 -4048.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 2.10.1">
+    <position>2364.000000 -4044.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 2.11.1">
+    <position>2364.000000 -4040.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 2.12.1">
+    <position>2364.000000 -4036.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 2.13.1">
+    <position>2364.000000 -4032.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 2.14.1">
+    <position>2364.000000 -4028.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 2.15.2">
+    <position>2363.000000 -4023.000000 2.500000</position>
+    <rotation>-0.785398 0.785398 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 3.1.2">
+    <position>2367.500000 -4079.500000 2.500000</position>
+    <rotation>-0.261799 0.000000 -0.785398</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 3.2.1">
+    <position>2368.000000 -4076.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 3.3.1">
+    <position>2368.000000 -4072.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 3.4.1">
+    <position>2368.000000 -4068.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 3.5.1">
+    <position>2368.000000 -4064.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 3.6.1">
+    <position>2368.000000 -4060.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 3.7.1">
+    <position>2368.000000 -4056.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 3.8.1">
+    <position>2368.000000 -4052.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 3.9.1">
+    <position>2368.000000 -4048.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 3.10.1">
+    <position>2368.000000 -4044.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 3.11.1">
+    <position>2368.000000 -4040.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 3.12.1">
+    <position>2368.000000 -4036.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 3.13.1">
+    <position>2368.000000 -4032.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 3.14.1">
+    <position>2368.000000 -4028.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 3.15.1">
+    <position>2368.000000 -4024.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 3.16.2">
+    <position>2367.500000 -4020.500000 2.500000</position>
+    <rotation>0.261799 0.000000 0.785398</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 4.1.2">
+    <position>2372.000000 -4080.000000 2.500000</position>
+    <rotation>0.000000 0.000000 -0.785398</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 4.2.1">
+    <position>2372.000000 -4076.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 4.3.1">
+    <position>2372.000000 -4072.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 4.4.1">
+    <position>2372.000000 -4068.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 4.5.1">
+    <position>2372.000000 -4064.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 4.6.1">
+    <position>2372.000000 -4060.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 4.7.1">
+    <position>2372.000000 -4056.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 4.8.1">
+    <position>2372.000000 -4052.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 4.9.1">
+    <position>2372.000000 -4048.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 4.10.1">
+    <position>2372.000000 -4044.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 4.11.1">
+    <position>2372.000000 -4040.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 4.12.1">
+    <position>2372.000000 -4036.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 4.13.1">
+    <position>2372.000000 -4032.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 4.14.1">
+    <position>2372.000000 -4028.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 4.15.1">
+    <position>2372.000000 -4024.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 4.16.2">
+    <position>2372.000000 -4020.000000 2.500000</position>
+    <rotation>0.000000 0.000000 0.785398</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 5.1.2">
+    <position>2376.000000 -4080.000000 2.500000</position>
+    <rotation>0.000000 0.000000 -0.785398</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 5.2.1">
+    <position>2376.000000 -4076.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 5.3.1">
+    <position>2376.000000 -4072.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 5.4.1">
+    <position>2376.000000 -4068.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 5.5.1">
+    <position>2376.000000 -4064.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 5.6.1">
+    <position>2376.000000 -4060.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 5.7.1">
+    <position>2376.000000 -4056.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 5.8.1">
+    <position>2376.000000 -4052.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 5.9.1">
+    <position>2376.000000 -4048.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 5.10.1">
+    <position>2376.000000 -4044.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 5.11.1">
+    <position>2376.000000 -4040.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 5.12.1">
+    <position>2376.000000 -4036.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 5.13.1">
+    <position>2376.000000 -4032.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 5.14.1">
+    <position>2376.000000 -4028.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 5.15.1">
+    <position>2376.000000 -4024.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 5.16.2">
+    <position>2376.000000 -4020.000000 2.500000</position>
+    <rotation>0.000000 0.000000 0.785398</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 6.1.2">
+    <position>2380.000000 -4080.000000 2.500000</position>
+    <rotation>0.000000 0.000000 -0.785398</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 6.2.1">
+    <position>2380.000000 -4076.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 6.3.1">
+    <position>2380.000000 -4072.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 6.4.1">
+    <position>2380.000000 -4068.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 6.5.1">
+    <position>2380.000000 -4064.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 6.6.1">
+    <position>2380.000000 -4060.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 6.7.1">
+    <position>2380.000000 -4056.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 6.8.1">
+    <position>2380.000000 -4052.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 6.9.1">
+    <position>2380.000000 -4048.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 6.10.1">
+    <position>2380.000000 -4044.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 6.11.1">
+    <position>2380.000000 -4040.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 6.12.1">
+    <position>2380.000000 -4036.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 6.13.1">
+    <position>2380.000000 -4032.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 6.14.1">
+    <position>2380.000000 -4028.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 6.15.1">
+    <position>2380.000000 -4024.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 6.16.2">
+    <position>2380.000000 -4020.000000 2.500000</position>
+    <rotation>0.000000 0.000000 0.785398</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 7.1.2">
+    <position>2384.000000 -4080.000000 2.500000</position>
+    <rotation>0.000000 0.000000 -0.785398</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 7.2.1">
+    <position>2384.000000 -4076.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 7.3.1">
+    <position>2384.000000 -4072.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 7.4.1">
+    <position>2384.000000 -4068.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 7.5.1">
+    <position>2384.000000 -4064.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 7.6.1">
+    <position>2384.000000 -4060.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 7.7.1">
+    <position>2384.000000 -4056.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 7.8.1">
+    <position>2384.000000 -4052.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 7.9.1">
+    <position>2384.000000 -4048.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 7.10.1">
+    <position>2384.000000 -4044.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 7.11.1">
+    <position>2384.000000 -4040.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 7.12.1">
+    <position>2384.000000 -4036.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 7.13.1">
+    <position>2384.000000 -4032.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 7.14.1">
+    <position>2384.000000 -4028.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 7.15.1">
+    <position>2384.000000 -4024.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 7.16.2">
+    <position>2384.000000 -4020.000000 2.500000</position>
+    <rotation>0.000000 0.000000 0.785398</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 8.1.2">
+    <position>2388.000000 -4080.000000 2.500000</position>
+    <rotation>0.000000 0.000000 -0.785398</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 8.2.1">
+    <position>2388.000000 -4076.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 8.3.1">
+    <position>2388.000000 -4072.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 8.4.1">
+    <position>2388.000000 -4068.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 8.5.1">
+    <position>2388.000000 -4064.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 8.6.1">
+    <position>2388.000000 -4060.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 8.7.1">
+    <position>2388.000000 -4056.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 8.8.1">
+    <position>2388.000000 -4052.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 8.9.1">
+    <position>2388.000000 -4048.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 8.10.1">
+    <position>2388.000000 -4044.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 8.11.1">
+    <position>2388.000000 -4040.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 8.12.1">
+    <position>2388.000000 -4036.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 8.13.1">
+    <position>2388.000000 -4032.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 8.14.1">
+    <position>2388.000000 -4028.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 8.15.1">
+    <position>2388.000000 -4024.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 8.16.2">
+    <position>2388.000000 -4020.000000 2.500000</position>
+    <rotation>0.000000 0.000000 0.785398</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 9.1.2">
+    <position>2392.000000 -4080.000000 2.500000</position>
+    <rotation>0.000000 0.000000 -0.785398</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 9.2.1">
+    <position>2392.000000 -4076.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 9.3.1">
+    <position>2392.000000 -4072.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 9.4.1">
+    <position>2392.000000 -4068.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 9.5.1">
+    <position>2392.000000 -4064.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 9.6.1">
+    <position>2392.000000 -4060.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 9.7.1">
+    <position>2392.000000 -4056.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 9.8.1">
+    <position>2392.000000 -4052.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 9.9.1">
+    <position>2392.000000 -4048.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 9.10.1">
+    <position>2392.000000 -4044.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 9.11.1">
+    <position>2392.000000 -4040.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 9.12.1">
+    <position>2392.000000 -4036.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 9.13.1">
+    <position>2392.000000 -4032.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 9.14.1">
+    <position>2392.000000 -4028.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 9.15.1">
+    <position>2392.000000 -4024.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 9.16.2">
+    <position>2392.000000 -4020.000000 2.500000</position>
+    <rotation>0.000000 0.000000 0.785398</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 10.1.2">
+    <position>2396.000000 -4080.000000 2.500000</position>
+    <rotation>0.000000 0.000000 -0.785398</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 10.2.1">
+    <position>2396.000000 -4076.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 10.3.1">
+    <position>2396.000000 -4072.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 10.4.1">
+    <position>2396.000000 -4068.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 10.5.1">
+    <position>2396.000000 -4064.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 10.6.1">
+    <position>2396.000000 -4060.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 10.7.1">
+    <position>2396.000000 -4056.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 10.8.1">
+    <position>2396.000000 -4052.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 10.9.1">
+    <position>2396.000000 -4048.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 10.10.1">
+    <position>2396.000000 -4044.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 10.11.1">
+    <position>2396.000000 -4040.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 10.12.1">
+    <position>2396.000000 -4036.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 10.13.1">
+    <position>2396.000000 -4032.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 10.14.1">
+    <position>2396.000000 -4028.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 10.15.1">
+    <position>2396.000000 -4024.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 10.16.2">
+    <position>2396.000000 -4020.000000 2.500000</position>
+    <rotation>0.000000 0.000000 0.785398</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 11.1.2">
+    <position>2400.000000 -4080.000000 2.500000</position>
+    <rotation>0.000000 0.000000 -0.785398</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 11.2.1">
+    <position>2400.000000 -4076.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 11.3.1">
+    <position>2400.000000 -4072.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 11.4.1">
+    <position>2400.000000 -4068.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 11.5.1">
+    <position>2400.000000 -4064.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 11.6.1">
+    <position>2400.000000 -4060.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 11.7.1">
+    <position>2400.000000 -4056.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 11.8.1">
+    <position>2400.000000 -4052.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 11.9.1">
+    <position>2400.000000 -4048.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 11.10.1">
+    <position>2400.000000 -4044.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 11.11.1">
+    <position>2400.000000 -4040.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 11.12.1">
+    <position>2400.000000 -4036.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 11.13.1">
+    <position>2400.000000 -4032.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 11.14.1">
+    <position>2400.000000 -4028.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 11.15.1">
+    <position>2400.000000 -4024.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 11.16.2">
+    <position>2400.000000 -4020.000000 2.500000</position>
+    <rotation>0.000000 0.000000 0.785398</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 12.1.2">
+    <position>2404.000000 -4080.000000 2.500000</position>
+    <rotation>0.000000 0.000000 -0.785398</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 12.2.1">
+    <position>2404.000000 -4076.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 12.3.1">
+    <position>2404.000000 -4072.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 12.4.1">
+    <position>2404.000000 -4068.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 12.5.1">
+    <position>2404.000000 -4064.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 12.6.1">
+    <position>2404.000000 -4060.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 12.7.1">
+    <position>2404.000000 -4056.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 12.8.1">
+    <position>2404.000000 -4052.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 12.9.1">
+    <position>2404.000000 -4048.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 12.10.1">
+    <position>2404.000000 -4044.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 12.11.1">
+    <position>2404.000000 -4040.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 12.12.1">
+    <position>2404.000000 -4036.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 12.13.1">
+    <position>2404.000000 -4032.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 12.14.1">
+    <position>2404.000000 -4028.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 12.15.1">
+    <position>2404.000000 -4024.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 12.16.2">
+    <position>2404.000000 -4020.000000 2.500000</position>
+    <rotation>0.000000 0.000000 0.785398</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 13.1.2">
+    <position>2408.000000 -4080.000000 2.500000</position>
+    <rotation>0.000000 0.000000 -0.785398</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 13.2.1">
+    <position>2408.000000 -4076.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 13.3.1">
+    <position>2408.000000 -4072.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 13.4.1">
+    <position>2408.000000 -4068.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 13.5.1">
+    <position>2408.000000 -4064.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 13.6.1">
+    <position>2408.000000 -4060.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 13.7.1">
+    <position>2408.000000 -4056.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 13.8.1">
+    <position>2408.000000 -4052.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 13.9.1">
+    <position>2408.000000 -4048.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 13.10.1">
+    <position>2408.000000 -4044.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 13.11.1">
+    <position>2408.000000 -4040.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 13.12.1">
+    <position>2408.000000 -4036.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 13.13.1">
+    <position>2408.000000 -4032.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 13.14.1">
+    <position>2408.000000 -4028.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 13.15.1">
+    <position>2408.000000 -4024.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 13.16.2">
+    <position>2408.000000 -4020.000000 2.500000</position>
+    <rotation>0.000000 0.000000 0.785398</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 14.1.2">
+    <position>2412.500000 -4079.500000 2.500000</position>
+    <rotation>0.261799 0.000000 -0.785398</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 14.2.1">
+    <position>2412.000000 -4076.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 14.3.1">
+    <position>2412.000000 -4072.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 14.4.1">
+    <position>2412.000000 -4068.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 14.5.1">
+    <position>2412.000000 -4064.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 14.6.1">
+    <position>2412.000000 -4060.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 14.7.1">
+    <position>2412.000000 -4056.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 14.8.1">
+    <position>2412.000000 -4052.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 14.9.1">
+    <position>2412.000000 -4048.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 14.10.1">
+    <position>2412.000000 -4044.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 14.11.1">
+    <position>2412.000000 -4040.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 14.12.1">
+    <position>2412.000000 -4036.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 14.13.1">
+    <position>2412.000000 -4032.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 14.14.1">
+    <position>2412.000000 -4028.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 14.15.1">
+    <position>2412.000000 -4024.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 14.16.2">
+    <position>2412.500000 -4020.500000 2.500000</position>
+    <rotation>-0.261799 0.000000 0.785398</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 15.2.2">
+    <position>2417.000000 -4077.000000 2.500000</position>
+    <rotation>-0.785398 -0.785398 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 15.3.1">
+    <position>2416.000000 -4072.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 15.4.1">
+    <position>2416.000000 -4068.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 15.5.1">
+    <position>2416.000000 -4064.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 15.6.1">
+    <position>2416.000000 -4060.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 15.7.1">
+    <position>2416.000000 -4056.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 15.8.1">
+    <position>2416.000000 -4052.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 15.9.1">
+    <position>2416.000000 -4048.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 15.10.1">
+    <position>2416.000000 -4044.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 15.11.1">
+    <position>2416.000000 -4040.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 15.12.1">
+    <position>2416.000000 -4036.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 15.13.1">
+    <position>2416.000000 -4032.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 15.14.1">
+    <position>2416.000000 -4028.000000 1.000000</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 15.15.2">
+    <position>2417.000000 -4023.000000 2.500000</position>
+    <rotation>0.785398 -0.785398 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 16.3.2">
+    <position>2419.500000 -4072.500000 2.500000</position>
+    <rotation>-0.261799 -0.785398 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 16.4.2">
+    <position>2420.000000 -4068.000000 2.500000</position>
+    <rotation>0.000000 -0.785398 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 16.5.2">
+    <position>2420.000000 -4064.000000 2.500000</position>
+    <rotation>0.000000 -0.785398 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 16.6.2">
+    <position>2420.000000 -4060.000000 2.500000</position>
+    <rotation>0.000000 -0.785398 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 16.7.2">
+    <position>2420.000000 -4056.000000 2.500000</position>
+    <rotation>0.000000 -0.785398 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 16.8.2">
+    <position>2420.000000 -4052.000000 2.500000</position>
+    <rotation>0.000000 -0.785398 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 16.9.2">
+    <position>2420.000000 -4048.000000 2.500000</position>
+    <rotation>0.000000 -0.785398 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 16.10.2">
+    <position>2420.000000 -4044.000000 2.500000</position>
+    <rotation>0.000000 -0.785398 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 16.11.2">
+    <position>2420.000000 -4040.000000 2.500000</position>
+    <rotation>0.000000 -0.785398 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 16.12.2">
+    <position>2420.000000 -4036.000000 2.500000</position>
+    <rotation>0.000000 -0.785398 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 16.13.2">
+    <position>2420.000000 -4032.000000 2.500000</position>
+    <rotation>0.000000 -0.785398 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object 16.14.2">
+    <position>2419.500000 -4027.500000 2.500000</position>
+    <rotation>0.261799 -0.785398 0.000000</rotation>
+    <model>3374</model>
+  </object>
+
+  <object name="object A">
+    <position>2390.000000 -4050.000000 2.911778</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>1225</model>
+  </object>
+
+  <object name="object B">
+    <position>2404.000000 -4036.000000 2.911778</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>1225</model>
+  </object>
+
+  <object name="object C">
+    <position>2376.000000 -4036.000000 2.911778</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>1225</model>
+  </object>
+
+  <object name="object D">
+    <position>2376.000000 -4064.000000 2.911778</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>1225</model>
+  </object>
+
+  <object name="object E">
+    <position>2404.000000 -4064.000000 2.911778</position>
+    <rotation>0.000000 0.000000 0.000000</rotation>
+    <model>1225</model>
+  </object>
+
+  <pickup name="nitro pickup">
+    <position>2390.000000 -4050.000000 5.200061</position>
+    <type>nitro</type>
+  </pickup>
+
+</map>

@@ -1,0 +1,6 @@
+base referer
+rect $classCEGUI_1_1DirectX81Renderer.html 7,156 194,183
+rect $classCEGUI_1_1DirectX9Renderer.html 218,156 396,183
+rect $classCEGUI_1_1IrrlichtRenderer.html 420,156 586,183
+rect $classCEGUI_1_1OpenGLRenderer.html 610,156 788,183
+rect $classCEGUI_1_1EventSet.html 340,7 468,33

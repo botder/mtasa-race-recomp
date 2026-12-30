@@ -1,0 +1,216 @@
+
+<map mod="race" version="1.0">
+
+  <meta>
+    <author>erorr404</author>
+    <description>A battle to the death with RC Barons over a park in San Fierro.</description>
+    <version>0</version>
+  </meta>
+
+  <options>
+    <time>10:0</time>
+    <weather>7</weather>
+    <respawn>timelimit</respawn>
+    <respawntime>10</respawntime>
+    <duration>300</duration>
+  </options>
+
+  <spawnpoint name="spawnpoint (1)">
+    <position>-2209.909180 128.344604 57.314892</position>
+    <rotation>85</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (2)">
+    <position>-2301.519287 4.815262 51.212147</position>
+    <rotation>360</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (3)">
+    <position>-2473.133057 116.677582 64.344048</position>
+    <rotation>270</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (4)">
+    <position>-2287.929688 451.900482 73.149185</position>
+    <rotation>182</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (5)">
+    <position>-2219.133057 55.271191 60.144012</position>
+    <rotation>50</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (8)">
+    <position>-2465.085205 304.055054 76.345467</position>
+    <rotation>253</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (10)">
+    <position>-2443.342529 11.627377 48.110126</position>
+    <rotation>327</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (11)">
+    <position>-2468.247314 256.365356 34.578876</position>
+    <rotation>271</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (13)">
+    <position>-2457.769775 176.492798 34.367939</position>
+    <rotation>274</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (14)">
+    <position>-2462.570801 51.051037 50.360126</position>
+    <rotation>294</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (15)">
+    <position>-2478.234375 93.912079 34.578876</position>
+    <rotation>271</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (16)">
+    <position>-2409.176758 2.691967 34.727314</position>
+    <rotation>335</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (18)">
+    <position>-2270.173340 9.005068 49.088375</position>
+    <rotation>16</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (21)">
+    <position>-2218.873535 89.390282 51.375751</position>
+    <rotation>85</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (22)">
+    <position>-2203.904541 195.354187 58.877644</position>
+    <rotation>109</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (23)">
+    <position>-2186.441650 276.523071 51.430439</position>
+    <rotation>88</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (24)">
+    <position>-2210.387695 408.857880 58.955853</position>
+    <rotation>142</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (25)">
+    <position>-2228.763428 452.277069 34.422626</position>
+    <rotation>138</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (26)">
+    <position>-2351.895996 444.218353 72.664810</position>
+    <rotation>173</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (27)">
+    <position>-2416.769531 388.143188 76.394714</position>
+    <rotation>233</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (24)">
+    <position>-2357.495605 -8.242418 34.972878</position>
+    <rotation>345</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (25)">
+    <position>-2191.171631 347.662567 61.367104</position>
+    <rotation>109</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (26)">
+    <position>-2444.788818 348.710388 88.329758</position>
+    <rotation>243</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (28)">
+    <position>-2203.178223 162.198730 58.877644</position>
+    <rotation>89</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (24)">
+    <position>-2193.588623 208.336060 34.578876</position>
+    <rotation>89</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (25)">
+    <position>-2196.500244 320.310669 34.578876</position>
+    <rotation>89</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (26)">
+    <position>-2461.036621 212.325027 24.929609</position>
+    <rotation>315</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (27)">
+    <position>-2471.880615 79.729530 26.593410</position>
+    <rotation>271</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (28)">
+    <position>-2389.021484 404.497864 34.367939</position>
+    <rotation>223</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (29)">
+    <position>-2330.310791 441.827301 33.743351</position>
+    <rotation>223</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (30)">
+    <position>-2254.387695 22.775024 34.578876</position>
+    <rotation>357</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <spawnpoint name="spawnpoint (31)">
+    <position>-2286.156494 9.045248 34.727314</position>
+    <rotation>360</rotation>
+    <vehicle>464</vehicle>
+  </spawnpoint>
+
+  <pickup name="repair pickup (4)">
+    <position>-2335.373779 175.393311 84.050339</position>
+    <respawn>45000</respawn>
+    <type>repair</type>
+  </pickup>
+
+</map>

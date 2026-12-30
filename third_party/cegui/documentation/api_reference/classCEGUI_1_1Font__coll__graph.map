@@ -1,0 +1,7 @@
+base referer
+rect $classCEGUI_1_1Imageset.html 97,428 225,455
+rect $classCEGUI_1_1String.html 139,7 245,33
+rect $classCEGUI_1_1Renderer.html 331,212 459,239
+rect $classCEGUI_1_1ResourceProvider.html 407,108 585,135
+rect $classCEGUI_1_1Texture.html 268,337 383,364
+rect $classCEGUI_1_1EventSet.html 609,108 737,135

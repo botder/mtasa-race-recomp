@@ -1,0 +1,27 @@
+/AUTHORS/1.8.2.1/Mon Sep  5 19:02:30 2005//Tv0-4
+/BuildDocs.bat/1.1/Fri Mar 26 14:27:18 2004//Tv0-4
+/CEGUI-OPENGL.pc.in/1.1/Fri Jan  7 14:23:22 2005//Tv0-4
+/CEGUI.pc.in/1.1/Sat Jun 19 07:51:03 2004//Tv0-4
+/CEGUI.spec.in/1.1/Sun Feb 13 10:25:06 2005//Tv0-4
+/COPYING/1.1/Sat Oct 16 18:17:25 2004//Tv0-4
+/ChangeLog/1.7.2.5/Sat Nov 26 09:13:56 2005//Tv0-4
+/Makefile.am/1.6/Sat Mar 26 15:34:02 2005//Tv0-4
+/PCRE-LICENSE/1.1/Sat Dec 18 11:09:04 2004//Tv0-4
+/README/1.6.2.1/Tue Sep  6 13:22:37 2005//Tv0-4
+/ReadMe.html/1.1/Fri Mar 26 14:27:18 2004//Tv0-4
+/TODO/1.4/Sat Jul 23 07:18:03 2005//Tv0-4
+/TinyXML-License/1.1/Mon Mar 14 11:49:42 2005//Tv0-4
+/acinclude.m4/1.9/Sun Jul 17 13:45:15 2005//Tv0-4
+/bootstrap/1.1/Sat Jun 19 07:51:03 2004//Tv0-4
+/configure.ac/1.23.2.1/Sat Nov  5 15:43:02 2005//Tv0-4
+/doxyfile/1.1.12.1/Sun Oct  2 19:30:35 2005//Tv0-4
+D/Samples////
+D/ScriptingModules////
+D/WidgetSets////
+D/XMLRefSchema////
+D/bin////
+D/documentation////
+D/include////
+D/lib////
+D/makefiles////
+D/src////

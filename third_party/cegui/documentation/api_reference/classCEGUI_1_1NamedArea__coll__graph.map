@@ -1,0 +1,5 @@
+base referer
+rect $classCEGUI_1_1String.html 7,104 114,131
+rect $classCEGUI_1_1ComponentArea.html 123,243 291,270
+rect $classCEGUI_1_1Dimension.html 150,104 286,131
+rect $classCEGUI_1_1BaseDim.html 155,14 280,40

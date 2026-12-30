@@ -1,0 +1,9 @@
+base referer
+rect $classCEGUI_1_1Window.html 852,1019 972,1045
+rect $classCEGUI_1_1String.html 12,1007 119,1033
+rect $classCEGUI_1_1Image.html 313,1079 423,1105
+rect $classCEGUI_1_1Vector2.html 7,1127 124,1153
+rect $classCEGUI_1_1ListHeaderSegmentProperties_1_1Clickable.html 756,1200 1068,1227
+rect $classCEGUI_1_1ListHeaderSegmentProperties_1_1SortDirection.html 744,1251 1080,1277
+rect $classCEGUI_1_1ListHeaderSegmentProperties_1_1Dragable.html 756,1301 1068,1328
+rect $classCEGUI_1_1ListHeaderSegmentProperties_1_1Sizable.html 761,1352 1063,1379
