@@ -385,14 +385,14 @@ void CCore::SaveNick ( const char* szNick )
 
     // Keep the other values of the file
     {
-        CConfig Config ( "mta/blue.conf" );
+        CConfig Config ( GetMtaPath ( "blue.conf" ).c_str () );
         if ( !Config.GetValue ( "LastHost", szHost, 1 ) )
             szHost [0] = 0;
         if ( !Config.GetValue ( "LastPort", szPort, 1 ) )
             szPort [0] = 0;
     }
 
-    FILE* pFile = fopen ( "mta/blue.conf", "w+" );
+    FILE* pFile = fopen ( GetMtaPath ( "blue.conf" ).c_str (), "w+" );
     if ( pFile )
     {
         fprintf ( pFile, "Nick %s\nLastHost %s\nLastPort %s\n", szNick, szHost, szPort );
@@ -406,7 +406,7 @@ void CCore::SaveNick ( const char* szNick )
 
 void CCore::CreateGame ( void )
 {
-    m_GameModule.LoadModule ( "mta/game_sa.dll" );
+    m_GameModule.LoadModule ( GetMtaPath ( "game_sa.dll" ) );
 
     // Get the interface initializer
     typedef CGame* ( *pfnGameInitializer ) ( void );
@@ -433,7 +433,7 @@ void CCore::CreateMultiplayer ( void )
 {
     if ( m_pGame )
     {
-        m_MultiplayerModule.LoadModule ( "mta/multiplayer_sa.dll" );
+        m_MultiplayerModule.LoadModule ( GetMtaPath ( "multiplayer_sa.dll" ) );
 
         // Get the interface initializer
         typedef CMultiplayer* ( *pfnMultiplayerInitializer ) ( CGame* );
@@ -453,7 +453,7 @@ void CCore::CreateMultiplayer ( void )
 
 void CCore::CreateNetwork ( void )
 {
-    m_NetModule.LoadModule ( "mta/net.dll" );
+    m_NetModule.LoadModule ( GetMtaPath ( "net.dll" ) );
 
     // Get the interface initializer
     typedef CNet* ( *pfnNetInitializer ) ( void );
@@ -599,7 +599,7 @@ void CCore::DoPostFramePulse ( void )
                     // Get the nickname
                     char szNick [256];
                     memset ( szNick, 0, 256 );
-                    CConfig Config ( "mta/blue.conf" );
+                    CConfig Config ( GetMtaPath ( "blue.conf" ).c_str () );
                     if ( Config.Exists () )
                     {
                         Config.GetValue ( "Nick", szNick, 1 );

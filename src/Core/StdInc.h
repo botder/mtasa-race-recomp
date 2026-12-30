@@ -69,6 +69,7 @@ class CCheckpoint;
 #include "CDirectInputHookManager.h"
 #include "CExceptionInformation_Impl.h"
 #include "CFilePathTranslator.h"
+#include "MtaPath.h"
 #include "CFileSystemHook.h"
 #include "CGraphics.h"
 #include "CLocalGUI.h"

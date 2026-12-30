@@ -39,7 +39,8 @@ mta_add_toolset(vs2003-sp1 DEPENDS vs2003)
 
 # Data files of a packaged build, plus the runtime DLL the server needs beside its executable.
 add_custom_target(mta-data ALL
-    COMMAND "${CMAKE_COMMAND}" -E copy_directory "${CMAKE_SOURCE_DIR}/package" "${MTA_DIST_DIR}"
+    COMMAND "${CMAKE_COMMAND}" "-DMTA_PACKAGE_DIR=${CMAKE_SOURCE_DIR}/package" "-DMTA_DIST_DIR=${MTA_DIST_DIR}"
+        -P "${CMAKE_SOURCE_DIR}/cmake/copy-package.cmake"
     COMMAND "${CMAKE_COMMAND}" -E copy_if_different
         "${CMAKE_SOURCE_DIR}/package/MTA/xerces-c_2_7.dll" "${MTA_DIST_DIR}/server/xerces-c_2_7.dll"
     COMMENT "Copying package data files to ${MTA_DIST_DIR}"

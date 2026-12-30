@@ -148,7 +148,7 @@ CClientBase* CModManager::Load ( const char* szName, const char* szArguments )
 
     // Change the current directory
     GetCurrentDirectory ( 255, szOriginalDirectory );
-    _snprintf ( szMTADirectory, 255, "%s\\mta", szOriginalDirectory );
+    _snprintf ( szMTADirectory, 255, "%s", GetMtaDirectory ().c_str () );
     SetCurrentDirectory ( szMTADirectory );
 
     // Load the library
@@ -333,7 +333,7 @@ long WINAPI CModManager::HandleExceptionGlobal ( _EXCEPTION_POINTERS* pException
 void CModManager::DumpCoreLog ( _EXCEPTION_POINTERS* pException, CExceptionInformation* pExceptionInformation )
 {
     // Write a log with the generic exception information
-    FILE* pFile = fopen ( "mta\\core.log", "a+" );
+    FILE* pFile = fopen ( GetMtaPath ( "core.log" ).c_str (), "a+" );
     if ( pFile )
     {
         // Header
@@ -391,41 +391,8 @@ void CModManager::DumpCoreLog ( _EXCEPTION_POINTERS* pException, CExceptionInfor
     char szBuffer [2048];
     _snprintf ( szBuffer, 2048, "0x%08X", pExceptionInformation->GetOffset () );
 
-    // Grab the GTA install path
-    HKEY hkey = NULL;
-    DWORD dwBufferSize = MAX_PATH;
-    char szGTASARoot [MAX_PATH];
-    szGTASARoot [0] = 0;
-    DWORD dwType = 0;
-    RegOpenKey ( HKEY_LOCAL_MACHINE, "Software\\Multi Theft Auto: San Andreas", &hkey );
-    if ( hkey )
-    {
-        RegQueryValueEx ( hkey, "GTA:SA Path", NULL, &dwType, (LPBYTE)szGTASARoot, &dwBufferSize );
-        RegCloseKey ( hkey );
-    }
-
-    if ( szGTASARoot [0] != 0 )
-    {
-        // Append \MTA\MTA Error Reporter.exe
-        size_t sizeRoot = strlen ( szGTASARoot );
-        if ( szGTASARoot [sizeRoot-1] != '\\' )
-        {
-            szGTASARoot [sizeRoot] = '\\';
-            szGTASARoot [sizeRoot+1] = 0;
-        }
-
-        char szMTASARoot [MAX_PATH];
-        strcat ( szGTASARoot, "MTA" );
-        strcpy ( szMTASARoot, szGTASARoot );
-        strcat ( szGTASARoot, "\\MTA Error Reporter.exe" );
-
-        // Launch the error reporter
-        ShellExecute ( 0, "open", szGTASARoot, szBuffer, szMTASARoot, 1 );
-    }
-    else
-    {
-        ShellExecute ( 0, "open", "MTA Error Reporter.exe", szBuffer, "mta", 1 );
-    }
+    // Launch the error reporter
+    ShellExecute ( 0, "open", GetMtaPath ( "MTA Error Reporter.exe" ).c_str (), szBuffer, GetMtaDirectory ().c_str (), 1 );
 }
 
 
@@ -458,7 +425,7 @@ void CModManager::DumpMiniDump ( _EXCEPTION_POINTERS* pException )
         if ( pDump )
         {
             // Create the file
-            HANDLE hFile = CreateFile ( "mta\\core.dmp", GENERIC_WRITE, FILE_SHARE_WRITE, NULL, CREATE_ALWAYS, FILE_ATTRIBUTE_NORMAL, NULL );
+            HANDLE hFile = CreateFile ( GetMtaPath ( "core.dmp" ).c_str (), GENERIC_WRITE, FILE_SHARE_WRITE, NULL, CREATE_ALWAYS, FILE_ATTRIBUTE_NORMAL, NULL );
             if ( hFile != INVALID_HANDLE_VALUE )
             {
                 // Create an exception information struct

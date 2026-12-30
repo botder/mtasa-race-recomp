@@ -224,7 +224,7 @@ CEditor::CEditor ( void )
 {
     m_bStarted = false;
 
-    if ( !g_pCore->GetModPath ( "map_editor", m_szModPath, 260 ) )
+    if ( !g_pCore->GetModPath ( "editor", m_szModPath, 260 ) )
     {
         g_pCore->GetConsole ()->Echo ( "Could not find mod install path, cannot startup. To fix this problem, please reinstall." );
         g_pCore->GetConsole ()->Show ();

@@ -93,7 +93,7 @@ void CMapFiles::List ( void )
     }
     else
     {
-        g_pEditor->GetMessageBox ()->Show ( "No maps to load. To load a map, place it in your mods\\map_editor\\maps folder.", 5000, 0xAA80FFFF, 0xFF000000, 0.035f );
+        g_pEditor->GetMessageBox ()->Show ( "No maps to load. To load a map, place it in your mods\\editor\\maps folder.", 5000, 0xAA80FFFF, 0xFF000000, 0.035f );
     }
 }
 

@@ -234,7 +234,7 @@ bool CMainMenu::OnDisconnectButtonClick ( const CEGUI::EventArgs& Args )
 bool CMainMenu::OnMapEditorButtonClick ( const CEGUI::EventArgs& Args )
 {
     // Load the map editor
-    if ( CModManager::GetSingleton ().Load ( "map_editor", "" ) )
+    if ( CModManager::GetSingleton ().Load ( "editor", "" ) )
     {
         SetVisible ( false );
     }

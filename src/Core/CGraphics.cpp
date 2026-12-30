@@ -79,7 +79,7 @@ void CGraphics::DrawText ( int iLeft, int iTop, int iRight, int iBottom, unsigne
         try
         {
             // Load it
-            m_pFont = m_pGUI->GetGUI ()->GetFontManager ()->createFont ( "tempfittefont", "MTA\\datafiles\\fonts\\arial.ttf", 18, 0, "" );
+            m_pFont = m_pGUI->GetGUI ()->GetFontManager ()->createFont ( "tempfittefont", GetMtaPath ( "datafiles\\fonts\\arial.ttf" ).c_str (), 18, 0, "" );
             m_pFont->setAntiAliased ( true );
             m_pFont->setNativeResolution ( CEGUI::Size ( 800, 600 ) );
             m_pFont->setAutoScalingEnabled ( true );

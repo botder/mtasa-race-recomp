@@ -7,6 +7,7 @@
 *****************************************************************************/
 
 #include "StdInc.h"
+#include "MtaPath.h"
 
 
 void CGUI::Draw ( void )
@@ -176,7 +177,7 @@ void CGUI::Init ( void )
     m_pWindowManager = CEGUI::WindowManager::getSingletonPtr ();
 
     // Load our font
-    m_pFont = CreateFnt ( "mta\\datafiles\\fonts\\verdana.ttf", 8 );
+    m_pFont = CreateFnt ( GetMtaPath ( "datafiles\\fonts\\verdana.ttf" ).c_str (), 8 );
     m_pFont->SetNativeResolution ( 800, 600 );
     m_pDefaultFont = m_pFont;
 

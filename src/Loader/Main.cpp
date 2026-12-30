@@ -264,8 +264,9 @@ int WINAPI WinMain ( HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR lpCmdLi
     strcpy ( szGTAEXEPath, szGTAPath );
     strcat ( szGTAEXEPath, "\\" );
     strcat ( szGTAEXEPath, MTA_GTAEXE_NAME ) ;
-    strcpy ( szDir, szGTAPath );
-    strcat ( szDir, "\\mta" );
+    _snprintf ( szDir, MAX_PATH, "%s\\MTA", szMTAPath );
+    char szCoreDLL[MAX_PATH];
+    _snprintf ( szCoreDLL, MAX_PATH, "%s\\%s", szDir, MTA_DLL_NAME );
    
     // Make sure the gta executable exists
     SetCurrentDirectory ( szGTAPath );
@@ -300,11 +301,8 @@ int WINAPI WinMain ( HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR lpCmdLi
         return 2;
     }
 
-    //char szCoreDLL[MAX_PATH] = {'\0'};
-    //_snprintf ( szCoreDLL, MAX_PATH, "%s\\%s", szMTAPath, MTA_DLL_NAME );
-
     // Check if the core (mta_blue.dll or mta_blue_d.dll exists)
-    if ( INVALID_HANDLE_VALUE == FindFirstFile ( MTA_DLL_NAME, &fdFileInfo ) )
+    if ( INVALID_HANDLE_VALUE == FindFirstFile ( szCoreDLL, &fdFileInfo ) )
     {
         MessageBox( NULL, "Load failed.  Please ensure that "
                           "the file core.dll is in the modules "
@@ -315,7 +313,7 @@ int WINAPI WinMain ( HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR lpCmdLi
     }
 
     // Inject the core into GTA
-    RemoteLoadLibrary ( piLoadee.hProcess, MTA_DLL_NAME );
+    RemoteLoadLibrary ( piLoadee.hProcess, szCoreDLL );
     
     // If we aren't debugging, we destroy the splash we created
     #ifndef MTA_DEBUG

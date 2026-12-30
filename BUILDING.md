@@ -20,13 +20,16 @@ for example `cmake --build build\vs2003-sp1 --target core`.
 
 ## Running the client
 
-The loader expects the client files (`build\dist\MTA`) in the `mta` folder of the GTA: San Andreas installation.
-Without that folder it reports "Could not start Grand Theft Auto: San Andreas". Copy the contents of
-`build\dist\MTA` there, then start `build\dist\Multi Theft Auto.exe`. On the first start it asks for the GTA directory and for the MTA
+Start `build\dist\Multi Theft Auto.exe`. On the first start it asks for the GTA directory and for the MTA
 directory (`build\dist`, the folder with `mods`).
+
+Unlike the original, the loader and `core.dll` use the client files in `build\dist\MTA`, not in the `mta` folder of
+the GTA: San Andreas installation, which stays unchanged. `installer\nightly.nsi` still installs to that folder.
 
 ## Options
 
 Pass these to `cmake --preset release`:
 
 - `-DMTA_DIST_DIR=<dir>`: where the packaged build goes.
+
+A build copies `package\` to the packaged build, but keeps an existing `MTA\blue.conf`.

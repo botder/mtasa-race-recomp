@@ -2,7 +2,7 @@
 *
 *  PROJECT:     MTA:SA Race reconstruction, MTA/core.dll
 *  FILE:        CConfig.cpp
-*  PURPOSE:     Reads mta/blue.conf
+*  PURPOSE:     Reads MTA/blue.conf
 *
 *****************************************************************************/
 

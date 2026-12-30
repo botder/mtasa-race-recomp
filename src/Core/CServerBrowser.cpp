@@ -228,7 +228,7 @@ bool CServerBrowser::OnConnectClick ( const CEGUI::EventArgs& Args )
 
                 // Get the nickname
                 {
-                    CConfig Config ( "mta/blue.conf" );
+                    CConfig Config ( GetMtaPath ( "blue.conf" ).c_str () );
                     if ( !Config.GetValue ( "Nick", szNick, 1 ) || strlen ( szNick ) == 0 )
                     {
                         strcpy ( szNick, "Player" );

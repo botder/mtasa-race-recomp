@@ -57,6 +57,13 @@ void CFilePathTranslator::SetCurrentWorkingDirectory ( string PathBasedOffModule
 {
     string RootDirectory;
 
+    // The client files are not in the "mta" folder of the game but beside core.dll
+    if ( stricmp ( PathBasedOffModuleRoot.c_str (), "mta" ) == 0 )
+    {
+        m_WorkingDirectory = GetMtaDirectory ();
+        return;
+    }
+
     // Get the root directory.
     GetProcessRootDirectory ( RootDirectory );
 

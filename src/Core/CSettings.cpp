@@ -84,7 +84,7 @@ void CSettings::SetVisible ( bool bVisible )
 
 void CSettings::LoadNick ( void )
 {
-    CConfig Config ( "mta/blue.conf" );
+    CConfig Config ( GetMtaPath ( "blue.conf" ).c_str () );
     char szNick [256];
     if ( !Config.GetValue ( "Nick", szNick, 1 ) || strlen ( szNick ) == 0 )
     {
@@ -101,14 +101,14 @@ void CSettings::SaveNick ( void )
     char szPort [256];
 
     // Keep the other values of the file
-    CConfig* pConfig = new CConfig ( "mta/blue.conf" );
+    CConfig* pConfig = new CConfig ( GetMtaPath ( "blue.conf" ).c_str () );
     if ( !pConfig->GetValue ( "LastHost", szHost, 1 ) )
         szHost [0] = 0;
     if ( !pConfig->GetValue ( "LastPort", szPort, 1 ) )
         szPort [0] = 0;
     delete pConfig;
 
-    FILE* pFile = fopen ( "mta/blue.conf", "w+" );
+    FILE* pFile = fopen ( GetMtaPath ( "blue.conf" ).c_str (), "w+" );
     if ( pFile )
     {
         const CEGUI::String& strNick = m_pEditNick->GetText ();

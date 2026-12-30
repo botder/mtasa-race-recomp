@@ -149,7 +149,7 @@ bool CQuickConnect::OnConnectButtonClick ( const CEGUI::EventArgs& Args )
     }
 
     // Get the nickname
-    CConfig Config ( "mta/blue.conf" );
+    CConfig Config ( GetMtaPath ( "blue.conf" ).c_str () );
     char szNick [256];
     if ( !Config.GetValue ( "Nick", szNick, 1 ) || strlen ( szNick ) == 0 )
     {
@@ -191,7 +191,7 @@ bool CQuickConnect::OnConnectButtonClick ( const CEGUI::EventArgs& Args )
 
 void CQuickConnect::LoadSettings ( void )
 {
-    CConfig Config ( "mta/blue.conf" );
+    CConfig Config ( GetMtaPath ( "blue.conf" ).c_str () );
     char szValue [256];
 
     // Host
@@ -215,12 +215,12 @@ void CQuickConnect::SaveSettings ( void )
 
     // Keep the nickname
     {
-        CConfig Config ( "mta/blue.conf" );
+        CConfig Config ( GetMtaPath ( "blue.conf" ).c_str () );
         if ( !Config.GetValue ( "Nick", szNick, 1 ) )
             szNick [0] = 0;
     }
 
-    FILE* pFile = fopen ( "mta/blue.conf", "w+" );
+    FILE* pFile = fopen ( GetMtaPath ( "blue.conf" ).c_str (), "w+" );
     if ( pFile )
     {
         const char* szPort = m_pEditPort->GetText ().c_str ();

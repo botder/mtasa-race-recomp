@@ -17,8 +17,6 @@ foreach(kind EXE SHARED MODULE)
 endforeach()
 
 link_directories("${MTA_LIB_DIR}")
-# Only used by the SP1 toolset; declared here because both sub-builds receive it.
-
 set(MTA_SYSTEM_LIBS kernel32 user32 gdi32 winspool comdlg32 advapi32 shell32 ole32 oleaut32 uuid odbc32 odbccp32)
 
 # mta_compile(<target> [RUNTIME /MT|/MD|/ML] [NO_GS])
