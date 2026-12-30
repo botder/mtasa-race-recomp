@@ -26,11 +26,11 @@
 
 #include "sdk/CVector.h"
 #include "sdk/CMatrix.h"
-#include "sdk/game.h"
-#include "sdk/multiplayer.h"
-#include "sdk/core.h"
-#include "sdk/CNet.h"
-#include "sdk/packetenums.h"
+#include "sdk/mod/game.h"
+#include "sdk/mod/multiplayer.h"
+#include "sdk/mod/core.h"
+#include "sdk/net/CNet.h"
+#include "sdk/net/packetenums.h"
 
 extern CCoreInterface* g_pCore;
 extern CGame* g_pGame;

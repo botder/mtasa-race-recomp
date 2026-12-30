@@ -57,16 +57,17 @@ void CClient::ClientInitialize ( const char* szArguments, CCoreInterface* pCoreI
     g_pCore = pCoreInterface;
     g_pGame = pCoreInterface->GetGame ();
     g_pMultiplayer = pCoreInterface->GetMultiplayer ();
-    g_pKeyBinds = pCoreInterface->GetKeyBinds ();
+    // The editor expects the key binds in the slot where sdk/core has GetNetwork
+    g_pKeyBinds = reinterpret_cast < CKeyBindsInterface* > ( pCoreInterface->GetNetwork () );
 
-    g_pCore->Unknown3C ( true );
+    g_pCore->SetOfflineMod ( true );
     pCoreInterface->GetCommands ()->Add ( "dbg_pools", Command_DebugPools );
     g_pGame->SetRenderHook ( RenderHook );
 
     g_pEditor = new CEditor;
 
-    g_pCore->Unknown38 ( true );
-    g_pCore->Unknown50 ();
+    g_pCore->SetConnected ( true );
+    g_pCore->RemoveMessageBox ();
 
     if ( g_pGame->GetSystemState () != 9 )
     {

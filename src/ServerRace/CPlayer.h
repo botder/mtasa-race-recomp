@@ -12,7 +12,7 @@
 #include "CAntiCheatDefinitions.h"
 #include "CKeys.h"
 #include "CVector.h"
-#include "CNetServer.h"
+#include "sdk/net/CNetServer.h"
 
 #include <list>
 #include <vector>

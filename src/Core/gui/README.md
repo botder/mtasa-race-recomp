@@ -1,7 +1,7 @@
 # GUI classes of `core.dll`
 
 Recreated from the `.text` range RVA `0x13710` to `0x16e75` of `MTA/core.dll`. In the 2008 archive these classes are a separate `gui.dll`; here they
-are part of `core.dll` and work directly on CEGUI. The interfaces are in [`../sdk/gui/`](../sdk/gui/).
+are part of `core.dll` and work directly on CEGUI. The interfaces are in [`../../Shared/sdk/gui/`](../../Shared/sdk/gui/).
 
 ## Result
 

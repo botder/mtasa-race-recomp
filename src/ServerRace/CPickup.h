@@ -10,7 +10,7 @@
 #define __CPICKUP_H
 
 #include "CVector.h"
-#include "sdk/CXMLNode.h"
+#include "sdk/xml/CXMLNode.h"
 
 class CPlayer;
 

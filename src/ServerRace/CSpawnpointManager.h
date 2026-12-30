@@ -10,7 +10,7 @@
 #define __CSPAWNPOINTMANAGER_H
 
 #include "CSpawnpoint.h"
-#include "sdk/CXMLNode.h"
+#include "sdk/xml/CXMLNode.h"
 
 #include <list>
 

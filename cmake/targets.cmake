@@ -185,11 +185,8 @@ add_library(core MODULE ${sources} ${DETOURS_SOURCES})    # exports nothing, so 
 target_compile_definitions(core PRIVATE MTA_RELEASE _MBCS CURL_STATICLIB _WIN32_WINNT=0x0400)
 target_include_directories(core PRIVATE
     "${SRC}/Core"
-    "${SRC}/Core/sdk"
     "${SRC}/Shared"
-    "${SRC}/GameSA/sdk"             # before Multiplayer/sdk, both have a game/ directory
-    "${SRC}/Multiplayer/sdk"
-    "${SRC}/Net/sdk"
+    "${SRC}/Shared/sdk"
     "${SRC}/CEGUIBase/include"
     "${SRC}/DirectX9GUIRenderer/include"
     "${TP}"
@@ -214,7 +211,7 @@ mta_precompiled_header(core Core/StdInc.h)    # covers the smaller Core/gui/StdI
 mta_sources(sources GameSA/*.cpp)
 add_library(game_sa SHARED ${sources})
 target_compile_definitions(game_sa PRIVATE MTA_RELEASE)
-target_include_directories(game_sa PRIVATE "${SRC}/GameSA" "${SRC}/GameSA/sdk")
+target_include_directories(game_sa PRIVATE "${SRC}/GameSA" "${SRC}/Shared/sdk")
 mta_output(game_sa MTA game_sa)
 mta_precompiled_header(game_sa GameSA/StdInc.h)
 
@@ -223,7 +220,7 @@ mta_sources(sources Multiplayer/*.cpp)
 add_library(multiplayer_sa SHARED ${sources})
 target_compile_options(multiplayer_sa PRIVATE /GS-)
 target_compile_definitions(multiplayer_sa PRIVATE MTA_RELEASE)
-target_include_directories(multiplayer_sa PRIVATE "${SRC}/Multiplayer" "${SRC}/Multiplayer/sdk")
+target_include_directories(multiplayer_sa PRIVATE "${SRC}/Multiplayer" "${SRC}/Shared/sdk")
 mta_output(multiplayer_sa MTA multiplayer_sa)
 mta_precompiled_header(multiplayer_sa Multiplayer/StdInc.h)
 
@@ -234,14 +231,14 @@ add_library(client_net SHARED
     "${SRC}/Net/CRealNet.Packets.cpp"
     ${RAKNET_SOURCES})
 target_compile_definitions(client_net PRIVATE NDEBUG _WINDOWS _USRDLL MTA_NET_CLIENT)
-target_include_directories(client_net PRIVATE "${SRC}/Net" "${TP}")
+target_include_directories(client_net PRIVATE "${SRC}/Net" "${SRC}/Shared" "${TP}")
 target_link_options(client_net PRIVATE /BASE:0x10000000)
 target_link_libraries(client_net PRIVATE ws2_32 ${MTA_SYSTEM_LIBS})
 mta_output(client_net MTA net)
 # mods/race/Client.dll
 mta_sources(sources Race/*.cpp Race/logic/*.cpp Race/shared_logic/*.cpp)
 add_library(race_client SHARED ${sources})
-target_include_directories(race_client PRIVATE "${SRC}/Race" "${SRC}/Net")
+target_include_directories(race_client PRIVATE "${SRC}/Race" "${SRC}/Net" "${SRC}/Shared" "${SRC}/Shared/sdk")
 target_link_libraries(race_client PRIVATE winmm ${MTA_SYSTEM_LIBS})
 mta_output(race_client mods/race Client)
 mta_precompiled_header(race_client Race/StdInc.h)
@@ -250,7 +247,7 @@ mta_precompiled_header(race_client Race/StdInc.h)
 mta_sources(sources MapEditor/editor/*.cpp MapEditor/shared_logic/*.cpp)
 add_library(editor_client SHARED ${sources})
 target_compile_definitions(editor_client PRIVATE NDEBUG)
-target_include_directories(editor_client PRIVATE "${SRC}/MapEditor")
+target_include_directories(editor_client PRIVATE "${SRC}/MapEditor" "${SRC}/Shared" "${SRC}/Shared/sdk")
 target_link_libraries(editor_client PRIVATE kernel32 user32 winmm)
 mta_output(editor_client mods/editor Client)
 mta_precompiled_header(editor_client MapEditor/StdInc.h)
@@ -272,7 +269,7 @@ add_library(server_net SHARED
     "${SRC}/ServerNetwork/CRealNetServer.Packets.cpp"
     ${RAKNET_SOURCES})
 target_compile_definitions(server_net PRIVATE NDEBUG _WINDOWS _USRDLL)
-target_include_directories(server_net PRIVATE "${SRC}/ServerNetwork" "${TP}")
+target_include_directories(server_net PRIVATE "${SRC}/ServerNetwork" "${SRC}/Shared" "${TP}")
 target_link_libraries(server_net PRIVATE wsock32 ${MTA_SYSTEM_LIBS})
 mta_output(server_net server net)
 
@@ -280,7 +277,7 @@ mta_output(server_net server net)
 mta_sources(sources ServerRace/*.cpp ServerRace/packets/*.cpp ServerRace/utils/*.cpp)
 add_library(server_race SHARED ${sources})
 target_compile_definitions(server_race PRIVATE MTA_RELEASE)
-target_include_directories(server_race PRIVATE "${SRC}/ServerRace" "${SRC}/ServerRace/sdk")
+target_include_directories(server_race PRIVATE "${SRC}/ServerRace" "${SRC}/Shared")
 target_link_libraries(server_race PRIVATE "${TP}/ase/ASEQuerySDK.lib" wsock32 winmm ${MTA_SYSTEM_LIBS})
 mta_output(server_race server/mods/race race)
 mta_precompiled_header(server_race ServerRace/StdInc.h)

@@ -36,7 +36,7 @@ CRaceEditor::CRaceEditor ( CEditor* pEditor, CClientManager* pManager, CMenuMana
     m_vecOffset.fY = 0;
     m_vecOffset.fZ = -50.0f;
 
-    g_pMultiplayer->SetUnknown24Handler ( Unknown24Handler );
+    g_pMultiplayer->SetExplosionHandler ( Unknown24Handler );
 }
 
 

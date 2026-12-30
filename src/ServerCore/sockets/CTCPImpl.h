@@ -9,7 +9,7 @@
 #ifndef __CTCPIMPL_H
 #define __CTCPIMPL_H
 
-#include "../sdk/core/CTCP.h"
+#include "sdk/core/CTCP.h"
 #include "CTCPClientSocketImpl.h"
 
 class CTCPImpl : public CTCP

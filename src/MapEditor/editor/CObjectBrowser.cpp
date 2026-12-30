@@ -165,7 +165,7 @@ CObjectBrowser::~CObjectBrowser ( void )
 {
     if ( m_bActive )
     {
-        g_pMultiplayer->Unknown0C ( false );
+        g_pMultiplayer->HideRadar ( false );
         g_pGame->GetHud ()->Disable ( false );
     }
 
@@ -324,7 +324,7 @@ bool CObjectBrowser::Show ( CMenu* pMenu, const char* szFilename, int iType, con
     }
 
     m_iType = iType;
-    g_pMultiplayer->SetAmbientColor ( 0, 0, 0, 0x55, 0x55, 0x55 );
+    g_pMultiplayer->SetSkyColor ( 0, 0, 0, 0x55, 0x55, 0x55 );
 
     if ( !m_bActive )
     {
@@ -340,7 +340,7 @@ bool CObjectBrowser::Show ( CMenu* pMenu, const char* szFilename, int iType, con
         if ( Load ( szFilename ) )
         {
             g_pGame->GetHud ()->Disable ( true );
-            g_pMultiplayer->Unknown0C ( true );
+            g_pMultiplayer->HideRadar ( true );
             g_pEditor->GetRaceEditor ()->Disable ();
             m_bActive = true;
             pMenu->SetPage ( m_pPage );
@@ -440,11 +440,11 @@ void CObjectBrowser::Hide ( void )
     if ( m_bActive )
     {
         m_iLastSelected = m_pPage->GetSelectedIndex ();
-        g_pMultiplayer->ResetAmbientColor ();
+        g_pMultiplayer->ResetSky ();
         m_pMenu = NULL;
         g_pEditor->GetRaceEditor ()->GetCamera ()->SetLocked ( false );
         m_bActive = false;
-        g_pMultiplayer->Unknown0C ( false );
+        g_pMultiplayer->HideRadar ( false );
 
         if ( m_pObject )
         {

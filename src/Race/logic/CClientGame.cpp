@@ -124,11 +124,11 @@ void CClientGame::InitializeGame ( void )
 
     g_pGame->Get3DMarkers ()->CreateMarker ( 87654, 5, &CVector ( 0.0f, 0.0f, 0.0f ), 1.0f, 0.2f );
 
-    g_pGame->GetPlayerInfo ()->GetWanted ()->Unknown00 ( false );
-    g_pGame->GetPlayerInfo ()->GetWanted ()->Unknown04 ( false );
+    g_pGame->GetPlayerInfo ()->GetWanted ()->SetMaximumWantedLevel ( 0 );
+    g_pGame->GetPlayerInfo ()->GetWanted ()->SetWantedLevel ( 0 );
 
-    m_pManager->SetModelNames ( g_pCore->GetUnknown10 () );
-    m_pManager->SetModelObjects ( g_pCore->GetUnknown20 () );
+    m_pManager->SetModelNames ( g_pCore->GetModelManager () );
+    m_pManager->SetModelObjects ( g_pCore->GetModelObjectManager () );
 
     const char* szModRoot = g_pClientGame->m_szModRoot;
     char szPath [ MAX_PATH ] = { 0 };

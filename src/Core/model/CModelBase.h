@@ -9,7 +9,7 @@
 #ifndef __CMODELBASE_H
 #define __CMODELBASE_H
 
-#include "../sdk/game/CVector.h"
+#include "CVector.h"
 
 class CModelBase
 {

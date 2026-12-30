@@ -177,7 +177,7 @@ void CEditorCheckpoint::Save ( CXMLNode* pNode )
     CXMLNode* pCheckpoint = pNode->CreateSubNode ( "checkpoint" );
     if ( m_szName )
     {
-        pCheckpoint->GetAttributes ()->Create ( "name", m_szName );
+        pCheckpoint->GetAttributes ()->Set ( "name", m_szName );
     }
 
     CVector vecPosition;

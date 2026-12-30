@@ -46,7 +46,7 @@ class CCivilianPed;
 class CPlayerPed;
 class CCheckpoint;
 #include <multiplayer/CMultiplayer.h>
-#include <CNet.h>
+#include <net/CNet.h>
 
 #include <gui/CGUI.h>
 #include "d3d/include/CD3DMGE_D3D9.h"

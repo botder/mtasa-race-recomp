@@ -55,10 +55,10 @@ void CRaceTester::Stop ( void )
         m_pData->SetIcons ( true );
         m_pData->SetVisible ( true, ELEMENT_SPAWNPOINT );
 
-        g_pMultiplayer->DisablePadHandler ( true );
-        g_pMultiplayer->Unknown30 ( true );
-        g_pMultiplayer->Unknown34 ( true );
-        g_pMultiplayer->Unknown40 ( true );
+        g_pMultiplayer->DisableHeatHazeEffect ( true );
+        g_pMultiplayer->DisableZoneNames ( true );
+        g_pMultiplayer->DisableBirds ( true );
+        g_pMultiplayer->DisableClouds ( true );
 
         SetWeather ( 0 );
         m_bTesting = false;
@@ -232,9 +232,9 @@ bool CRaceTester::Start ( const CVector& vecPosition, int iRotation, unsigned lo
 {
     if ( !m_bTesting )
     {
-        g_pMultiplayer->Unknown30 ( false );
-        g_pMultiplayer->Unknown34 ( false );
-        g_pMultiplayer->Unknown40 ( false );
+        g_pMultiplayer->DisableZoneNames ( false );
+        g_pMultiplayer->DisableBirds ( false );
+        g_pMultiplayer->DisableClouds ( false );
         m_pData->SetIcons ( false );
 
         if ( ulVehicleID == 0 )
@@ -337,7 +337,7 @@ bool CRaceTester::Start ( unsigned short usVehicleID )
         m_bFromSpawnpoint = true;
         m_usVehicleID = usVehicleID;
         m_bStartingFromSpawnpoint = true;
-        g_pMultiplayer->DisablePadHandler ( 0 );
+        g_pMultiplayer->DisableHeatHazeEffect ( 0 );
         unsigned int uiCount = m_pData->CountSpawnpoints ();
         int iCount = uiCount;
         int iRandom = 0;

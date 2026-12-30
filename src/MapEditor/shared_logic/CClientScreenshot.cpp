@@ -53,7 +53,7 @@ void CClientScreenshot::Take ( void )
 
     if ( m_bEcho )
     {
-        g_pCore->ConsolePrintf ( "* Screenshot taken: '%s'", szFileName );
+        g_pCore->ChatPrintf ( "* Screenshot taken: '%s'", szFileName );
     }
     else if ( m_pDisplayManager )
     {

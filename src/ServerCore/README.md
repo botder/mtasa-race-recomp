@@ -6,7 +6,7 @@ instructions, and 97.9 % of the section bytes are equal.
 File size, section addresses and sizes, `.data`, the PE header (except timestamps), the Rich header counts and the order of the imports are the
 same as in the shipped file.
 
-The server core of `multitheftauto-archived` was the starting point. `sdk/` holds the interfaces that the server shares with `net.dll` and
+The server core of `multitheftauto-archived` was the starting point. `../Shared/sdk/` holds the interfaces that the server shares with `net.dll` and
 the race module.
 
 ## What is left

@@ -10,7 +10,7 @@
 #define __CCHECKPOINTMANAGER_H
 
 #include "CCheckpoint.h"
-#include "sdk/CXMLNode.h"
+#include "sdk/xml/CXMLNode.h"
 
 #include <list>
 

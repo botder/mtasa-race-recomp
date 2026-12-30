@@ -115,7 +115,7 @@ void CEditorSpawnpoint::Save ( CXMLNode* pNode )
     CXMLNode* pSpawnpoint = pNode->CreateSubNode ( "spawnpoint" );
     if ( m_szName )
     {
-        pSpawnpoint->GetAttributes ()->Create ( "name", m_szName );
+        pSpawnpoint->GetAttributes ()->Set ( "name", m_szName );
     }
 
     CVector vecPosition;

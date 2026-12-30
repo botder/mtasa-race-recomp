@@ -15,7 +15,7 @@ Addresses below are in that image.
 | `CConsoleCommands`, `CRemoteAdmin*` | Console and remote administration |
 | `packets/` | 45 packet classes on the base class `CPacket`. `CPacket<n>` means the purpose is still open |
 | `utils/`, `CMD5Hasher`, `CLogger`, `Utils` | Helpers |
-| `sdk/` | Interfaces of the other modules. The bit stream interface comes from `src/ServerNet/sdk` |
+| `../Shared/sdk/` | Interfaces of the other modules, including the bit stream interface |
 
 ## Compared with the original (2026-12-28, built with build 3077)
 

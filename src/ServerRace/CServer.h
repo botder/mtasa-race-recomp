@@ -9,7 +9,7 @@
 #ifndef __CSERVER_H
 #define __CSERVER_H
 
-#include "sdk/CServerInterface.h"
+#include "sdk/core/CServerInterface.h"
 
 class CGame;
 

@@ -224,7 +224,7 @@ CEditor::CEditor ( void )
 {
     m_bStarted = false;
 
-    if ( !g_pCore->GetModPath ( "editor", m_szModPath, 260 ) )
+    if ( !g_pCore->GetModInstallRoot ( "editor", m_szModPath, 260 ) )
     {
         g_pCore->GetConsole ()->Echo ( "Could not find mod install path, cannot startup. To fix this problem, please reinstall." );
         g_pCore->GetConsole ()->Show ();
@@ -232,7 +232,7 @@ CEditor::CEditor ( void )
     }
 
     g_pKeyBinds->SetHandler ( KeyBindsHandler, true );
-    g_pMultiplayer->Unknown44 ( true );
+    g_pMultiplayer->DisableEnterExitVehicleKey ( true );
 
     m_pManager = new CClientManager;
     m_pCheckpointManager = m_pManager->GetCheckpointManager ();
@@ -255,8 +255,8 @@ CEditor::CEditor ( void )
     _snprintf ( szScreenshots, 260, "%s\\screenshots", m_szModPath );
     m_pScreenshot = new CClientScreenshot ( szScreenshots, false, m_pManager->GetTextDisplayManager () );
 
-    g_pMultiplayer->DisablePadHandler ( true );
-    g_pCore->SetMessageHandler ( MessageHandler );
+    g_pMultiplayer->DisableHeatHazeEffect ( true );
+    g_pCore->SetMessageProcessor ( MessageHandler );
     m_bDebug = false;
 }
 
@@ -629,7 +629,7 @@ CEditor::~CEditor ( void )
         g_pKeyBinds->Unknown08 ();
     }
 
-    g_pCore->SetMessageHandler ( NULL );
+    g_pCore->SetMessageProcessor ( NULL );
 
     if ( m_pCheckpointOrder )
     {
@@ -734,18 +734,18 @@ void CEditor::HandleException ( CExceptionInformation* pExceptionInformation )
 
 void CEditor::Start ( void )
 {
-    g_pCore->Unknown54 ();
+    g_pCore->HideMainMenu ();
     g_pGame->UnknownA0 ( false );
-    g_pGame->Unknown94 ( false );
+    g_pGame->Pause ( false );
 
     CHud* pHud = g_pGame->GetHud ();
     pHud->DisableAmmo ( true );
     pHud->DisableArmour ( true );
     pHud->DisableBreath ( true );
     pHud->DisableHealth ( true );
-    pHud->DisableAreaName ( true );
-    pHud->DisableVehicleName ( true );
+    pHud->DisableHelpText ( true );
     pHud->DisableMoney ( true );
+    pHud->DisableVitalStats ( true );
     pHud->DisableWeaponIcon ( true );
 
     CClientPlayer* pPlayer = new CClientPlayer ( m_pManager, 0, true );
@@ -763,14 +763,14 @@ void CEditor::Start ( void )
     g_pGame->GetPathFind ()->SetPedDensity ( 0 );
     g_pGame->GetPathFind ()->SetVehicleDensity ( 0 );
 
-    g_pMultiplayer->Unknown30 ( true );
-    g_pMultiplayer->Unknown34 ( true );
-    g_pMultiplayer->Unknown40 ( true );
+    g_pMultiplayer->DisableZoneNames ( true );
+    g_pMultiplayer->DisableBirds ( true );
+    g_pMultiplayer->DisableClouds ( true );
 
     g_pGame->GetCamera ()->RestoreWithJumpCut ();
 
-    m_pManager->SetModelNames ( g_pCore->GetModelNames () );
-    m_pManager->SetModelObjects ( g_pCore->GetModelObjects () );
+    m_pManager->SetModelNames ( g_pCore->GetModelManager () );
+    m_pManager->SetModelObjects ( g_pCore->GetModelObjectManager () );
 
     m_pRaceEditor->Enable ();
 
@@ -1084,14 +1084,14 @@ void CEditor::Callback_ShowMeta ( CMenuItem* pItem )
 
 void CEditor::Callback_SelectWeather ( CMenuPage* pPage, CMenuItem* pItem )
 {
-    g_pMultiplayer->Unknown40 ( false );
+    g_pMultiplayer->DisableClouds ( false );
     g_pEditor->m_pRaceEditor->GetTester ()->SetWeather ( reinterpret_cast < unsigned long > ( pItem->GetData () ) );
 }
 
 
 void CEditor::Callback_EscapeWeather ( CMenuPage* pPage )
 {
-    g_pMultiplayer->Unknown40 ( true );
+    g_pMultiplayer->DisableClouds ( true );
     g_pEditor->m_pRaceEditor->GetTester ()->SetWeather ( 0 );
 }
 
@@ -1139,7 +1139,7 @@ void CEditor::Callback_Weather ( CMenuItem* pItem )
 
     g_pEditor->m_pRaceEditor->GetData ()->SetWeather ( reinterpret_cast < unsigned long > ( pItem->GetData () ) );
     g_pEditor->m_pMenu->Back ();
-    g_pMultiplayer->Unknown40 ( true );
+    g_pMultiplayer->DisableClouds ( true );
     g_pEditor->m_pRaceEditor->GetTester ()->SetWeather ( 0 );
 }
 
@@ -1620,13 +1620,13 @@ void CEditor::DoPulse ( void )
 
         if ( bFocused && GetForegroundWindow () != hGameWindow )
         {
-            g_pMultiplayer->Unknown28 ( true );
-            g_pMultiplayer->Unknown2C ( true );
+            g_pMultiplayer->AllowMouseMovement ( true );
+            g_pMultiplayer->DoSoundHacksOnLostFocus ( true );
         }
         else if ( !bFocused && GetForegroundWindow () == hGameWindow )
         {
-            g_pMultiplayer->Unknown28 ( false );
-            g_pMultiplayer->Unknown2C ( false );
+            g_pMultiplayer->AllowMouseMovement ( false );
+            g_pMultiplayer->DoSoundHacksOnLostFocus ( false );
         }
         bFocused = GetForegroundWindow () == hGameWindow;
     }

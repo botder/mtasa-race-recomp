@@ -11,7 +11,7 @@
 
 // The original has a few inline functions in front of the socket interfaces, <exception> has as many
 #include <exception>
-#include "../sdk/core/CTCPClientSocket.h"
+#include "sdk/core/CTCPClientSocket.h"
 
 #include <windows.h>
 #include <winsock.h>

@@ -9,7 +9,7 @@
 #ifndef __CMODELMANAGER_H
 #define __CMODELMANAGER_H
 
-#include "../sdk/model/CModelManagerInterface.h"
+#include "sdk/model/CModelManagerInterface.h"
 #include "CModel.h"
 
 #include <list>

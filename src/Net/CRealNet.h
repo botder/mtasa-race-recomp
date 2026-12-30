@@ -9,7 +9,7 @@
 #ifndef __CREALNET_H
 #define __CREALNET_H
 
-#include "sdk/CNet.h"
+#include "sdk/net/CNet.h"
 #include "CNetBitStream.h"
 #include "raknet/RakClientInterface.h"
 #include "raknet/RakNetworkFactory.h"

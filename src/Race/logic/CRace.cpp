@@ -913,10 +913,10 @@ void CRace::DoPulse ( void )
 
     // Keep the weather and the driving skills
     g_pGame->GetWeather ()->Set ( m_cOldWeather, m_cOldWeather );
-    g_pGame->GetStats ()->ModifyStat ( 230, 1000.0f );
-    g_pGame->GetStats ()->ModifyStat ( 229, 1000.0f );
-    g_pGame->GetStats ()->ModifyStat ( 223, 1000.0f );
-    g_pGame->GetStats ()->ModifyStat ( 160, 1000.0f );
+    g_pGame->GetStats ()->SetStatValue ( 230, 1000.0f );
+    g_pGame->GetStats ()->SetStatValue ( 229, 1000.0f );
+    g_pGame->GetStats ()->SetStatValue ( 223, 1000.0f );
+    g_pGame->GetStats ()->SetStatValue ( 160, 1000.0f );
 
     // Race time and rank
     if ( m_ucCheckpoints > 0 )

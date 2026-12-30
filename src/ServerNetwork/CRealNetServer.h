@@ -9,7 +9,7 @@
 #ifndef __CREALNETSERVER_H
 #define __CREALNETSERVER_H
 
-#include "sdk/CNetServer.h"
+#include "sdk/net/CNetServer.h"
 #include "CNetServerBitStream.h"
 #include "CNetServerPlayerID.h"
 #include "raknet/RakServerInterface.h"

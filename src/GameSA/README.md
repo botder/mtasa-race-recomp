@@ -3,7 +3,7 @@
 State: **all source recreated**. Every function of the original has a counterpart with the same instructions.
 
 The archive's `game_sa` was the starting point. The shipped version is older and smaller: it has 73 of the archive's source files, fewer
-virtual functions, and other parameters in several interfaces. Interfaces are in `sdk/`.
+virtual functions, and other parameters in several interfaces. Interfaces are in `../Shared/sdk/game/`.
 
 Observed on 2026-12-28, built with SP1:
 

@@ -323,7 +323,7 @@ void CEditorPickup::Save ( CXMLNode* pNode )
         CXMLNode* pPickup = pNode->CreateSubNode ( "pickup" );
         if ( m_szName )
         {
-            pPickup->GetAttributes ()->Create ( "name", m_szName );
+            pPickup->GetAttributes ()->Set ( "name", m_szName );
         }
 
         CVector vecPosition;

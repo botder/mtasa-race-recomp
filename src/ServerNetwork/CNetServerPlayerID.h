@@ -9,7 +9,7 @@
 #ifndef __CNETSERVERPLAYERID_H
 #define __CNETSERVERPLAYERID_H
 
-#include "sdk/ns_playerid.h"
+#include "sdk/net/ns_playerid.h"
 #include "raknet/NetworkTypes.h"
 
 class CNetServerPlayerID : public NetServerPlayerID

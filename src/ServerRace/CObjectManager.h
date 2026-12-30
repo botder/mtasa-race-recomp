@@ -10,7 +10,7 @@
 #define __COBJECTMANAGER_H
 
 #include "CObject.h"
-#include "sdk/CXMLNode.h"
+#include "sdk/xml/CXMLNode.h"
 
 #include <list>
 

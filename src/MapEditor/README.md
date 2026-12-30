@@ -6,7 +6,7 @@ State: **all source recreated**, all but 4 of MTA's functions identical. Not in 
 | --- | --- |
 | `editor/` | Module entry, console commands, menus, map files, editor camera, elements and race tester |
 | `shared_logic/` | Client classes that `mods/race/Client.dll` also contains, in the version of this module |
-| `sdk/` | Interfaces of core, game_sa and multiplayer_sa as far as this module uses them |
+| `../Shared/sdk/mod/` | Interfaces of core, game_sa and multiplayer_sa as far as the mods use them |
 
 Names come from strings, from the archive's later deathmatch client and, where neither helped, from the function's behaviour. `Unknown..` marks
 members and functions whose purpose is not known.

@@ -9,7 +9,7 @@
 #ifndef __CMODELOBJECTMANAGER_H
 #define __CMODELOBJECTMANAGER_H
 
-#include "../sdk/model/CModelObjectManagerInterface.h"
+#include "sdk/model/CModelObjectManagerInterface.h"
 #include "CSpinningModelObject.h"
 
 #include <list>

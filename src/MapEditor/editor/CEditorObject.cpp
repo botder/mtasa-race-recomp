@@ -50,7 +50,7 @@ void CEditorObject::Save ( CXMLNode* pNode )
     CXMLNode* pObject = pNode->CreateSubNode ( "object" );
     if ( m_szName )
     {
-        pObject->GetAttributes ()->Create ( "name", m_szName );
+        pObject->GetAttributes ()->Set ( "name", m_szName );
     }
 
     CVector vecTemp;

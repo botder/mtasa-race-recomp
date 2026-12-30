@@ -13,13 +13,13 @@
 #include "sdk/CVector.h"
 #include "sdk/CVector2D.h"
 #include "sdk/CMatrix.h"
-#include "sdk/game.h"
-#include "sdk/multiplayer.h"
+#include "sdk/mod/game.h"
+#include "sdk/mod/multiplayer.h"
 
 class CClientModelNames;
 class CClientModelObjects;
 
-#include "sdk/core.h"
+#include "sdk/mod/core.h"
 
 extern CCoreInterface* g_pCore;
 extern CGame* g_pGame;

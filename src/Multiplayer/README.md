@@ -15,7 +15,7 @@ The source starts from Multi Theft Auto v1.0 in the archive, reduced to what thi
 
 - `InitShotsyncHooks` stands above its hook, and the constructor of `CPopulationSA` at the end of the file.
 - `CMatrix_Pad.h` is included in the middle of `CMultiplayerSA.cpp`. That is inferred from the position of its functions.
-- `sdk/game/Game.h` holds only the parts of the game interfaces that this module calls. Methods that are not called have made-up names.
+- `Shared/sdk/game/Game.h` holds only the parts of the game interfaces that the multiplayer module calls. Methods that are not called have made-up names.
 - `STORE_Unknown1`, `STORE_Unknown2`, `dwContextUnknown` and `bUnused` are variables that no code reads. Their names are made up.
 
 ## References

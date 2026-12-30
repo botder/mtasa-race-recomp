@@ -9,7 +9,7 @@
 #ifndef __CSPINNINGMODELOBJECT_H
 #define __CSPINNINGMODELOBJECT_H
 
-#include "../sdk/model/CModelObjectInterface.h"
+#include "sdk/model/CModelObjectInterface.h"
 #include "CModelBase.h"
 #include "CModelObjectBase.h"
 

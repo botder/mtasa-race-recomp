@@ -585,8 +585,8 @@ bool CEditorData::Save ( const char* szFilename )
     if ( pFile )
     {
         CXMLNode* pRoot = pFile->CreateRootNode ( "map" );
-        pRoot->GetAttributes ()->Create ( "mod", "race" );
-        pRoot->GetAttributes ()->Create ( "version", "1.0" );
+        pRoot->GetAttributes ()->Set ( "mod", "race" );
+        pRoot->GetAttributes ()->Set ( "version", "1.0" );
 
         m_pMetaInfo->Save ( pRoot );
         SaveOptions ( pRoot );

@@ -9,7 +9,7 @@
 #ifndef __CMODELOBJECTBASE_H
 #define __CMODELOBJECTBASE_H
 
-#include "../sdk/game/CVector.h"
+#include "CVector.h"
 
 // Has the functions of CModelObjectInterface again, but is not derived from it: the original has a second virtual table
 class CModelObjectBase

@@ -9,7 +9,7 @@
 #ifndef __CNETSERVERBITSTREAM_H
 #define __CNETSERVERBITSTREAM_H
 
-#include "sdk/ns_bitstream.h"
+#include "sdk/net/ns_bitstream.h"
 #include "raknet/BitStream.h"
 
 class CNetServerBitStream : public NetServerBitStreamInterface

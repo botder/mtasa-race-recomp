@@ -9,8 +9,8 @@
 #ifndef __CPACKET_H
 #define __CPACKET_H
 
-#include "ns_playerid.h"
-#include "ns_bitstream.h"
+#include "sdk/net/ns_playerid.h"
+#include "sdk/net/ns_bitstream.h"
 #include "CPlayer.h"
 
 enum { PACKET_RELIABLE = 1, PACKET_SEQUENCED = 2, PACKET_LOW_PRIORITY = 4 };
