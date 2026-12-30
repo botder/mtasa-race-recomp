@@ -123,7 +123,7 @@ Var GTA_DIR
 
 LangString DESC_Section1 ${LANG_ENGLISH} "The core components required to run Multi Theft Auto."
 LangString DESC_Section2 ${LANG_ENGLISH} "The MTA:Race modification, allowing you to play online."
-LangString DESC_Section3 ${LANG_ENGLISH} "The Editor for MTA:Race, allowing you to create and edit maps."
+LangString DESC_Section3 ${LANG_ENGLISH} "The map editor for MTA:Race, allowing you to create and edit maps."
 LangString DESC_SectionGroupServer ${LANG_ENGLISH} "The Multi Theft Auto Server. This allows you to host games from your computer. This requires a fast internet connection."
 LangString DESC_Section4 ${LANG_ENGLISH} "The Multi Theft Auto server. This is a required component."
 LangString DESC_Section5 ${LANG_ENGLISH} "The MTA:Race modification for the server."
