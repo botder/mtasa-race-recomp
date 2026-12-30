@@ -1,823 +1,456 @@
-!include nsDialogs.nsh
+; Installer for MTA:Race. Build the project first, then run:
+;   makensis installer\nightly.nsi
+;
+; Options (relative paths are relative to this directory):
+;   /DNO_SERVER            client only
+;   /DNO_CLIENT            server only
+;   /DPRODUCT_VERSION=...
+;   /DFILES_ROOT=...       packaged build, default ..\build\dist
+;   /DPACKAGE_ROOT=...     default settings and maps, default ..\package
+;   /DINSTALL_OUTPUT=...   installer to create
+
 !include LogicLib.nsh
+!include MUI2.nsh
+!include FileFunc.nsh
 
-XPStyle on
-RequestExecutionLevel user
-SetCompressor /SOLID lzma
+!ifndef NO_CLIENT
+!define CLIENT_SETUP
+!endif
+!ifndef NO_SERVER
+!define INCLUDE_SERVER
+!endif
 
-;!define INCLUDE_SERVER
-;!define CLIENT_SETUP
-!define TEMP1 $R0
-!define TEMP2 $R1
-!define TEMP3 $R2
-Var GTA_DIR
-; HM NIS Edit Wizard helper defines
-
-; ###########################################################################################################
-;!define FILES_ROOT "C:\Build\output"
-;!define SERVER_FILES_ROOT "c:\build\mta10_server\output"
-;!define LIGHTBUILD
 !ifndef PRODUCT_VERSION
 !define PRODUCT_VERSION "v1.0"
 !endif
-; ###########################################################################################################
+; FILES_ROOT holds the build output. Data that a local run may have changed comes from PACKAGE_ROOT.
+!ifndef FILES_ROOT
+!define FILES_ROOT "..\build\dist"
+!endif
+!ifndef PACKAGE_ROOT
+!define PACKAGE_ROOT "..\package"
+!endif
+!define SERVER_FILES_ROOT "${FILES_ROOT}\server"
 
-;ReserveFile "${NSISDIR}\Plugins\InstallOptions.dll"
-
+; Overridable so the installer can be tried out without admin rights or touching the real settings.
+!ifndef EXECUTION_LEVEL
+!define EXECUTION_LEVEL admin
+!endif
+!ifndef SHELL_CONTEXT
+!define SHELL_CONTEXT all
+!endif
+!ifndef REG_ROOT
+!define REG_ROOT HKLM
+!endif
+!ifndef REG_PREFIX
+!define REG_PREFIX ""
+!endif
+; Answer a silent uninstall gives to "keep your data files?"
+!ifndef SILENT_KEEP_DATA
+!define SILENT_KEEP_DATA IDYES
+!endif
 
 !ifdef CLIENT_SETUP
-!define PRODUCT_NAME "MTA:SA"
+!define PRODUCT_NAME "MTA:Race"
+!define DIR_NAME "MTA Race"
+!define UNINSTALLER "Uninstall.exe"
+!ifndef INSTALL_OUTPUT
+!define INSTALL_OUTPUT "..\build\MTA-Race-Setup.exe"
+!endif
 !else
-!define PRODUCT_NAME "MTA:SA Server"
+!define PRODUCT_NAME "MTA:Race Server"
+!define DIR_NAME "MTA Race Server"
+!define UNINSTALLER "Uninstall Server.exe"
+!ifndef INSTALL_OUTPUT
+!define INSTALL_OUTPUT "..\build\MTA-Race-Server-Setup.exe"
+!endif
 !endif
 
 !define PRODUCT_PUBLISHER "Multi Theft Auto"
 !define PRODUCT_WEB_SITE "http://www.multitheftauto.com"
+; The client and the loader read this key, so it keeps the original name.
+!define MTA_KEY "${REG_PREFIX}SOFTWARE\Multi Theft Auto: San Andreas"
+!define UNINST_KEY "${REG_PREFIX}Software\Microsoft\Windows\CurrentVersion\Uninstall\${PRODUCT_NAME}"
+!define APP_PATH_KEY "${REG_PREFIX}Software\Microsoft\Windows\CurrentVersion\App Paths\Multi Theft Auto.exe"
+!define PROTOCOL_KEY "${REG_PREFIX}Software\Classes\mtasa"
+; Where Windows redirects the registry writes of a client that was run without admin rights.
+!define VIRTUAL_KEY "${REG_PREFIX}Software\Classes\VirtualStore\MACHINE\SOFTWARE\WOW6432Node\Multi Theft Auto: San Andreas"
+
+Name "${PRODUCT_NAME} ${PRODUCT_VERSION}"
+OutFile "${INSTALL_OUTPUT}"
+InstallDir "$PROGRAMFILES\${DIR_NAME}"
 !ifdef CLIENT_SETUP
-!define PRODUCT_DIR_REGKEY "Software\Microsoft\Windows\CurrentVersion\App Paths\Multi Theft Auto.exe"
-!define PRODUCT_UNINST_KEY "Software\Microsoft\Windows\CurrentVersion\Uninstall\${PRODUCT_NAME}"
+InstallDirRegKey ${REG_ROOT} "${MTA_KEY}" ""
 !else
-!define PRODUCT_DIR_REGKEY "Software\Microsoft\Windows\CurrentVersion\App Paths\MTA Server.exe"
-!define PRODUCT_UNINST_KEY "Software\Microsoft\Windows\CurrentVersion\Uninstall\${PRODUCT_NAME} Server"
+InstallDirRegKey ${REG_ROOT} "${UNINST_KEY}" "InstallLocation"
 !endif
-!define PRODUCT_UNINST_ROOT_KEY "HKLM"
+RequestExecutionLevel ${EXECUTION_LEVEL}
+SetCompressor /SOLID lzma
+XPStyle on
+ShowInstDetails show
+ShowUnInstDetails show
 
-; MUI 1.67 compatible ------
-!include "MUI.nsh"
-
-!include "ReplaceSubStr.nsh"
+!ifdef CLIENT_SETUP
+Var GTA_DIR
+!endif
 
 ; MUI Settings
 !define MUI_ABORTWARNING
 !define MUI_ICON "mta.ico"
 !define MUI_UNICON "mta.ico"
 
-; Welcome page
 !insertmacro MUI_PAGE_WELCOME
-; License page
 !insertmacro MUI_PAGE_LICENSE "eula.txt"
-
-!ifdef CLIENT_SETUP
-;Page custom nsDialogsMtaBetaWelcomePage nsDialogsMtaBetaWelcomePageLeave
-;Page custom nsDialogsLoginAccountPage nsDialogsLoginAccountPageLeave
-!endif
-
-!define MUI_PAGE_CUSTOMFUNCTION_POST ComponentsPagePost
 !insertmacro MUI_PAGE_COMPONENTS
-; Directory page
-!define MUI_DIRECTORYPAGE_VARIABLE $INSTDIR
 !insertmacro MUI_PAGE_DIRECTORY
 !ifdef CLIENT_SETUP
 !define MUI_PAGE_HEADER_TEXT "Grand Theft Auto: San Andreas location"
 !define MUI_PAGE_HEADER_SUBTEXT ""
 !define MUI_DIRECTORYPAGE_TEXT_DESTINATION "Grand Theft Auto: San Andreas folder"
-!define MUI_DIRECTORYPAGE_TEXT_TOP "Please select your Grand Theft Auto: San Andreas folder.$\n$\nYou MUST have Grand Theft Auto: San Andreas 1.0 installed to use MTA:SA, it does not support any other versions.$\n$\nClick Install to begin installing."
-!define MUI_DIRECTORYPAGE_VARIABLE      $GTA_DIR
+!define MUI_DIRECTORYPAGE_TEXT_TOP "Please select your Grand Theft Auto: San Andreas folder.$\n$\nYou MUST have Grand Theft Auto: San Andreas 1.0 installed to use MTA:Race, it does not support any other versions.$\n$\nClick Install to begin installing."
+!define MUI_DIRECTORYPAGE_VARIABLE $GTA_DIR
+!define MUI_PAGE_CUSTOMFUNCTION_LEAVE GtaDirectoryLeave
 !insertmacro MUI_PAGE_DIRECTORY
 !endif
-; Instfiles page
 !insertmacro MUI_PAGE_INSTFILES
-; Finish page
 !define MUI_FINISHPAGE_RUN ""
-;!define MUI_FINISHPAGE_LINK "Download more maps for your server from the MTA Center"
-;!define MUI_FINISHPAGE_LINK_LOCATION "http://center.mtasa.com"
-;!define MUI_FINISHPAGE_TEXT  "$(MUI_${MUI_PAGE_UNINSTALLER_PREFIX}TEXT_FINISH_INFO_TEXT) Visit http://center.mtasa.com to download more maps for your server!"
 !define MUI_FINISHPAGE_RUN_FUNCTION "LaunchLink"
 !insertmacro MUI_PAGE_FINISH
 
-; Uninstaller pages
 !insertmacro MUI_UNPAGE_INSTFILES
 
-; Language files
 !insertmacro MUI_LANGUAGE "English"
 
 LangString DESC_Section1 ${LANG_ENGLISH} "The core components required to run Multi Theft Auto."
-LangString DESC_Section2 ${LANG_ENGLISH} "The MTA:SA DM modification, allowing you to play online."
-LangString DESC_Section3 ${LANG_ENGLISH} "The Multi Theft Auto:Editor for MTA:SA DM, allowing you to create and edit maps."
-LangString DESC_SectionGroupMods ${LANG_ENGLISH} "Modifications for Multi Theft Auto. Without at least one of these, you cannot play Multi Theft Auto."
+LangString DESC_Section2 ${LANG_ENGLISH} "The MTA:Race modification, allowing you to play online."
+LangString DESC_Section3 ${LANG_ENGLISH} "The Editor for MTA:Race, allowing you to create and edit maps."
 LangString DESC_SectionGroupServer ${LANG_ENGLISH} "The Multi Theft Auto Server. This allows you to host games from your computer. This requires a fast internet connection."
 LangString DESC_Section4 ${LANG_ENGLISH} "The Multi Theft Auto server. This is a required component."
-LangString DESC_Section5 ${LANG_ENGLISH} "The MTA:SA DM modification for the server."
-LangString DESC_Section6 ${LANG_ENGLISH} "This is an set of required resources for your server."
-LangString DESC_Section7 ${LANG_ENGLISH} "This is an optional set of gamemodes and maps for your server."
-LangString DESC_Section8 ${LANG_ENGLISH} "This is a preview of the new MTA editor. It is incomplete and partially non-functional."
-LangString DESC_Section9 ${LANG_ENGLISH} "This is the SDK for creating binary modules for the MTA server. Only install if you have a good understanding of C++!"
-LangString DESC_SectionGroupDev ${LANG_ENGLISH} "Development code and toolss that aid in the creation of mods for Multi Theft Auto"
+LangString DESC_Section5 ${LANG_ENGLISH} "The MTA:Race modification for the server."
+LangString DESC_Section7 ${LANG_ENGLISH} "This is an optional set of maps for your server."
 LangString DESC_SectionGroupClient ${LANG_ENGLISH} "The client is the program you run to play on a Multi Theft Auto server"
-
-Var Dialog
-Var Label
-Var CreateAccountRadio
-Var LoginAccountRadio
-Var NoAccountRadio
-Var StoredUsername
-
-Function nsDialogsMtaBetaWelcomePage
-        !insertmacro MUI_HEADER_TEXT "MTA account" "About Multi Theft Auto accounts"
-	nsDialogs::Create /NOUNLOAD 1018
-	Pop $Dialog
-
-	${If} $Dialog == error
-		Abort
-	${EndIf}
-	
-	${NSD_CreateLabel} 0 0 100% 20u "Multi Theft Auto: Deathmatch has a central login system that provides a unique username for each user."
-	Pop $Label
-
-	${NSD_CreateLabel} 0 20u 100% 20u "Although the system is entirely optional, some servers may prevent you joining without an account and some features may be unavailable to you."
-	Pop $Label
-	
-	${NSD_CreateLabel} 0 40u 100% 20u "Creating an account takes a few seconds."
-	Pop $Label
-
-        ${NSD_CreateRadioButton} 0 60u 100% 13u "I want to create a new account"
-        Pop $CreateAccountRadio
-        SendMessage $CreateAccountRadio ${BM_SETCHECK} 1 0 ; check the first option
-        ReadRegStr $StoredUsername HKLM "SOFTWARE\Multi Theft Auto: San Andreas" "Username"
-        StrLen $0 $StoredUsername
-        IntCmp $0 0 noAccountDataStored noAccountDataStored existingAccountStored
-        noAccountDataStored:
-	${NSD_CreateRadioButton} 0 73u 100% 13u "I've already got an account"
-	Pop $LoginAccountRadio
-	goto next
-	existingAccountStored:
-	${NSD_CreateRadioButton} 0 73u 100% 13u "I want to use my current account '$StoredUsername'"
-	Pop $LoginAccountRadio
-	SendMessage $CreateAccountRadio ${BM_SETCHECK} 0 0 ; check the first option
-	SendMessage $LoginAccountRadio ${BM_SETCHECK} 1 0 ; check the first option
-	next:
-	${NSD_CreateRadioButton} 0 86u 100% 13u "I don't want to create an account"
-	Pop $NoAccountRadio
-	
-	;EnableWindow $NoAccountRadio 0
-
-
-	nsDialogs::Show
-FunctionEnd
-
-Var ShouldCreateAccount
-Var ShouldLogin
-Var SkipLoginPage
-
-Function nsDialogsMtaBetaWelcomePageLeave
-
-	${NSD_GetState} $CreateAccountRadio $ShouldCreateAccount
-	${NSD_GetState} $LoginAccountRadio $ShouldLogin
-        IntCmp $ShouldCreateAccount 1 createAccount skip1 skip1
-        createAccount:
-          
-        MessageBox MB_ICONINFORMATION|MB_OK "A web page is being opened in your web browser. Please use it to register for an account then return to the installer to enter your login details."
-        ExecShell "open" "http://community.mtasa.com/test/index.php?p=register"
-        
-        skip1:
-	${NSD_GetState} $NoAccountRadio $SkipLoginPage
-	IntCmp $SkipLoginPage 1 noAccount skip skip
-	noAccount:
-	MessageBox MB_ICONINFORMATION|MB_OK "If you want to create an account in the future, just reinstall MTA."
-	skip:
-FunctionEnd
-
-Var UsernameTxt
-Var Password1Txt
-Var Password2Txt
-Var EmailTxt
-
-Function nsDialogsCreateAccountPage
-
-	IntCmp $ShouldCreateAccount 1 createAccount
-	Abort ; skip this page if create account wasn't chosen
-	createAccount:
-	
-	!insertmacro MUI_HEADER_TEXT "MTA account" "Please fill in all the following fields to create a new account"
-	
-        nsDialogs::Create /NOUNLOAD 1018
-	Pop $Dialog
-
-	${If} $Dialog == error
-		Abort
-	${EndIf}
-
-	${NSD_CreateLabel} 0 2u 70u 13u "Username:"
-	Pop $Label
-	
-	${NSD_CreateText} 70u 0 60% 13u ""
-	Pop $UsernameTxt
-	
-	
-	
-	${NSD_CreateLabel} 0 20u 70u 13u "Password:"
-	Pop $Label
-
-	${NSD_CreatePassword} 70u 18u 60% 13u ""
-	Pop $Password1Txt
-
-	${NSD_CreateLabel} 0 38u 70u 13u "Confirm Password:"
-	Pop $Label
-
-	${NSD_CreatePassword} 70u 36u 60% 13u ""
-	Pop $Password2Txt
-	
-	${NSD_CreateLabel} 0 56u 70u 13u "Email:"
-	Pop $Label
-
-	${NSD_CreateText} 70u 54u 60% 13u ""
-	Pop $EmailTxt
-	
-	nsDialogs::Show
-	
-	
-FunctionEnd
-
-Var Username
-Var Password1
-Var Password2
-Var Email
-
-; called when the create account next button is clicked
-Function nsDialogsCreateAccountPageLeave
-         ${NSD_GetText} $UsernameTxt $Username
-         ${NSD_GetText} $Password1Txt $Password1
-         ${NSD_GetText} $Password2Txt $Password2
-         ${NSD_GetText} $EmailTxt $Email
-
-         StrCmpS $Password1 $Password2 cont badPassword
-         badPassword:
-         MessageBox MB_ICONINFORMATION|MB_OK "The passwords entered do not match. Please try again."
-         Abort
-         cont:
-         
-         ;
-FunctionEnd
-
-Var PasswordTxt
-
-Var StoredSerial
-
-Function nsDialogsLoginAccountPage
-
-        IntCmp $SkipLoginPage 1 skipLogin
-        
-        IntCmp $ShouldCreateAccount 1 loginAccount
-        
-        ReadRegStr $StoredUsername HKLM "SOFTWARE\Multi Theft Auto: San Andreas" "Username"
-        ReadRegStr $StoredSerial HKLM "SOFTWARE\Multi Theft Auto: San Andreas" "Serial"
-
-        StrLen $0 $StoredUsername
-        IntCmp $0 0 loginAccount
-        Ver::CS $StoredUsername $StoredSerial
-        Pop $0
-        
-        StrCmp $0 "t" skipLogin cont
-        cont:
-        MessageBox MB_ICONINFORMATION|MB_OK "Your stored account is no longer valid. Please login again."
-        goto loginAccount
-
-        skipLogin:
-	Abort ; skip this page if create account wasn't chosen
-	loginAccount:
-
-	!insertmacro MUI_HEADER_TEXT "MTA account" "Please enter your account details to login"
-
-        nsDialogs::Create /NOUNLOAD 1018
-	Pop $Dialog
-
-	${If} $Dialog == error
-		Abort
-	${EndIf}
-
-	${NSD_CreateLabel} 0 2u 70u 13u "Username:"
-	Pop $Label
-
-	${NSD_CreateText} 70u 0 60% 13u $StoredUsername
-	Pop $UsernameTxt
-
-	${NSD_CreateLabel} 0 20u 70u 13u "Password:"
-	Pop $Label
-
-	${NSD_CreatePassword} 70u 18u 60% 13u ""
-	Pop $PasswordTxt
-	
-	${NSD_SetFocus} $UsernameTxt
-	
-	nsDialogs::Show
-	
-	
-FunctionEnd
-
-Var Password
-Var Serial
-Var SerialLength
-Function nsDialogsLoginAccountPageLeave
-         ${NSD_GetText} $UsernameTxt $Username
-         ${NSD_GetText} $PasswordTxt $Password
-         
-         Ver::Verify $Username $Password
-         Pop $Serial
-         StrLen $SerialLength $Serial
-         IntCmp $SerialLength 19 is19 not19 not19
-         not19:
-               IntCmp $SerialLength 0 endP2
-               MessageBox MB_ICONINFORMATION|MB_OK $Serial
-               endP2:
-                     Abort
-         is19:
-         WriteRegStr HKLM "SOFTWARE\Multi Theft Auto: San Andreas" "Username" $Username
-         WriteRegStr HKLM "SOFTWARE\Multi Theft Auto: San Andreas" "Serial" $Serial
-FunctionEnd
-
-
-Function SerialPage
-  ;Display the InstallOptions dialog
- 
-  Push ${TEMP1}
-  Push ${TEMP2}
-  Push ${TEMP3}
-    ReadRegStr ${TEMP1} HKLM "SOFTWARE\Multi Theft Auto: San Andreas" "Username"
-    WriteINIStr  "$PLUGINSDIR\serialdialog.ini" "Field 1" "State" ${TEMP1}
-    
-    ReadRegStr ${TEMP3} HKLM "SOFTWARE\Multi Theft Auto: San Andreas" "Serial"
-
-    Ver::CS ${TEMP1} ${TEMP3}
-    Pop $0
-
-    StrCmp $0 "t" skipLogin
-    
-    !insertmacro MUI_HEADER_TEXT "MTA beta account login" "Please enter your MTA beta account login details"
-    !insertmacro MUI_INSTALLOPTIONS_DISPLAY "serialdialog.ini"
-
-skipLogin:
-  Pop ${TEMP3}
-  Pop ${TEMP2}
-  Pop ${TEMP1}
- 
-FunctionEnd
-
-Function ValidateSerial
-    ReadINIStr ${TEMP1} "$PLUGINSDIR\serialdialog.ini" "Field 1" "State"
-    ReadINIStr ${TEMP2} "$PLUGINSDIR\serialdialog.ini" "Field 2" "State"
-    ;ReadINIStr ${TEMP3} "$PLUGINSDIR\serialdialog.ini" "Field 7" "State"
-
-    Ver::Verify ${TEMP1} ${TEMP2}
-    Pop $0
-    StrLen $1 $0
-    IntCmp $1 19 is19 not19 not19
-    not19:
-        IntCmp $1 0 endP2
-        MessageBox MB_ICONINFORMATION|MB_OK $0
-        endP2:
-        Abort
-    is19:
-    WriteRegStr HKLM "SOFTWARE\Multi Theft Auto: San Andreas" "Username" ${TEMP1}
-    WriteRegStr HKLM "SOFTWARE\Multi Theft Auto: San Andreas" "Serial" $0
-FunctionEnd
-
-
-Function LaunchLink
-  !ifdef CLIENT_SETUP
-  SetOutPath "$INSTDIR"
-  ExecShell "" "$INSTDIR\Multi Theft Auto.exe"
-  !else
-  SetOutPath "$INSTDIR\Server"
-  ExecShell "" "$INSTDIR\Server\MTA Server.exe"
-  !endif
-FunctionEnd
-
-Function MTACenterLogin
-;  SetOutPath "$INSTDIR"
-;  ExecWait "$INSTDIR\MTA Center Login.exe"
-FunctionEnd
-
-Var ClientSectionSelectedState
-/*
-Function .onSelChange
-         Push $R0
-         Push $R1
-         SectionGetFlags ${SECGCLIENT} $R0
-         IntOp $R0 $R0 & ${SF_SELECTED}
-         MessageBox MB_ICONINFORMATION|MB_OK $R0
-         MessageBox MB_ICONINFORMATION|MB_OK $ClientSectionSelectedState
-         StrCmp $R0 $ClientSectionSelectedState client_is_selected client_is_not_selected
-         client_is_selected:
-                            SectionGetFlags ${SEC01} $R0
-                            IntOp $R0 $R0 | ${SF_SELECTED}
-                            SectionSetFlags ${SEC01} $R0
-                            goto endit
-         client_is_not_selected:
-                            SectionGetFlags ${SEC01} $R0
-                            IntOp $R0 $R0 ^ ${SF_SELECTED}
-                            SectionSetFlags ${SEC01} $R0
-endit:
-Pop $R1
-Pop $R0
-FunctionEnd
-*/
-
-Function .OnInstFailed
-    UAC::Unload ;Must call unload!
-FunctionEnd
-
-Function .onInit
-
-; FOR VISTA
-
-UAC_Elevate:
-    UAC::RunElevated
-    StrCmp 1223 $0 UAC_ElevationAborted ; UAC dialog aborted by user?
-    StrCmp 0 $0 0 UAC_Err ; Error?
-    StrCmp 1 $1 0 UAC_Success ;Are we the real deal or just the wrapper?
-    Quit
-
-UAC_Err:
-    MessageBox mb_iconstop "Unable to elevate, error $0"
-    Abort
-
-UAC_ElevationAborted:
-    # elevation was aborted, run as normal?
-    MessageBox mb_iconstop "This installer requires admin access, aborting!"
-    Abort
-
-UAC_Success:
-    StrCmp 1 $3 +4 ;Admin?
-    StrCmp 3 $1 0 UAC_ElevationAborted ;Try again?
-    MessageBox mb_iconstop "This installer requires admin access, try again"
-    goto UAC_Elevate
-
-
-  strcpy $INSTDIR "$PROGRAMFILES\MTA San Andreas"
-  
-  !ifdef CLIENT_SETUP
-  ReadRegStr $2 HKLM "SOFTWARE\Multi Theft Auto: San Andreas" "GTA:SA Path"
-  StrCmp $2 "" trynext cont
-  trynext:
-  ReadRegStr $2 HKLM "SOFTWARE\Rockstar Games\GTA San Andreas\Installation" "ExePath"
-  cont:
-  !insertmacro ReplaceSubStr $2 "gta_sa.exe" ""
-  strcpy $3 '"'
-  !insertmacro ReplaceSubStr $MODIFIED_STR $3 ""
-  strcpy $GTA_DIR $MODIFIED_STR
-  !endif
-  
-  InitPluginsDir
-  File /oname=$PLUGINSDIR\serialdialog.ini "serialdialog.ini"
-FunctionEnd
-
-Function .onInstSuccess
-!ifdef CLIENT_SETUP
-WriteRegStr HKLM "SOFTWARE\Multi Theft Auto: San Andreas" "GTA:SA Path" $GTA_DIR
-WriteRegStr HKLM "SOFTWARE\Multi Theft Auto: San Andreas" "" $INSTDIR
-
-; Add the protocol handler
-WriteRegStr HKCR "mtasa" "" "URL:MTA San Andreas Protocol"
-WriteRegStr HKCR "mtasa" "URL Protocol" ""
-WriteRegStr HKCR "mtasa\DefaultIcon" "" "$INSTDIR\Multi Theft Auto.exe"
-WriteRegStr HKCR "mtasa\shell\open\command" "" '"$INSTDIR\Multi Theft Auto.exe"%1'
-!endif
-CreateDirectory "$SMPROGRAMS\MTA San Andreas"
-
-  !ifdef CLIENT_SETUP
-  IfFileExists "$INSTDIR\Multi Theft Auto.exe" 0 skip1
-  SetOutPath "$INSTDIR"
-  CreateShortCut "$SMPROGRAMS\\MTA San Andreas\Play MTA San Andreas.lnk" "$INSTDIR\Multi Theft Auto.exe" \
-  "" "$INSTDIR\Multi Theft Auto.exe" 0 SW_SHOWNORMAL \
-  "" "Play Multi Theft Auto: San Andreas"
-  !endif
-  skip1:
-  IfFileExists "$INSTDIR\Server\MTA Server.exe" 0 skip2
-  SetOutPath "$INSTDIR\Server"
-  CreateShortCut "$SMPROGRAMS\\MTA San Andreas\MTA Server.lnk" "$INSTDIR\Server\MTA Server.exe" \
-  "" "$INSTDIR\Server\MTA Server.exe" 2 SW_SHOWNORMAL \
-  "" "Run the Multi Theft Auto: San Andreas Server"
-  skip2:
-  !ifdef CLIENT_SETUP
-  IfFileExists "$INSTDIR\Uninstall.exe" 0 skip3
-  SetOutPath "$INSTDIR"
-  CreateShortCut "$SMPROGRAMS\\MTA San Andreas\Uninstall MTA San Andreas.lnk" "$INSTDIR\Uninstall.exe" \
-  "" "$INSTDIR\Uninstall.exe" 0 SW_SHOWNORMAL \
-  "" "Uninstall Multi Theft Auto: San Andreas"
-  !else
-  IfFileExists "$INSTDIR\server\Uninstall.exe" 0 skip3
-  SetOutPath "$INSTDIR"
-  CreateShortCut "$SMPROGRAMS\\MTA San Andreas\Uninstall MTA San Andreas Server.lnk" "$INSTDIR\server\Uninstall.exe" \
-  "" "$INSTDIR\Server\Uninstall.exe" 0 SW_SHOWNORMAL \
-  "" "Uninstall Multi Theft Auto: San Andreas"
-  !endif
-  skip3:
-  
-
-  UAC::Unload ;Must call unload!
-FunctionEnd
-
 
 !ifdef CLIENT_SETUP
 !ifdef INCLUDE_SERVER
 InstType "Client and Server"
-!else
 InstType "Client only"
-!endif
-!endif
-!ifdef INCLUDE_SERVER
-InstType "Server only"
+
+SectionGroup /e "Client" SECGCLIENT
 !endif
 
-Name "${PRODUCT_NAME} ${PRODUCT_VERSION}"
-!ifdef CLIENT_SETUP
-OutFile "${INSTALL_OUTPUT}"
-!else
-OutFile "MTA Server Setup.exe"
-!endif
-
-;InstallDir "$PROGRAMfiles San Andreas"
-InstallDirRegKey HKLM "SOFTWARE\Multi Theft Auto: San Andreas" ""
-ShowInstDetails show
-ShowUnInstDetails show
-
-!ifdef CLIENT_SETUP
-SectionGroup "Client" SECGCLIENT
 Section "Core components" SEC01
-  SectionIn 1 RO ; section is required
-  
-  WriteRegStr HKLM "SOFTWARE\Multi Theft Auto: San Andreas" "GTA:SA Path" $GTA_DIR
-  WriteRegStr HKLM "SOFTWARE\Multi Theft Auto: San Andreas" "" $INSTDIR
+  SectionIn RO
 
-  SetOutPath "$GTA_DIR\MTA"
+  SetOverwrite on
+  SetOutPath "$INSTDIR\MTA"
+  File "${FILES_ROOT}\MTA\CEGUIBase.dll"
+  File "${FILES_ROOT}\MTA\CEGUIFalagardBase.dll"
+  File "${FILES_ROOT}\MTA\core.dll"
+  File "${FILES_ROOT}\MTA\d3dx9_28.dll"
+  File "${FILES_ROOT}\MTA\d3dx9_33.dll"
+  File "${FILES_ROOT}\MTA\dbghelp.dll"
+  File "${FILES_ROOT}\MTA\DirectX9GUIRenderer.dll"
+  File "${FILES_ROOT}\MTA\game_sa.dll"
+  File "${FILES_ROOT}\MTA\msvcp71.dll"
+  File "${FILES_ROOT}\MTA\msvcr71.dll"
+  File "${FILES_ROOT}\MTA\multiplayer_sa.dll"
+  File "${FILES_ROOT}\MTA\net.dll"
+  File "${FILES_ROOT}\MTA\xerces-c_2_7.dll"
+  File /r "${FILES_ROOT}\MTA\datafiles"
+
+  ; Holds the player's settings
+  SetOverwrite off
+  File "${PACKAGE_ROOT}\MTA\blue.conf"
   SetOverwrite on
 
-  File "${FILES_ROOT}\GTA San Andreas\mta\cgui.dll"
-  File "${FILES_ROOT}\GTA San Andreas\mta\core.dll"
-  File "${FILES_ROOT}\GTA San Andreas\mta\xmll.dll"
-  File "${FILES_ROOT}\GTA San Andreas\mta\game_sa.dll"
-  File "${FILES_ROOT}\GTA San Andreas\mta\multiplayer_sa.dll"
-  File "${FILES_ROOT}\GTA San Andreas\mta\net.dll"
-  
-  !ifndef LIGHTBUILD
-    File "${FILES_ROOT}\GTA San Andreas\mta\lua5.1.dll"
-    File "${FILES_ROOT}\GTA San Andreas\mta\libcurl.dll"
-    File "${FILES_ROOT}\GTA San Andreas\mta\d3dx9_33.dll"
-    File "${FILES_ROOT}\GTA San Andreas\mta\msvcp71.dll"
-    File "${FILES_ROOT}\GTA San Andreas\mta\msvcr71.dll"
-    File "${FILES_ROOT}\GTA San Andreas\mta\vorbis.ax"
-    File "${FILES_ROOT}\GTA San Andreas\mta\xv.ax"
-    File "${FILES_ROOT}\GTA San Andreas\mta\xvidcore.dll"
-    File "${FILES_ROOT}\GTA San Andreas\mta\matroska.ax"
-
-    SetOutPath "$GTA_DIR\MTA\cgui"
-    File "${FILES_ROOT}\GTA San Andreas\mta\cgui\CGUI.is.xml"
-    File "${FILES_ROOT}\GTA San Andreas\mta\cgui\CGUI.lnf.xml"
-    File "${FILES_ROOT}\GTA San Andreas\mta\cgui\CGUI.png"
-    File "${FILES_ROOT}\GTA San Andreas\mta\cgui\CGUI.xml"
-    File "${FILES_ROOT}\GTA San Andreas\mta\cgui\Falagard.xsd"
-    File "${FILES_ROOT}\GTA San Andreas\mta\cgui\Font.xsd"
-    File "${FILES_ROOT}\GTA San Andreas\mta\cgui\GUIScheme.xsd"
-    File "${FILES_ROOT}\GTA San Andreas\mta\cgui\Imageset.xsd"
-    File "${FILES_ROOT}\GTA San Andreas\mta\cgui\sagothic.ttf"
-    File "${FILES_ROOT}\GTA San Andreas\mta\cgui\saheader.ttf"
-    File "${FILES_ROOT}\GTA San Andreas\mta\cgui\sans.dat"
-    File "${FILES_ROOT}\GTA San Andreas\mta\cgui\sans.tga"
-    File "${FILES_ROOT}\GTA San Andreas\mta\cgui\sans.ttf"
-    File "${FILES_ROOT}\GTA San Andreas\mta\cgui\sabankgothic.ttf"
-    File "${FILES_ROOT}\GTA San Andreas\mta\cgui\pricedown.ttf"
-
-    SetOutPath "$GTA_DIR\MTA\cgui\images"
-    File "${FILES_ROOT}\GTA San Andreas\mta\cgui\images\*.png"
-    File "${FILES_ROOT}\GTA San Andreas\mta\cgui\images\*.jpg"
-
-    SetOutPath "$GTA_DIR\MTA\cgui\images\radarset"
-    File "${FILES_ROOT}\GTA San Andreas\mta\cgui\images\radarset\*.png"
-
-    SetOutPath "$GTA_DIR\MTA\cgui\images\transferset"
-    File "${FILES_ROOT}\GTA San Andreas\mta\cgui\images\transferset\*.png"
-
-    SetOutPath "$GTA_DIR\MTA\data"
-    File "${FILES_ROOT}\GTA San Andreas\mta\data\*.png"
-    ;  File "${FILES_ROOT}\GTA San Andreas\mta\data\menu.mkv"
-    File "${FILES_ROOT}\GTA San Andreas\mta\data\pixel.psh"
-    File "${FILES_ROOT}\GTA San Andreas\mta\data\scene.x"
-    File "${FILES_ROOT}\GTA San Andreas\mta\data\vertex.vsh"
-
-    SetOutPath "$GTA_DIR\MTA\data\textures"
-    File "${FILES_ROOT}\GTA San Andreas\mta\data\textures\*.png"
-  !endif
-
   SetOutPath "$INSTDIR"
-  File "${FILES_ROOT}\MTA San Andreas\*" ; NOT RECURSIVE
-;  call MTACenterLogin
+  File "${FILES_ROOT}\Multi Theft Auto.exe"
 SectionEnd
 
-;SectionGroup /e "MTA Mods" SECGMODS
-Section "Deathmatch Mod" SEC02
-  SectionIn 1 RO
-  SetOutPath "$INSTDIR\mods\deathmatch"
-  File "${FILES_ROOT}\MTA San Andreas\mods\deathmatch\Client.dll"
-  SetOutPath "$INSTDIR\mods\deathmatch\resources"
+Section "Race Mod" SEC02
+  SectionIn RO
+  SetOutPath "$INSTDIR\mods\race"
+  File "${FILES_ROOT}\mods\race\Client.dll"
+  CreateDirectory "$INSTDIR\mods\race\screenshots"
 SectionEnd
 
-;SectionGroupEnd
+Section "Map Editor" SEC03
+!ifdef INCLUDE_SERVER
+  SectionIn 1 2
+!endif
+  SetOutPath "$INSTDIR\mods\editor"
+  File "${FILES_ROOT}\mods\editor\Client.dll"
+  File /r "${FILES_ROOT}\mods\editor\models"
+  File /r "${FILES_ROOT}\mods\editor\objects"
+  File /r "${FILES_ROOT}\mods\editor\vehicles"
+  CreateDirectory "$INSTDIR\mods\editor\maps"
+  CreateDirectory "$INSTDIR\mods\editor\screenshots"
+SectionEnd
+
+!ifdef INCLUDE_SERVER
 SectionGroupEnd
+!endif
 !endif
 
 !ifdef INCLUDE_SERVER
 !ifdef CLIENT_SETUP
 SectionGroup /e "MTA Server" SECGSERVER
 !endif
+
 Section "Core Server" SEC04
-SectionIn 1 2 RO ; section is required
-    SetOutPath "$INSTDIR\server"
-    SetOverwrite on
-    File "${SERVER_FILES_ROOT}\core.dll"
-    File "${SERVER_FILES_ROOT}\xmll.dll"
-    File "${SERVER_FILES_ROOT}\MTA Server.exe"
-    File "${SERVER_FILES_ROOT}\net.dll"
-
-!ifndef LIGHTBUILD
-    File "${SERVER_FILES_ROOT}\libcurl.dll"
-    File "${SERVER_FILES_ROOT}\msvcp71.dll"
-    File "${SERVER_FILES_ROOT}\msvcr71.dll"
+!ifdef CLIENT_SETUP
+  SectionIn 1
+!else
+  SectionIn RO
 !endif
+  SetOverwrite on
+  SetOutPath "$INSTDIR\server"
+  File "${SERVER_FILES_ROOT}\MTA Server.exe"
+  File "${SERVER_FILES_ROOT}\net.dll"
+  File "${SERVER_FILES_ROOT}\msvcr71.dll"
+  File "${SERVER_FILES_ROOT}\xerces-c_2_7.dll"
 
+  SetOverwrite off
+  File "${PACKAGE_ROOT}\server\config.xml"
+  SetOverwrite on
 SectionEnd
 
-Section "Deathmatch Mod" SEC05
-SectionIn 1 2 RO ; section is required
-    SetOutPath "$INSTDIR\server\mods\deathmatch"
-    SetOverwrite on
-    File "${SERVER_FILES_ROOT}\mods\deathmatch\deathmatch.dll"
-!ifndef LIGHTBUILD
-    File "${SERVER_FILES_ROOT}\mods\deathmatch\lua5.1.dll"
-    File "${SERVER_FILES_ROOT}\mods\deathmatch\pcre3.dll"
-    File "${SERVER_FILES_ROOT}\mods\deathmatch\pthreadVC2.dll"
-    File "${SERVER_FILES_ROOT}\mods\deathmatch\sqlite3.dll"
-    
-    SetOverwrite off
-    File "${SERVER_FILES_ROOT}\mods\deathmatch\accounts.xml"
-    File "${SERVER_FILES_ROOT}\mods\deathmatch\acl.xml"
-    File "${SERVER_FILES_ROOT}\mods\deathmatch\banlist.xml"
-    File "${SERVER_FILES_ROOT}\mods\deathmatch\mtaserver.conf"
-    File "${SERVER_FILES_ROOT}\mods\deathmatch\vehiclecolors.conf"
-    
-    !ifdef CLIENT_SETUP
-    File "${SERVER_FILES_ROOT}\mods\deathmatch\local.conf"
-    !endif
-    
-    SetOutPath "$INSTDIR\server\mods\deathmatch\resources"
-    SetOutPath "$INSTDIR\server\mods\deathmatch\resourcecache"
-    SetOutPath "$INSTDIR\server\mods\deathmatch\logs"
+Section "Race Mod" SEC05
+!ifdef CLIENT_SETUP
+  SectionIn 1
+!else
+  SectionIn RO
 !endif
+  SetOverwrite on
+  SetOutPath "$INSTDIR\server\mods\race"
+  File "${SERVER_FILES_ROOT}\mods\race\race.dll"
+
+  SetOverwrite off
+  File "${PACKAGE_ROOT}\server\mods\race\mtaserver.conf"
+  ; The server writes this file, so a build that never ran does not have it
+  File /nonfatal "${SERVER_FILES_ROOT}\mods\race\vehiclecolors.conf"
+  SetOverwrite on
+  CreateDirectory "$INSTDIR\server\mods\race\maps"
 SectionEnd
 
-!ifndef LIGHTBUILD
-Section "Core resources" SEC06
-SectionIn 1 2 RO ; section is required
-  SetOutPath "$INSTDIR\server\mods\deathmatch\resources"
+Section "Maps" SEC07
+!ifdef CLIENT_SETUP
+  SectionIn 1
+!endif
   SetOverwrite ifnewer
-  File /r "${SERVER_FILES_ROOT}\mods\deathmatch\resources\required\*.zip"
-  File /r /x ".svn" "${SERVER_FILES_ROOT}\mods\deathmatch\resources\edf"
-  File /r /x ".svn" "${SERVER_FILES_ROOT}\mods\deathmatch\resources\freecam"
-  File /r /x ".svn" "${SERVER_FILES_ROOT}\mods\deathmatch\resources\msgbox"
-  File /r /x ".svn" "${SERVER_FILES_ROOT}\mods\deathmatch\resources\move_*"
-  File /r /x ".svn" "${SERVER_FILES_ROOT}\mods\deathmatch\resources\tooltip"
+  SetOutPath "$INSTDIR\server\mods\race\maps"
+  File "${PACKAGE_ROOT}\server\mods\race\maps\*.map"
+  SetOverwrite on
 SectionEnd
-!endif
-
-!ifndef LIGHTBUILD
-Section "Gamemodes and Maps" SEC07
-SectionIn 1 2
-  SetOutPath "$INSTDIR\server\mods\deathmatch\resources"
-  SetOverwrite ifnewer
-  File /r "${SERVER_FILES_ROOT}\mods\deathmatch\resources\optional\*.zip"
-SectionEnd
-!endif
-
-!ifdef INCLUDE_EDITOR
-Section /o "Editor (Developer version *still unzipped*)" SEC08
-  SetOutPath "$INSTDIR\server\mods\deathmatch\resources"
-  SetOverwrite ifnewer
-  File /r /x ".svn" "${SERVER_FILES_ROOT}\mods\deathmatch\resources\editor*"
-SectionEnd
-!endif
 
 !ifdef CLIENT_SETUP
 SectionGroupEnd
 !endif
 !endif
 
-!ifdef INCLUDE_DEVELOPMENT
-SectionGroup /e "Development" SECGDEV
-Section /o "Module SDK" SEC09
-	SetOutPath "$INSTDIR\development\module SDK"
-	SetOverwrite ifnewer
-	File /r /x ".svn" "${FILES_MODULE_SDK}"
-SectionEnd
-SectionGroupEnd
+Section -Post
+  SetShellVarContext ${SHELL_CONTEXT}
+  SetOutPath "$INSTDIR"
+  WriteUninstaller "$INSTDIR\${UNINSTALLER}"
+  CreateDirectory "$SMPROGRAMS\${DIR_NAME}"
+
+!ifdef CLIENT_SETUP
+  WriteRegStr ${REG_ROOT} "${MTA_KEY}" "" "$INSTDIR"
+  ${If} $GTA_DIR != ""
+    WriteRegStr ${REG_ROOT} "${MTA_KEY}" "GTA:SA Path" "$GTA_DIR"
+  ${EndIf}
+  ; A redirected copy would take precedence over the values above
+  DeleteRegKey HKCU "${VIRTUAL_KEY}"
+
+  WriteRegStr ${REG_ROOT} "${PROTOCOL_KEY}" "" "URL:MTA:Race Protocol"
+  WriteRegStr ${REG_ROOT} "${PROTOCOL_KEY}" "URL Protocol" ""
+  WriteRegStr ${REG_ROOT} "${PROTOCOL_KEY}\DefaultIcon" "" "$INSTDIR\Multi Theft Auto.exe"
+  ; The address must stay unquoted: the client expects its command line to start with mtasa://
+  WriteRegStr ${REG_ROOT} "${PROTOCOL_KEY}\shell\open\command" "" '"$INSTDIR\Multi Theft Auto.exe" %1'
+
+  WriteRegStr ${REG_ROOT} "${APP_PATH_KEY}" "" "$INSTDIR\Multi Theft Auto.exe"
+  WriteRegStr ${REG_ROOT} "${UNINST_KEY}" "DisplayIcon" "$INSTDIR\Multi Theft Auto.exe"
+
+  CreateShortCut "$SMPROGRAMS\${DIR_NAME}\Play MTA Race.lnk" "$INSTDIR\Multi Theft Auto.exe"
+  CreateShortCut "$SMPROGRAMS\${DIR_NAME}\Uninstall MTA Race.lnk" "$INSTDIR\${UNINSTALLER}"
+  ${If} ${FileExists} "$INSTDIR\server\MTA Server.exe"
+    SetOutPath "$INSTDIR\server"
+    CreateShortCut "$SMPROGRAMS\${DIR_NAME}\MTA Server.lnk" "$INSTDIR\server\MTA Server.exe"
+  ${EndIf}
+!else
+  CreateShortCut "$SMPROGRAMS\${DIR_NAME}\Uninstall MTA Race Server.lnk" "$INSTDIR\${UNINSTALLER}"
+  SetOutPath "$INSTDIR\server"
+  CreateShortCut "$SMPROGRAMS\${DIR_NAME}\MTA Race Server.lnk" "$INSTDIR\server\MTA Server.exe"
 !endif
+  SetOutPath "$INSTDIR"
+
+  WriteRegStr ${REG_ROOT} "${UNINST_KEY}" "DisplayName" "$(^Name)"
+  WriteRegStr ${REG_ROOT} "${UNINST_KEY}" "UninstallString" '"$INSTDIR\${UNINSTALLER}"'
+  WriteRegStr ${REG_ROOT} "${UNINST_KEY}" "InstallLocation" "$INSTDIR"
+  WriteRegStr ${REG_ROOT} "${UNINST_KEY}" "DisplayVersion" "${PRODUCT_VERSION}"
+  WriteRegStr ${REG_ROOT} "${UNINST_KEY}" "URLInfoAbout" "${PRODUCT_WEB_SITE}"
+  WriteRegStr ${REG_ROOT} "${UNINST_KEY}" "Publisher" "${PRODUCT_PUBLISHER}"
+SectionEnd
 
 !insertmacro MUI_FUNCTION_DESCRIPTION_BEGIN
+!ifdef CLIENT_SETUP
   !insertmacro MUI_DESCRIPTION_TEXT ${SEC01} $(DESC_Section1)
   !insertmacro MUI_DESCRIPTION_TEXT ${SEC02} $(DESC_Section2)
   !insertmacro MUI_DESCRIPTION_TEXT ${SEC03} $(DESC_Section3)
-  !insertmacro MUI_DESCRIPTION_TEXT ${SECGMODS} $(DESC_SectionGroupMods)
+!endif
+!ifdef INCLUDE_SERVER
   !insertmacro MUI_DESCRIPTION_TEXT ${SEC04} $(DESC_Section4)
   !insertmacro MUI_DESCRIPTION_TEXT ${SEC05} $(DESC_Section5)
-  !insertmacro MUI_DESCRIPTION_TEXT ${SEC06} $(DESC_Section6)
   !insertmacro MUI_DESCRIPTION_TEXT ${SEC07} $(DESC_Section7)
-  !insertmacro MUI_DESCRIPTION_TEXT ${SEC08} $(DESC_Section8)
-  !insertmacro MUI_DESCRIPTION_TEXT ${SEC09} $(DESC_Section9)
+!ifdef CLIENT_SETUP
   !insertmacro MUI_DESCRIPTION_TEXT ${SECGSERVER} $(DESC_SectionGroupServer)
-  !insertmacro MUI_DESCRIPTION_TEXT ${SECGDEV} $(DESC_SectionGroupDev)
   !insertmacro MUI_DESCRIPTION_TEXT ${SECGCLIENT} $(DESC_SectionGroupClient)
+!endif
+!endif
 !insertmacro MUI_FUNCTION_DESCRIPTION_END
 
+!ifdef CLIENT_SETUP
+Function .onInit
+  ; Suggest the GTA folder of an earlier installation, otherwise the one Rockstar's setup recorded
+  ReadRegStr $GTA_DIR ${REG_ROOT} "${MTA_KEY}" "GTA:SA Path"
+  ${If} $GTA_DIR == ""
+    ReadRegStr $GTA_DIR HKCU "${VIRTUAL_KEY}" "GTA:SA Path"
+  ${EndIf}
+  ${If} $GTA_DIR == ""
+    ReadRegStr $0 HKLM "SOFTWARE\Rockstar Games\GTA San Andreas\Installation" "ExePath"
+    ; The value is quoted. GetParent drops the closing quote along with the file name.
+    StrCpy $1 $0 1
+    ${If} $1 == '"'
+      StrCpy $0 $0 "" 1
+    ${EndIf}
+    ${GetParent} "$0" $GTA_DIR
+  ${EndIf}
+FunctionEnd
 
-Section -Post
-  !ifdef CLIENT_SETUP
-  WriteUninstaller "$INSTDIR\Uninstall.exe"
-  WriteRegStr HKLM "${PRODUCT_DIR_REGKEY}" "" "$INSTDIR\Multi Theft Auto.exe"
-  !else
-  WriteUninstaller "$INSTDIR\server\Uninstall.exe"
-  WriteRegStr HKLM "${PRODUCT_DIR_REGKEY}" "" "$INSTDIR\Server\MTA Server.exe"
-  !endif
-  WriteRegStr ${PRODUCT_UNINST_ROOT_KEY} "${PRODUCT_UNINST_KEY}" "DisplayName" "$(^Name)"
-  !ifdef CLIENT_SETUP
-  WriteRegStr ${PRODUCT_UNINST_ROOT_KEY} "${PRODUCT_UNINST_KEY}" "UninstallString" "$INSTDIR\Uninstall.exe"
-  WriteRegStr ${PRODUCT_UNINST_ROOT_KEY} "${PRODUCT_UNINST_KEY}" "DisplayIcon" "$INSTDIR\Multi Theft Auto.exe"
-  !else
-  WriteRegStr ${PRODUCT_UNINST_ROOT_KEY} "${PRODUCT_UNINST_KEY}" "UninstallString" "$INSTDIR\Server\Uninstall.exe"
-  !endif
-  WriteRegStr ${PRODUCT_UNINST_ROOT_KEY} "${PRODUCT_UNINST_KEY}" "DisplayVersion" "${PRODUCT_VERSION}"
-  WriteRegStr ${PRODUCT_UNINST_ROOT_KEY} "${PRODUCT_UNINST_KEY}" "URLInfoAbout" "${PRODUCT_WEB_SITE}"
-  WriteRegStr ${PRODUCT_UNINST_ROOT_KEY} "${PRODUCT_UNINST_KEY}" "Publisher" "${PRODUCT_PUBLISHER}"
-SectionEnd
+Function GtaDirectoryLeave
+  ${IfNot} ${FileExists} "$GTA_DIR\gta_sa.exe"
+    MessageBox MB_ICONEXCLAMATION|MB_OK "gta_sa.exe was not found in this folder. Please select your Grand Theft Auto: San Andreas folder."
+    Abort
+  ${EndIf}
+FunctionEnd
+!endif
 
+Function LaunchLink
+  ; Starting through Explorer keeps the program from inheriting the installer's admin rights
+!ifdef CLIENT_SETUP
+  Exec '"$WINDIR\explorer.exe" "$INSTDIR\Multi Theft Auto.exe"'
+!else
+  Exec '"$WINDIR\explorer.exe" "$INSTDIR\server\MTA Server.exe"'
+!endif
+FunctionEnd
+
+Var KeepData
+
+Function un.onInit
+  MessageBox MB_ICONQUESTION|MB_YESNO|MB_DEFBUTTON2 "Are you sure you want to completely remove $(^Name) and all of its components?" /SD IDYES IDYES +2
+  Abort
+  StrCpy $KeepData "1"
+  MessageBox MB_ICONQUESTION|MB_YESNO "Would you like to keep your data files (maps, screenshots and settings)? If you click no, any maps or screenshots you have created will be lost." /SD ${SILENT_KEEP_DATA} IDYES +2
+  StrCpy $KeepData "0"
+FunctionEnd
 
 Function un.onUninstSuccess
   HideWindow
-  MessageBox MB_ICONINFORMATION|MB_OK "$(^Name) was successfully removed from your computer."
+  MessageBox MB_ICONINFORMATION|MB_OK "$(^Name) was successfully removed from your computer." /SD IDOK
 FunctionEnd
 
-Function un.onInit
-  MessageBox MB_ICONQUESTION|MB_YESNO|MB_DEFBUTTON2 "Are you sure you want to completely remove $(^Name) and all of its components?" IDYES +2
-  Abort
-FunctionEnd
-
+; Only the files and folders the installer knows are removed, never $INSTDIR as a whole
 Section Uninstall
-  !ifdef CLIENT_SETUP
-  ReadRegStr $GTA_DIR HKLM "SOFTWARE\Multi Theft Auto: San Andreas" "GTA:SA Path"
-  IfFileExists "$INSTDIR\mods\map_editor\maps\*.*" ask 0 ;no maps folder, so delete everything
-  IfFileExists "$INSTDIR\mods\map_editor\screenshots\*.*" ask 0 ;no maps folder, so delete everything
-  IfFileExists "$INSTDIR\mods\race\screenshots\*.*" ask deleteall ;no maps folder, so delete everything
-  ask:
-  MessageBox MB_ICONQUESTION|MB_YESNO|MB_DEFBUTTON2 "Would you like to keep your data files (such as resources and screenshots)? If you click no, any maps or screenshots you have created will be lost." IDYES preservemapsfolder
+  SetShellVarContext ${SHELL_CONTEXT}
+  SetOutPath "$TEMP"
 
-  deleteall:
-  RmDir /r "$INSTDIR\mods"
-  RmDir /r "$GTA_DIR\MTA"
-
-  !ifdef INCLUDE_SERVER
-  RmDir /r "$INSTDIR\server"
-  !endif
-
-  preservemapsfolder:
-  ; serve CORE FILES
-!ifdef INCLUDE_SERVER
-    Delete "$INSTDIR\server\core.dll"
-    Delete "$INSTDIR\server\xmll.dll"
-    Delete "$INSTDIR\server\MTA Server.exe"
-    Delete "$INSTDIR\server\net.dll"
-    !ifndef LIGHTBUILD
-        Delete "$INSTDIR\server\pcre3.dll"
-        Delete "$INSTDIR\server\pthreadVC2.dll"
-        Delete "$INSTDIR\server\sqlite3.dll"
-        Delete "$INSTDIR\server\msvcp71.dll"
-        Delete "$INSTDIR\server\msvcr71.dll"
-        Delete "$INSTDIR\server\libcurl.dll"
-    !endif
-    
-    ; server DM files
-    Delete "$INSTDIR\server\mods\deathmatch\deathmatch.dll"
-    !ifndef LIGHTBUILD
-        Delete "$INSTDIR\server\mods\deathmatch\lua5.1.dll"
-        Delete "$INSTDIR\server\mods\deathmatch\pcre3.dll"
-        Delete "$INSTDIR\server\mods\deathmatch\pthreadVC2.dll"
-        Delete "$INSTDIR\server\mods\deathmatch\sqlite3.dll"
-    !endif
+!ifdef CLIENT_SETUP
+  Delete "$INSTDIR\Multi Theft Auto.exe"
+  Delete "$INSTDIR\MTA\CEGUIBase.dll"
+  Delete "$INSTDIR\MTA\CEGUIFalagardBase.dll"
+  Delete "$INSTDIR\MTA\core.dll"
+  Delete "$INSTDIR\MTA\d3dx9_28.dll"
+  Delete "$INSTDIR\MTA\d3dx9_33.dll"
+  Delete "$INSTDIR\MTA\dbghelp.dll"
+  Delete "$INSTDIR\MTA\DirectX9GUIRenderer.dll"
+  Delete "$INSTDIR\MTA\game_sa.dll"
+  Delete "$INSTDIR\MTA\msvcp71.dll"
+  Delete "$INSTDIR\MTA\msvcr71.dll"
+  Delete "$INSTDIR\MTA\multiplayer_sa.dll"
+  Delete "$INSTDIR\MTA\net.dll"
+  Delete "$INSTDIR\MTA\xerces-c_2_7.dll"
+  Delete "$INSTDIR\MTA\*.log"
+  RMDir /r "$INSTDIR\MTA\datafiles"
+  Delete "$INSTDIR\mods\race\Client.dll"
+  Delete "$INSTDIR\mods\editor\Client.dll"
+  RMDir /r "$INSTDIR\mods\editor\models"
+  RMDir /r "$INSTDIR\mods\editor\objects"
+  RMDir /r "$INSTDIR\mods\editor\vehicles"
+  ${If} $KeepData == "0"
+    RMDir /r "$INSTDIR\MTA"
+    RMDir /r "$INSTDIR\mods\race"
+    RMDir /r "$INSTDIR\mods\editor"
+  ${EndIf}
 !endif
 
-  Delete "$INSTDIR\Multi Theft Auto.exe"
-  Delete "$INSTDIR\Uninstall.exe"
-  
-  Delete "$INSTDIR\mods\deathmatch\Client.dll"
-  
-  RmDir /r "$GTA_DIR\MTA\cgui"
-  RmDir /r "$GTA_DIR\MTA\data"
-  Delete "$GTA_DIR\MTA\data\*.dll"
-  Delete "$GTA_DIR\MTA\data\*.ax"
-  Delete "$GTA_DIR\MTA\data\*.log"
-  Delete "$GTA_DIR\MTA\data\*.txt"
+  ; A server installed by the server-only installer belongs to its own uninstaller
+!ifdef CLIENT_SETUP
+  ${IfNot} ${FileExists} "$INSTDIR\Uninstall Server.exe"
+!endif
+    Delete "$INSTDIR\server\MTA Server.exe"
+    Delete "$INSTDIR\server\net.dll"
+    Delete "$INSTDIR\server\msvcr71.dll"
+    Delete "$INSTDIR\server\xerces-c_2_7.dll"
+    Delete "$INSTDIR\server\mods\race\race.dll"
+    Delete "$INSTDIR\server\mods\race\*.log"
+    ${If} $KeepData == "0"
+      Delete "$INSTDIR\server\config.xml"
+      RMDir /r "$INSTDIR\server\mods\race"
+    ${EndIf}
+!ifdef CLIENT_SETUP
+  ${EndIf}
+!endif
 
-  DeleteRegKey ${PRODUCT_UNINST_ROOT_KEY} "${PRODUCT_UNINST_KEY}"
-  DeleteRegKey HKLM "${PRODUCT_DIR_REGKEY}"
-  DeleteRegKey HKLM "SOFTWARE\Multi Theft Auto: San Andreas"
-  !else
-  RmDir /r "$INSTDIR\server" ; for server only install
-  !endif
+  Delete "$INSTDIR\${UNINSTALLER}"
+
+  ; These only remove folders that are empty
+  RMDir "$INSTDIR\MTA"
+  RMDir "$INSTDIR\mods\race\screenshots"
+  RMDir "$INSTDIR\mods\race"
+  RMDir "$INSTDIR\mods\editor\maps"
+  RMDir "$INSTDIR\mods\editor\screenshots"
+  RMDir "$INSTDIR\mods\editor"
+  RMDir "$INSTDIR\mods"
+  RMDir "$INSTDIR\server\mods\race\maps"
+  RMDir "$INSTDIR\server\mods\race"
+  RMDir "$INSTDIR\server\mods"
+  RMDir "$INSTDIR\server"
+  RMDir "$INSTDIR"
+
+!ifdef CLIENT_SETUP
+  Delete "$SMPROGRAMS\${DIR_NAME}\Play MTA Race.lnk"
+  Delete "$SMPROGRAMS\${DIR_NAME}\Uninstall MTA Race.lnk"
+  Delete "$SMPROGRAMS\${DIR_NAME}\MTA Server.lnk"
+
+  ; Leave entries that point to another installation alone
+  ReadRegStr $0 ${REG_ROOT} "${MTA_KEY}" ""
+  ${If} $0 == $INSTDIR
+    DeleteRegKey ${REG_ROOT} "${MTA_KEY}"
+  ${EndIf}
+  ReadRegStr $0 ${REG_ROOT} "${PROTOCOL_KEY}\shell\open\command" ""
+  ${If} $0 == '"$INSTDIR\Multi Theft Auto.exe" %1'
+    DeleteRegKey ${REG_ROOT} "${PROTOCOL_KEY}"
+  ${EndIf}
+  ReadRegStr $0 ${REG_ROOT} "${APP_PATH_KEY}" ""
+  ${If} $0 == "$INSTDIR\Multi Theft Auto.exe"
+    DeleteRegKey ${REG_ROOT} "${APP_PATH_KEY}"
+  ${EndIf}
+!else
+  Delete "$SMPROGRAMS\${DIR_NAME}\Uninstall MTA Race Server.lnk"
+  Delete "$SMPROGRAMS\${DIR_NAME}\MTA Race Server.lnk"
+!endif
+  RMDir "$SMPROGRAMS\${DIR_NAME}"
+
+  DeleteRegKey ${REG_ROOT} "${UNINST_KEY}"
   SetAutoClose true
 SectionEnd

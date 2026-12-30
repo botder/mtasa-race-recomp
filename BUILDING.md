@@ -24,7 +24,21 @@ Start `build\dist\Multi Theft Auto.exe`. On the first start it asks for the GTA 
 directory (`build\dist`, the folder with `mods`).
 
 Unlike the original, the loader and `core.dll` use the client files in `build\dist\MTA`, not in the `mta` folder of
-the GTA: San Andreas installation, which stays unchanged. `installer\nightly.nsi` still installs to that folder.
+the GTA: San Andreas installation, which stays unchanged.
+
+## Installer
+
+The installer needs [NSIS](https://nsis.sourceforge.io) 3.x. Build the project first, then run:
+
+```
+makensis installer\nightly.nsi
+```
+
+This packs `build\dist` and the default data files of `package\` into `build\MTA-Race-Setup.exe`, which installs
+everything into one folder and leaves the GTA directory unchanged.
+
+- `/DNO_SERVER`: client without the server.
+- `/DNO_CLIENT`: server only, written to `build\MTA-Race-Server-Setup.exe`.
 
 ## Options
 

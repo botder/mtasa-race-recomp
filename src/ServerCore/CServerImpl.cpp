@@ -89,7 +89,7 @@ int CServerImpl::Run ( int iArgumentCount, char* szArguments [] )
     SetConsoleScreenBufferSize ( m_hConsole, ScrnBufferInfo.dwSize );
 
     // Welcome text
-    printf ( "MTA:BLUE Server for MTA:SA\n\n" );
+    printf ( "MTA:Race Server\n\n" );
 
     // Load the network DLL
     if ( m_NetworkLibrary.Load ( szNetworkLibName ) )

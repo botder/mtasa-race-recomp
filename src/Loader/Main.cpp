@@ -48,7 +48,7 @@ bool TerminateGTAIfRunning ( void )
                     {
                         if ( strcmpi ( szModuleName + strlen ( szModuleName ) - strlen ( "gta_sa.exe" ), "gta_sa.exe" ) == 0 )
                         {
-                            if ( MessageBox ( 0, "An instance of GTA: San Andreas is already running. It needs to be terminated before MTA: SA can be started. Do you want to do that now?", "Information", MB_YESNO | MB_ICONQUESTION ) == IDYES )
+                            if ( MessageBox ( 0, "An instance of GTA: San Andreas is already running. It needs to be terminated before MTA:Race can be started. Do you want to do that now?", "Information", MB_YESNO | MB_ICONQUESTION ) == IDYES )
                             {
                                 TerminateProcess ( hProcess, 0 );
                                 CloseHandle ( hProcess );
@@ -220,7 +220,7 @@ int WINAPI WinMain ( HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR lpCmdLi
 {
     if ( !TerminateGTAIfRunning () )
     {
-        MessageBox ( 0, "MTA: SA couldn't start because an another instance of GTA is running.", "Error", MB_ICONERROR );
+        MessageBox ( 0, "MTA:Race couldn't start because an another instance of GTA is running.", "Error", MB_ICONERROR );
         return 0;
     }
 
@@ -239,7 +239,7 @@ int WINAPI WinMain ( HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR lpCmdLi
 
     if ( !GetMTAPath ( szMTAPath, MAX_PATH ) )
     {
-        MessageBox ( 0, "Registry entries are is missing. Please reinstall Multi Theft Auto: San Andreas. (2)", "Error!", MB_ICONEXCLAMATION | MB_OK );
+        MessageBox ( 0, "Registry entries are is missing. Please reinstall MTA:Race. (2)", "Error!", MB_ICONEXCLAMATION | MB_OK );
         return 6;
     }
 
