@@ -10,9 +10,6 @@
 *
 *****************************************************************************/
 
-// The singleton checks of this file are not in the original
-#define NDEBUG
-
 #include "StdInc.h"
 
 CGUI*              g_pGUI = NULL;

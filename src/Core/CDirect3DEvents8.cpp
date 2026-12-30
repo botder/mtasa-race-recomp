@@ -10,9 +10,6 @@
 *
 *****************************************************************************/
 
-// The singleton checks of this file are not in the original
-#define NDEBUG
-
 #include "CDirect3DEvents8.h"
 #include "CCore.h"
 #include "CLocalGUI.h"

@@ -1,10 +1,6 @@
 set(SRC "${PROJECT_SOURCE_DIR}/src")
 set(VENDOR "${PROJECT_SOURCE_DIR}/third_party")
 
-# NDEBUG is set per target below: several modules are meant to keep their assertions.
-string(REPLACE "/DNDEBUG" "" CMAKE_CXX_FLAGS_RELEASE "${CMAKE_CXX_FLAGS_RELEASE}")
-string(REPLACE "/DNDEBUG" "" CMAKE_C_FLAGS_RELEASE "${CMAKE_C_FLAGS_RELEASE}")
-
 # No redistributable needed for our own modules.
 set(CMAKE_MSVC_RUNTIME_LIBRARY MultiThreaded)
 
@@ -67,7 +63,7 @@ list(FILTER xerces_other_platforms INCLUDE REGEX "/util/(Platforms|Transcoders)/
 list(FILTER xerces_other_platforms EXCLUDE REGEX "/(Win32PlatformUtils|Win32TransService)\\.cpp$")
 list(REMOVE_ITEM XERCES_SOURCES ${xerces_other_platforms})
 add_library(xerces SHARED ${XERCES_SOURCES} "${XERCES}/util/Platforms/Win32/Version.rc")
-target_compile_definitions(xerces PRIVATE NDEBUG _WINDOWS _CRT_SECURE_NO_DEPRECATE PLATFORM_WIN32
+target_compile_definitions(xerces PRIVATE _CRT_SECURE_NO_DEPRECATE PLATFORM_WIN32
     PROJ_XMLPARSER PROJ_XMLUTIL PROJ_PARSERS PROJ_SAX4C PROJ_SAX2 PROJ_DOM PROJ_VALIDATORS XML_SINGLEDLL
     XML_USE_WIN32_TRANSCODER XML_USE_WIN32_MSGLOADER XML_USE_NETACCESSOR_WINSOCK)
 target_compile_options(xerces PRIVATE /W0)
@@ -104,7 +100,7 @@ mta_sources(sources
 # on their own.
 list(FILTER sources EXCLUDE REGEX "CEGUI(Xerces|TinyXML)Parser\\.cpp$")
 add_library(CEGUIBase SHARED ${sources} "${PROJECT_SOURCE_DIR}/cmake/freetype-crt-shim.c")
-target_compile_definitions(CEGUIBase PRIVATE NDEBUG _WINDOWS _USRDLL CEGUIBASE_EXPORTS)
+target_compile_definitions(CEGUIBase PRIVATE CEGUIBASE_EXPORTS)
 target_include_directories(CEGUIBase PRIVATE ${CEGUI_INCLUDES})
 target_link_libraries(CEGUIBase PRIVATE
     "${VENDOR}/freetype/lib/freetype2110.lib"
@@ -117,7 +113,7 @@ mta_output(CEGUIBase MTA CEGUIBase)
 # CEGUIFalagardBase.dll
 mta_sources(sources CEGUIFalagardBase/src/*.cpp)
 add_library(CEGUIFalagardBase SHARED ${sources})
-target_compile_definitions(CEGUIFalagardBase PRIVATE NDEBUG _WINDOWS _USRDLL FALAGARDBASE_EXPORTS)
+target_compile_definitions(CEGUIFalagardBase PRIVATE FALAGARDBASE_EXPORTS)
 target_include_directories(CEGUIFalagardBase PRIVATE "${SRC}/CEGUIFalagardBase/include" ${CEGUI_INCLUDES})
 target_link_libraries(CEGUIFalagardBase PRIVATE CEGUIBase ${MTA_SYSTEM_LIBS})
 mta_output(CEGUIFalagardBase MTA CEGUIFalagardBase)
@@ -125,7 +121,7 @@ mta_output(CEGUIFalagardBase MTA CEGUIFalagardBase)
 # DirectX9GUIRenderer.dll
 mta_sources(sources DirectX9GUIRenderer/src/*.cpp)
 add_library(DirectX9GUIRenderer SHARED ${sources})
-target_compile_definitions(DirectX9GUIRenderer PRIVATE NDEBUG _WINDOWS _USRDLL DIRECTX9_GUIRENDERER_EXPORTS)
+target_compile_definitions(DirectX9GUIRenderer PRIVATE DIRECTX9_GUIRENDERER_EXPORTS)
 target_include_directories(DirectX9GUIRenderer PRIVATE
     "${SRC}/DirectX9GUIRenderer/include"
     ${CEGUI_INCLUDES}
@@ -149,7 +145,7 @@ list(TRANSFORM curl_csources PREPEND "${VENDOR}/curl/lib/")
 add_library(libcurl STATIC ${curl_csources})
 target_compile_options(libcurl PRIVATE /W0)
 # Below Vista, the Windows SDK does not declare pollfd, which this libcurl defines itself.
-target_compile_definitions(libcurl PRIVATE NDEBUG CURL_STATICLIB WIN32 BUILDING_LIBCURL HTTP_ONLY _WIN32_WINNT=0x0501)
+target_compile_definitions(libcurl PRIVATE CURL_STATICLIB WIN32 BUILDING_LIBCURL HTTP_ONLY _WIN32_WINNT=0x0501)
 target_include_directories(libcurl PRIVATE "${VENDOR}/curl/lib" "${VENDOR}/curl/include")
 set_target_properties(libcurl PROPERTIES PREFIX "" ARCHIVE_OUTPUT_DIRECTORY "${PROJECT_BINARY_DIR}/lib")
 
@@ -161,11 +157,9 @@ set_source_files_properties("${VENDOR}/raknet/RakPeer.cpp" PROPERTIES COMPILE_OP
 # --- Client -----------------------------------------------------------------------------------
 
 # Multi Theft Auto.exe
-set(resource_dir "${PROJECT_BINARY_DIR}/loader_resources")
-file(COPY "${PROJECT_SOURCE_DIR}/installer/mtaicon.ico" DESTINATION "${resource_dir}")
 add_executable(loader WIN32 "${SRC}/Loader/Main.cpp" "${SRC}/Loader/Utils.cpp" "${SRC}/Loader/loader.rc")
-target_compile_options(loader PRIVATE $<$<COMPILE_LANGUAGE:RC>:/l0x409;/dNDEBUG>)
-target_include_directories(loader PRIVATE "${SRC}/Loader" "${resource_dir}")
+target_compile_options(loader PRIVATE $<$<COMPILE_LANGUAGE:RC>:/l0x409>)
+target_include_directories(loader PRIVATE "${SRC}/Loader")
 target_link_libraries(loader PRIVATE shlwapi psapi ${MTA_SYSTEM_LIBS})
 # Without a requestedExecutionLevel the loader shares gta_sa.exe's virtualized registry view when not elevated
 target_link_options(loader PRIVATE /MANIFESTUAC:NO)
@@ -226,7 +220,7 @@ add_library(client_net SHARED
     "${SRC}/Net/Main.cpp"
     "${SRC}/Net/CRealNet.Packets.cpp"
     ${RAKNET_SOURCES})
-target_compile_definitions(client_net PRIVATE NDEBUG _WINDOWS _USRDLL MTA_NET_CLIENT)
+target_compile_definitions(client_net PRIVATE MTA_NET_CLIENT)
 target_include_directories(client_net PRIVATE "${SRC}/Net" "${SRC}/Shared" "${VENDOR}")
 target_link_options(client_net PRIVATE /BASE:0x10000000)
 target_link_libraries(client_net PRIVATE ws2_32 ${MTA_SYSTEM_LIBS})
@@ -249,7 +243,7 @@ list(REMOVE_ITEM sources
     "${SRC}/Shared/shared_logic/CClientTextDisplayBlinkEffect.cpp"
     "${SRC}/Shared/shared_logic/CMD5Hasher.cpp")
 add_library(editor_client SHARED ${sources})
-target_compile_definitions(editor_client PRIVATE NDEBUG MTA_MAP_EDITOR)
+target_compile_definitions(editor_client PRIVATE MTA_MAP_EDITOR)
 target_include_directories(editor_client PRIVATE "${SRC}/MapEditor" "${SRC}/Shared" "${SRC}/Shared/sdk")
 target_link_libraries(editor_client PRIVATE kernel32 user32 winmm)
 mta_output(editor_client mods/editor Client)
@@ -270,7 +264,6 @@ add_library(server_net SHARED
     "${SRC}/ServerNetwork/Main.cpp"
     "${SRC}/ServerNetwork/CRealNetServer.Packets.cpp"
     ${RAKNET_SOURCES})
-target_compile_definitions(server_net PRIVATE NDEBUG _WINDOWS _USRDLL)
 target_include_directories(server_net PRIVATE "${SRC}/ServerNetwork" "${SRC}/Shared" "${VENDOR}")
 target_link_libraries(server_net PRIVATE wsock32 ${MTA_SYSTEM_LIBS})
 mta_output(server_net server net)

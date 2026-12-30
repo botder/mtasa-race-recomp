@@ -10,9 +10,6 @@
 *
 *****************************************************************************/
 
-// The singleton checks of this file are not in the original
-#define NDEBUG
-
 #include "CProxyDirect3DDevice8.h"
 #include "CDirect3DEvents8.h"
 #include "CMessageLoopHook.h"

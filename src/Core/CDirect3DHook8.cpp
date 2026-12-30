@@ -10,9 +10,6 @@
 *
 *****************************************************************************/
 
-// The singleton checks of this file are not in the original
-#define NDEBUG
-
 #include "CDirect3DHook8.h"
 #include "CPEHookUtils.h"
 #include "CProxyDirect3D8.h"
