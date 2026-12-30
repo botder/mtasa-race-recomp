@@ -1,7 +1,7 @@
 /*****************************************************************************
 *
-*  PROJECT:     MTA:SA Race reconstruction, MTA/core.dll
-*  FILE:        xml/CXMLFileImpl.cpp
+*  PROJECT:     MTA:SA Race reconstruction, MTA/core.dll and server/MTA Server.exe
+*  FILE:        Shared/XML/CXMLFileImpl.cpp
 *  PURPOSE:     XML file class
 *
 *****************************************************************************/

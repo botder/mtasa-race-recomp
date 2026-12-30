@@ -2,7 +2,7 @@
 *
 *  PROJECT:     Multi Theft Auto v1.0
 *  LICENSE:     See LICENSE in the top level directory
-*  FILE:        core/detours/detours.h
+*  FILE:        third_party/detours/detours.h
 *  PURPOSE:     Declarations of the Detours 1.x functions that are used
 *  DEVELOPERS:  Derek Abdine <>
 *

@@ -176,21 +176,23 @@ mta_output(loader "." "Multi Theft Auto")
 mta_sources(sources
     Core/*.cpp
     Core/d3d/*.cpp
-    Core/detours/*.cpp
     Core/gui/*.cpp
     Core/model/*.cpp
     Core/tracking/*.cpp
-    Core/xml/*.cpp)
-add_library(core MODULE ${sources})    # exports nothing, so there is no import library
+    Shared/XML/*.cpp)
+file(GLOB DETOURS_SOURCES CONFIGURE_DEPENDS "${TP}/detours/*.cpp")
+add_library(core MODULE ${sources} ${DETOURS_SOURCES})    # exports nothing, so there is no import library
 target_compile_definitions(core PRIVATE MTA_RELEASE _MBCS CURL_STATICLIB _WIN32_WINNT=0x0400)
 target_include_directories(core PRIVATE
     "${SRC}/Core"
     "${SRC}/Core/sdk"
+    "${SRC}/Shared"
     "${SRC}/GameSA/sdk"             # before Multiplayer/sdk, both have a game/ directory
     "${SRC}/Multiplayer/sdk"
     "${SRC}/Net/sdk"
     "${SRC}/CEGUIBase/include"
     "${SRC}/DirectX9GUIRenderer/include"
+    "${TP}"
     "${TP}/curl/include"
     "${TP}/dxsdk/Include")
 target_link_libraries(core PRIVATE
@@ -256,10 +258,10 @@ mta_precompiled_header(editor_client MapEditor/StdInc.h)
 # --- Server -----------------------------------------------------------------------------------
 
 # server/MTA Server.exe
-mta_sources(sources ServerCore/*.cpp ServerCore/sockets/*.cpp ServerCore/xml/*.cpp)
+mta_sources(sources ServerCore/*.cpp ServerCore/sockets/*.cpp Shared/XML/*.cpp)
 add_executable(server_core ${sources})
 target_compile_definitions(server_core PRIVATE MTA_RELEASE)
-target_include_directories(server_core PRIVATE "${SRC}/ServerCore")
+target_include_directories(server_core PRIVATE "${SRC}/ServerCore" "${SRC}/Shared")
 target_link_libraries(server_core PRIVATE xerces wsock32 ${MTA_SYSTEM_LIBS})
 mta_output(server_core server "MTA Server")
 

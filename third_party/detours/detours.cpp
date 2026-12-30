@@ -2,7 +2,7 @@
 *
 *  PROJECT:     Multi Theft Auto v1.0
 *  LICENSE:     See LICENSE in the top level directory
-*  FILE:        core/detours/detours.cpp
+*  FILE:        third_party/detours/detours.cpp
 *  PURPOSE:     Function interception (Detours 1.x)
 *
 *  The original links a library of Microsoft Detours 1.x that was built

@@ -2,7 +2,7 @@
 *
 *  PROJECT:     Multi Theft Auto v1.0
 *  LICENSE:     See LICENSE in the top level directory
-*  FILE:        core/detours/disasm.cpp
+*  FILE:        third_party/detours/disasm.cpp
 *  PURPOSE:     Instruction copying for the function interception (Detours 1.x)
 *
 *  The original links a library of Microsoft Detours 1.x that was built

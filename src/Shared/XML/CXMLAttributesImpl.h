@@ -1,7 +1,7 @@
 /*****************************************************************************
 *
-*  PROJECT:     MTA:SA Race reconstruction, MTA/core.dll
-*  FILE:        xml/CXMLAttributesImpl.h
+*  PROJECT:     MTA:SA Race reconstruction, MTA/core.dll and server/MTA Server.exe
+*  FILE:        Shared/XML/CXMLAttributesImpl.h
 *  PURPOSE:     XML attribute container class
 *
 *****************************************************************************/
@@ -9,7 +9,7 @@
 #ifndef __CXMLATTRIBUTESIMPL_H
 #define __CXMLATTRIBUTESIMPL_H
 
-#include "../sdk/xml/CXMLAttributes.h"
+#include "sdk/xml/CXMLAttributes.h"
 #include <xercesc/dom/DOM.hpp>
 #include "CXMLAttributeImpl.h"
 

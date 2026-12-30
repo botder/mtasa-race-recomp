@@ -19,12 +19,12 @@ file. With three unused functions, 516 functions are identical in `linkdiff.py` 
 
 ## Inferred parts
 
-- `UnusedLeaf` and `UnusedCaller` (`CModManagerImpl.cpp`, `sockets/CTCPImpl.cpp`) and `UnusedAdd` (`xml/CXMLAttributesImpl.cpp`) are not in the program, because the
+- `UnusedLeaf` and `UnusedCaller` (`CModManagerImpl.cpp`, `sockets/CTCPImpl.cpp`) are not in the program, because the
   linker drops them. They stand in for unknown functions of the original. Names and contents are made up, and only their effect on the linker was tested.
 - `ListenSocket` in `sockets/CTCPImpl.cpp` is not in the shipped code. The Rich header shows that the original used one more import in
   a dropped function, and with a Winsock call the import order becomes identical. Its name and content are unknown.
 - `ChangeToModPath` and `ChangeToServerPath` in `CModManagerImpl` are always inlined. They are inferred from the import order.
-- The assertion in `xml/CXMLAttributeImpl.cpp` must stay on line 29, because the line number and the path are compiled in.
+- The XML classes are shared with `core.dll` in `..\Shared\XML`. The results above were measured with the server's own copy.
 
 ## References checked (2026-12-28)
 

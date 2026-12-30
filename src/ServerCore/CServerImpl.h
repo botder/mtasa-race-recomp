@@ -18,7 +18,7 @@ class CServerImpl;
 #include "CDynamicLibrary.h"
 #include "CModManagerImpl.h"
 #include "sockets/CTCPImpl.h"
-#include "xml/CXMLImpl.h"
+#include "XML/CXMLImpl.h"
 
 #define KEY_BACKSPACE   0x08
 #define KEY_EXTENDED    0xE0

@@ -1,7 +1,7 @@
 /*****************************************************************************
 *
-*  PROJECT:     MTA:SA Race reconstruction, MTA/core.dll
-*  FILE:        xml/CXMLAttributesImpl.cpp
+*  PROJECT:     MTA:SA Race reconstruction, MTA/core.dll and server/MTA Server.exe
+*  FILE:        Shared/XML/CXMLAttributesImpl.cpp
 *  PURPOSE:     XML attribute container class
 *
 *****************************************************************************/

@@ -1,7 +1,7 @@
 /*****************************************************************************
 *
-*  PROJECT:     MTA:SA Race reconstruction, server/MTA Server.exe
-*  FILE:        xml/CXMLNodeImpl.cpp
+*  PROJECT:     MTA:SA Race reconstruction, MTA/core.dll and server/MTA Server.exe
+*  FILE:        Shared/XML/CXMLNodeImpl.cpp
 *  PURPOSE:     XML node class
 *
 *****************************************************************************/
@@ -21,6 +21,7 @@ XERCES_CPP_NAMESPACE_USE
 
 using std::list;
 
+
 CXMLNodeImpl::CXMLNodeImpl ( CXMLFileImpl* pFile, CXMLNodeImpl* pParent, DOMElement* pNode )
 {
     // Init
@@ -39,145 +40,9 @@ CXMLNodeImpl::CXMLNodeImpl ( CXMLFileImpl* pFile, CXMLNodeImpl* pParent, DOMElem
 }
 
 
-CXMLNodeImpl::~CXMLNodeImpl ( void )
-{
-    // Delete our children
-    DeleteAllSubNodes ();
-
-    // Delete our attributes
-    if ( m_pAttributes )
-    {
-        delete m_pAttributes;
-        m_pAttributes = NULL;
-    }
-
-    if ( m_pParent )
-    {
-        // Remove our node from the parent's node
-        DOMElement* pParentNode = m_pParent->m_pNode;
-        if ( pParentNode )
-        {
-            try
-            {
-                pParentNode->removeChild ( m_pNode );
-                m_pNode->release ();
-                m_pNode = NULL;
-            }
-            catch ( const DOMException& )
-            {
-            }
-        }
-
-        // Remove from parent list
-        m_pParent->RemoveFromList ( this );
-    }
-    else if ( m_pNode )
-    {
-        // We are the root node, remove our node from the document
-        DOMDocument* pDocument = m_pNode->getOwnerDocument ();
-        if ( pDocument )
-        {
-            try
-            {
-                pDocument->removeChild ( m_pNode );
-                m_pNode->release ();
-                m_pNode = NULL;
-            }
-            catch ( const DOMException& )
-            {
-            }
-
-            // NULL it in the file
-            m_pFile->SetRootNode ( NULL );
-        }
-    }
-}
-
-
-CXMLNode* CXMLNodeImpl::CreateSubNode ( const char* szTagName )
-{
-    // Create the element and add it to our node
-    DOMElement* pElement = m_pDocument->createElement ( CXMLString ( szTagName ) );
-    m_pNode->appendChild ( pElement );
-
-    // Create and return the wrapper element
-    return new CXMLNodeImpl ( m_pFile, this, pElement );
-}
-
-
 void CXMLNodeImpl::DeleteSubNode ( CXMLNode* pNode )
 {
     delete pNode;
-}
-
-
-void CXMLNodeImpl::DeleteAllSubNodes ( void )
-{
-    // Don't let the nodes remove themselves from this list
-    m_bCanRemoveFromList = false;
-
-    // Delete each item in the list
-    list < CXMLNodeImpl* > ::iterator iter;
-    for ( iter = m_Children.begin (); iter != m_Children.end (); iter++ )
-    {
-        delete *iter;
-    }
-
-    // Clear the list
-    m_bCanRemoveFromList = true;
-    m_Children.clear ();
-}
-
-
-unsigned int CXMLNodeImpl::GetSubNodeCount ( void )
-{
-    return static_cast < unsigned int > ( m_Children.size () );
-}
-
-
-CXMLNode* CXMLNodeImpl::GetSubNode ( unsigned int uiIndex )
-{
-    // Find the given index in the list
-    unsigned int uiTemp = 0;
-    list < CXMLNodeImpl* > ::iterator iter;
-    for ( iter = m_Children.begin (); iter != m_Children.end (); iter++ )
-    {
-        if ( uiIndex == uiTemp )
-        {
-            return *iter;
-        }
-
-        ++uiTemp;
-    }
-
-    // Couldn't find it
-    return NULL;
-}
-
-
-CXMLNode* CXMLNodeImpl::FindSubNode ( const char* szTagName, unsigned int uiIndex )
-{
-    CXMLString TagName ( szTagName );
-
-    // Find the item with the given name
-    unsigned int uiTemp = 0;
-    list < CXMLNodeImpl* > ::iterator iter;
-    for ( iter = m_Children.begin (); iter != m_Children.end (); iter++ )
-    {
-        const XMLCh* szTemp = (*iter)->m_pNode->getTagName ();
-        if ( XMLString::compareIString ( TagName, szTemp ) == 0 )
-        {
-            if ( uiTemp == uiIndex )
-            {
-                return *iter;
-            }
-
-            ++uiTemp;
-        }
-    }
-
-    // Couldn't find it
-    return NULL;
 }
 
 
@@ -190,14 +55,6 @@ CXMLAttributes* CXMLNodeImpl::GetAttributes ( void )
 CXMLNode* CXMLNodeImpl::GetParent ( void )
 {
     return m_pParent;
-}
-
-
-void CXMLNodeImpl::GetTagName ( char* szBuffer, unsigned int uiBufferSize )
-{
-    CXMLLocalString TagName ( m_pNode->getTagName () );
-    strncpy ( szBuffer, TagName, uiBufferSize - 1 );
-    szBuffer [uiBufferSize - 1] = 0;
 }
 
 
@@ -292,7 +149,7 @@ void CXMLNodeImpl::SetTagContent ( int iContent )
 {
     // Convert to string and set it
     char szBuffer [40];
-    sprintf ( szBuffer, "%i", iContent );
+    _snprintf ( szBuffer, sizeof ( szBuffer ), "%i", iContent );
     SetTagContent ( szBuffer );
 }
 
@@ -301,7 +158,7 @@ void CXMLNodeImpl::SetTagContent ( unsigned int uiContent )
 {
     // Convert to string and set it
     char szBuffer [40];
-    sprintf ( szBuffer, "%u", uiContent );
+    _snprintf ( szBuffer, sizeof ( szBuffer ), "%u", uiContent );
     SetTagContent ( szBuffer );
 }
 
@@ -310,7 +167,7 @@ void CXMLNodeImpl::SetTagContent ( float fContent )
 {
     // Convert to string and set it
     char szBuffer [40];
-    sprintf ( szBuffer, "%f", fContent );
+    _snprintf ( szBuffer, sizeof ( szBuffer ), "%f", fContent );
     SetTagContent ( szBuffer );
 }
 
@@ -321,7 +178,7 @@ void CXMLNodeImpl::SetTagContentf ( const char* szFormat, ... )
     char szBuffer [1024];
     va_list va;
     va_start ( va, szFormat );
-    vsprintf ( szBuffer, szFormat, va );
+    _vsnprintf ( szBuffer, sizeof ( szBuffer ), szFormat, va );
     va_end ( va );
     SetTagContent ( szBuffer );
 }
@@ -330,6 +187,160 @@ void CXMLNodeImpl::SetTagContentf ( const char* szFormat, ... )
 DOMElement* CXMLNodeImpl::GetNode ( void )
 {
     return m_pNode;
+}
+
+
+bool CXMLNodeImpl::StringToLong ( const char* szString, long& lValue )
+{
+    // Convert to string
+    char szBuffer [33];
+    char* pEnd;
+    strncpy ( szBuffer, szString, sizeof ( szBuffer ) );
+    lValue = strtol ( szBuffer, &pEnd, 0 );
+
+    if ( errno == ERANGE )
+    {
+        return false;
+    }
+    else if ( pEnd == szBuffer )
+    {
+        return false;
+    }
+
+    return true;
+}
+
+
+unsigned int CXMLNodeImpl::GetSubNodeCount ( void )
+{
+    return static_cast < unsigned int > ( m_Children.size () );
+}
+
+
+void CXMLNodeImpl::GetTagName ( char* szBuffer, unsigned int uiBufferSize )
+{
+    CXMLLocalString TagName ( m_pNode->getTagName () );
+    strncpy ( szBuffer, TagName, uiBufferSize - 1 );
+    szBuffer [uiBufferSize - 1] = 0;
+}
+
+
+void CXMLNodeImpl::DeleteAllSubNodes ( void )
+{
+    // Don't let the nodes remove themselves from this list
+    m_bCanRemoveFromList = false;
+
+    // Delete each item in the list
+    list < CXMLNodeImpl* > ::iterator iter;
+    for ( iter = m_Children.begin (); iter != m_Children.end (); iter++ )
+    {
+        delete *iter;
+    }
+
+    // Clear the list
+    m_bCanRemoveFromList = true;
+    m_Children.clear ();
+}
+
+
+CXMLNode* CXMLNodeImpl::GetSubNode ( unsigned int uiIndex )
+{
+    // Find the given index in the list
+    unsigned int uiTemp = 0;
+    list < CXMLNodeImpl* > ::iterator iter;
+    for ( iter = m_Children.begin (); iter != m_Children.end (); iter++ )
+    {
+        if ( uiIndex == uiTemp )
+        {
+            return *iter;
+        }
+
+        ++uiTemp;
+    }
+
+    // Couldn't find it
+    return NULL;
+}
+
+
+CXMLNode* CXMLNodeImpl::FindSubNode ( const char* szTagName, unsigned int uiIndex )
+{
+    CXMLString TagName ( szTagName );
+
+    // Find the item with the given name
+    unsigned int uiTemp = 0;
+    list < CXMLNodeImpl* > ::iterator iter;
+    for ( iter = m_Children.begin (); iter != m_Children.end (); iter++ )
+    {
+        const XMLCh* szTemp = (*iter)->m_pNode->getTagName ();
+        if ( XMLString::compareIString ( TagName, szTemp ) == 0 )
+        {
+            if ( uiTemp == uiIndex )
+            {
+                return *iter;
+            }
+
+            ++uiTemp;
+        }
+    }
+
+    // Couldn't find it
+    return NULL;
+}
+
+
+CXMLNodeImpl::~CXMLNodeImpl ( void )
+{
+    // Delete our children
+    DeleteAllSubNodes ();
+
+    // Delete our attributes
+    if ( m_pAttributes )
+    {
+        delete m_pAttributes;
+        m_pAttributes = NULL;
+    }
+
+    if ( m_pParent )
+    {
+        // Remove our node from the parent's node
+        DOMElement* pParentNode = m_pParent->m_pNode;
+        if ( pParentNode )
+        {
+            try
+            {
+                pParentNode->removeChild ( m_pNode );
+                m_pNode->release ();
+                m_pNode = NULL;
+            }
+            catch ( const DOMException& )
+            {
+            }
+        }
+
+        // Remove from parent list
+        m_pParent->RemoveFromList ( this );
+    }
+    else if ( m_pNode )
+    {
+        // We are the root node, remove our node from the document
+        DOMDocument* pDocument = m_pNode->getOwnerDocument ();
+        if ( pDocument )
+        {
+            try
+            {
+                pDocument->removeChild ( m_pNode );
+                m_pNode->release ();
+                m_pNode = NULL;
+            }
+            catch ( const DOMException& )
+            {
+            }
+
+            // NULL it in the file
+            m_pFile->SetRootNode ( NULL );
+        }
+    }
 }
 
 
@@ -383,22 +394,12 @@ void CXMLNodeImpl::RemoveFromList ( CXMLNodeImpl* pNode )
 }
 
 
-bool CXMLNodeImpl::StringToLong ( const char* szString, long& lValue )
+CXMLNode* CXMLNodeImpl::CreateSubNode ( const char* szTagName )
 {
-    // Convert to string
-    char szBuffer [33];
-    char* pEnd;
-    strcpy ( szBuffer, szString );
-    lValue = strtol ( szBuffer, &pEnd, 0 );
+    // Create the element and add it to our node
+    DOMElement* pElement = m_pDocument->createElement ( CXMLString ( szTagName ) );
+    m_pNode->appendChild ( pElement );
 
-    if ( errno == ERANGE )
-    {
-        return false;
-    }
-    else if ( pEnd == szBuffer )
-    {
-        return false;
-    }
-
-    return true;
+    // Create and return the wrapper element
+    return new CXMLNodeImpl ( m_pFile, this, pElement );
 }

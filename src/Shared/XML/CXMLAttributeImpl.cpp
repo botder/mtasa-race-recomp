@@ -1,7 +1,7 @@
 /*****************************************************************************
 *
-*  PROJECT:     MTA:SA Race reconstruction, server/MTA Server.exe
-*  FILE:        xml/CXMLAttributeImpl.cpp
+*  PROJECT:     MTA:SA Race reconstruction, MTA/core.dll and server/MTA Server.exe
+*  FILE:        Shared/XML/CXMLAttributeImpl.cpp
 *  PURPOSE:     XML attribute class
 *
 *****************************************************************************/
@@ -96,7 +96,7 @@ void CXMLAttributeImpl::SetValue ( int iValue )
 {
     // Convert to string and set it
     char szBuffer [40];
-    sprintf ( szBuffer, "%i", iValue );
+    _snprintf ( szBuffer, sizeof ( szBuffer ), "%i", iValue );
     SetValue ( szBuffer );
 }
 
@@ -105,7 +105,7 @@ void CXMLAttributeImpl::SetValue ( unsigned int uiValue )
 {
     // Convert to string and set it
     char szBuffer [40];
-    sprintf ( szBuffer, "%u", uiValue );
+    _snprintf ( szBuffer, sizeof ( szBuffer ), "%u", uiValue );
     SetValue ( szBuffer );
 }
 
@@ -114,7 +114,7 @@ void CXMLAttributeImpl::SetValue ( float fValue )
 {
     // Convert to string and set it
     char szBuffer [40];
-    sprintf ( szBuffer, "%f", fValue );
+    _snprintf ( szBuffer, sizeof ( szBuffer ), "%f", fValue );
     SetValue ( szBuffer );
 }
 
@@ -125,7 +125,7 @@ void CXMLAttributeImpl::SetValuef ( const char* szFormat, ... )
     char szBuffer [1024];
     va_list va;
     va_start ( va, szFormat );
-    vsprintf ( szBuffer, szFormat, va );
+    _vsnprintf ( szBuffer, sizeof ( szBuffer ), szFormat, va );
     va_end ( va );
     SetValue ( szBuffer );
 }

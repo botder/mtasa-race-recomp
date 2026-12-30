@@ -1,7 +1,7 @@
 /*****************************************************************************
 *
-*  PROJECT:     MTA:SA Race reconstruction, server/MTA Server.exe
-*  FILE:        xml/CXMLString.h
+*  PROJECT:     MTA:SA Race reconstruction, MTA/core.dll and server/MTA Server.exe
+*  FILE:        Shared/XML/CXMLString.h
 *  PURPOSE:     Conversion between local and Xerces strings
 *
 *****************************************************************************/

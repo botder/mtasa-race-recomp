@@ -1,7 +1,7 @@
 /*****************************************************************************
 *
-*  PROJECT:     MTA:SA Race reconstruction, MTA/core.dll
-*  FILE:        xml/CXMLNodeImpl.h
+*  PROJECT:     MTA:SA Race reconstruction, MTA/core.dll and server/MTA Server.exe
+*  FILE:        Shared/XML/CXMLNodeImpl.h
 *  PURPOSE:     XML node class
 *
 *****************************************************************************/
@@ -9,7 +9,7 @@
 #ifndef __CXMLNODEIMPL_H
 #define __CXMLNODEIMPL_H
 
-#include "../sdk/xml/CXMLNode.h"
+#include "sdk/xml/CXMLNode.h"
 #include <xercesc/dom/DOM.hpp>
 #include "CXMLAttributesImpl.h"
 

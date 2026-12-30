@@ -95,4 +95,4 @@ class CCheckpoint;
 #include "model/CModelManager.h"
 #include "model/CModelObjectManager.h"
 #include "tracking/CTCPManager.h"
-#include "xml/CXMLImpl.h"
+#include "XML/CXMLImpl.h"
